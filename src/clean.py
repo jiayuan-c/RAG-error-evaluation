@@ -63,6 +63,20 @@ SKIP_AS_KEY = {
     "practical", "lecture", "exercise", "seminar", "training",
 }
 
+# When a component name ends with one of these words, docling has split the cell
+# across two markdown rows; the next row contains the continuation of the same name.
+CONTINUATION_WORDS = {
+    "in", "of", "for", "at", "on", "the", "a", "an", "and", "or",
+    "to", "with", "by", "from", "into", "over", "about",
+}
+
+def _ends_with_continuation(name: str) -> bool:
+    """Return True if the component name ends with a preposition/article, indicating a mid-cell line break."""
+    if not name.strip():
+        return False
+    last = name.strip().rstrip(".,;:").lower().split()[-1]
+    return last in CONTINUATION_WORDS
+
 # convert the PDF to Markdown
 def convert_pdf_to_md(pdf_path: Path, md_path: Path) -> str:
     if md_path.exists():
@@ -142,7 +156,17 @@ def extract_fields(raw_md: str) -> dict:
             in_components = True
             comp_cols = {}
             for i, cell in enumerate(cells):
-                if cell in COMPONENT_COL_MAP:
+                # Fix: when two "Selfstudy ECTS" columns appear back-to-back (docling's rendering
+                # of wide tables), the first should map to "selfstudy" and the second to "ects".
+                # Normal tables use "| (empty) | Selfstudy ECTS |"; the empty column is handled
+                # by the elif below.
+                if cell == "Selfstudy ECTS":
+                    remaining = cells[i + 1:]
+                    if any(c in ("Selfstudy ECTS", "ECTS") for c in remaining):
+                        comp_cols[i] = "selfstudy"   # another ects column follows, so this one is selfstudy
+                    else:
+                        comp_cols[i] = "ects"
+                elif cell in COMPONENT_COL_MAP:
                     comp_cols[i] = COMPONENT_COL_MAP[cell]
                 elif cell == "" and i > 0:
                     comp_cols[i] = "selfstudy"
@@ -151,10 +175,52 @@ def extract_fields(raw_md: str) -> dict:
 
         # parse components table data rows
         if in_components:
-            if cells[0] in SKIP_AS_KEY or cells[0] == "":
+            # Accept single teaching word ("practical") OR multi-word combos ("training practical")
+            # as long as every word is a known teaching type.
+            teaching_words = cells[0].split()
+            is_teaching_row = cells[0] == "" or (
+                bool(teaching_words) and all(w in SKIP_AS_KEY for w in teaching_words)
+            )
+            if is_teaching_row:
                 comp = {comp_cols[i]: v for i, v in enumerate(cells) if i in comp_cols and v}
                 if comp.get("component"):
-                    fields.setdefault("components", []).append(comp)
+                    existing = fields.get("components", [])
+                    prev = existing[-1] if existing else None
+                    if prev and _ends_with_continuation(prev.get("component", "")):
+                        # Fix: the previous component name ends with a preposition (e.g. "in"),
+                        # so this row is a continuation of the same component, not a new one.
+                        # Merge name, teaching, rota, and other fields back together.
+                        # Example: docling splits "Individual Practical Course in Advanced Topics in CS"
+                        # across two rows; this logic rejoins them into one component.
+                        prev["component"] = (prev["component"] + " " + comp["component"]).strip()
+                        # teaching: merge with deduplication ("practical" + "training practical" → "practical training")
+                        if "teaching" in comp:
+                            prev_w = prev.get("teaching", "").split()
+                            for w in comp["teaching"].split():
+                                if w not in prev_w:
+                                    prev_w.append(w)
+                            prev["teaching"] = " ".join(prev_w)
+                        # rota: merge with deduplication ("WiSe," + "SoSe WiSe," → "WiSe, SoSe")
+                        if "rota" in comp:
+                            existing_toks = set(re.split(r"[\s,]+", prev.get("rota", "")))
+                            for tok in re.split(r"[\s,]+", comp["rota"]):
+                                if tok and tok not in existing_toks:
+                                    prev["rota"] = prev.get("rota", "").rstrip(", ") + ", " + tok
+                                    existing_toks.add(tok)
+                        # attendance / selfstudy / ects: fill in if missing; skip if already present (avoid duplication)
+                        for key in ("attendance", "selfstudy", "ects"):
+                            if key in comp and key not in prev:
+                                prev[key] = comp[key]
+                    else:
+                        fields.setdefault("components", []).append(comp)
+                elif fields.get("components"):
+                    # Continuation row (no component name): merge extra fields into the last component
+                    last = fields["components"][-1]
+                    for key in ("rota", "attendance", "selfstudy", "ects"):
+                        if key in comp and key not in last:
+                            last[key] = comp[key]
+                        elif key in comp and key in last:
+                            last[key] = (last[key] + " " + comp[key]).strip()
             continue
 
         # skip remaining component-table column headers
@@ -277,7 +343,50 @@ def extract_fields(raw_md: str) -> dict:
             continue
         fields[k] = re.sub(r"\s+", " ", v).strip()
 
+    # clean rota inside each component (strip trailing commas left by docling)
+    for comp in fields.get("components", []):
+        if "rota" in comp:
+            comp["rota"] = re.sub(r"\s+", " ", comp["rota"]).strip().rstrip(",")
+
     return fields
+
+def strip_trailing_page_number(text: str) -> str:
+    """Fields like qualification_aims often end with a stray page number like ' 29 '."""
+    return re.sub(r"\s+\d{1,3}\s*$", "", text).strip()
+
+
+def dedupe_repeated_block(text: str) -> str:
+    """The provider field occasionally repeats the same content 2-4 times like in WP 19, deduplicate it."""
+    # Split on 'Ludwig-Maximilians' and keep only the first complete block
+    parts = re.split(r"(?=Ludwig-Maximilians-University Munich)", text)
+    parts = [p.strip() for p in parts if p.strip()]
+    if len(parts) > 1 and all(p == parts[0] for p in parts):
+        return parts[0]
+    return text
+
+
+def strip_pipes(text: str) -> str:
+    """Remove stray Markdown table pipe characters."""
+    return re.sub(r"\s*\|\s*", " ", text).strip()
+
+
+def final_clean_fields(fields: dict) -> dict:
+    """Apply final cleaning to every field."""
+    cleaned = {}
+    for k, v in fields.items():
+        if not isinstance(v, str):
+            cleaned[k] = v
+            continue
+        v = strip_pipes(v)
+        if k == "provider":
+            v = dedupe_repeated_block(v)
+        if k in ("qualification_aims", "contents", "literature"):
+            v = strip_trailing_page_number(v)
+        if k == "rota":
+            v = v.rstrip(",").strip()
+        v = re.sub(r"\s+", " ", v).strip()
+        cleaned[k] = v
+    return cleaned
 
 
 def main():
@@ -288,7 +397,7 @@ def main():
     for mod in modules:
         raw_md = mod.pop("raw_md")
         mod["fields"] = extract_fields(raw_md)
-
+        mod["fields"] = final_clean_fields(mod["fields"])
     OUT_PATH.parent.mkdir(parents=True, exist_ok=True)
     OUT_PATH.write_text(json.dumps(modules, ensure_ascii=False, indent=2))
     print(f"Written to {OUT_PATH}")

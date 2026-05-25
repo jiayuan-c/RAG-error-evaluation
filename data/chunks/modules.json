@@ -7,16 +7,18 @@
     "fields": {
       "components": [
         {
-          "teaching": "practical",
-          "component": "Individual Practical Course in",
-          "rota": "WiSe,",
+          "teaching": "practical training",
+          "component": "Individual Practical Course in Advanced Topics in Computer Science",
+          "rota": "WiSe, SoSe",
           "attendance": "30 h (2 SWS)",
+          "selfstudy": "150 h",
           "ects": "6 CP"
         },
         {
           "teaching": "training",
           "component": "Team Practical Course in Advanced Topics in Computer Science",
-          "ects": "6 CP"
+          "ects": "6 CP",
+          "rota": "SoSe"
         }
       ],
       "type": "compulsory module with compulsory module components",
@@ -42,7 +44,7 @@
         {
           "teaching": "seminar",
           "component": "Presentation Seminar",
-          "rota": "WiSe,",
+          "rota": "WiSe",
           "attendance": "15 h (1 SWS)",
           "selfstudy": "75 h",
           "ects": "3 CP"
@@ -79,12 +81,12 @@
       "components": [
         {
           "component": "Master Thesis",
-          "rota": "WiSe,",
-          "ects": "25"
+          "rota": "WiSe, SoSe",
+          "ects": "25 CP"
         },
         {
           "component": "Master Examination",
-          "rota": "WiSe,",
+          "rota": "WiSe",
           "ects": "5 CP"
         }
       ],
@@ -119,7 +121,7 @@
         {
           "teaching": "practical",
           "component": "Practical Course: Scientific",
-          "rota": "WiSe,",
+          "rota": "WiSe",
           "attendance": "60 h (4 SWS)",
           "selfstudy": "60 h",
           "ects": "4 CP"
@@ -653,7 +655,7 @@
         {
           "teaching": "practical",
           "component": "Practical Course on Mobile and Distributed Systems",
-          "rota": "WiSe,",
+          "rota": "WiSe, SoSe",
           "attendance": "60 h (4 SWS)",
           "selfstudy": "60 h",
           "ects": "4 CP"
@@ -784,7 +786,7 @@
       "grading": "marked",
       "type_of_examination": "Klausur (90-180 Minute) oder mündlich (15-30 Minute) Repeatability: arbitrary, Admission Requirements: none",
       "responsible": "Prof. Dr. Rolf Hennicker",
-      "provider": "Ludwig-Maximilians-University Munich Faculty for Mathematics, Computer Science and Statistics Institute for Computer Science Core Computer Science Programming and Software Engineering Group Ludwig-Maximilians-University Munich Faculty for Mathematics, Computer Science and Statistics Institute for Computer Science Core Computer Science Programming and Software Engineering Group Ludwig-Maximilians-University Munich Faculty for Mathematics, Computer Science and Statistics Institute for Computer Science Core Computer Science Programming and Software Engineering Group Ludwig-Maximilians-University Munich Faculty for Mathematics, Computer Science and Statistics Institute for Computer Science Core Computer Science Programming and Software Engineering Group",
+      "provider": "Ludwig-Maximilians-University Munich Faculty for Mathematics, Computer Science and Statistics Institute for Computer Science Core Computer Science Programming and Software Engineering Group",
       "contents": "For different programming paradigms and different application areas it is necessary to have specifically tailored development techniques. This module gives an overview of software engineering methods for special application areas. These are, in particular, parallel and distributed systems, embedded systems, web applications, as well as systems relying on non-functional properties like performance and security. The module consists of a lecture and of additional exercises in groups. The concepts introduced in the lecture are practiced in the exercises by means of particular software development tasks.",
       "qualification_aims": "The students should become familiar with systematic software development techniques for one of the above mentioned application areas and to apply them to concrete examples. They should get an overview about the basic software engineering methods for this application area and they should be able to propose and asses working solutions for practical problems in this area."
     }
@@ -1321,7 +1323,7 @@
           "rota": "WiSe",
           "attendance": "90 h (6 SWS)",
           "selfstudy": "270 h",
-          "ects": "12"
+          "ects": "12 CP"
         }
       ],
       "type": "elective module with compulsory module components",
@@ -1412,7 +1414,7 @@
         {
           "teaching": "practical",
           "component": "Practical Course on Mobile Business Applications",
-          "rota": "WiSe,",
+          "rota": "WiSe, SoSe",
           "attendance": "90 h (6 SWS)",
           "selfstudy": "90 h",
           "ects": "6 CP"
@@ -1442,7 +1444,7 @@
         {
           "teaching": "lecture",
           "component": "Lecture about iOS Development",
-          "rota": "WiSe,",
+          "rota": "WiSe",
           "attendance": "15 h (1 SWS)",
           "selfstudy": "45 h",
           "ects": "2 CP"
@@ -1450,7 +1452,7 @@
         {
           "teaching": "practical",
           "component": "Practical Course for iOS",
-          "rota": "WiSe,",
+          "rota": "WiSe",
           "attendance": "45 h (3 SWS)",
           "selfstudy": "75 h",
           "ects": "4 CP"
@@ -1482,6 +1484,16 @@
     "name": "Practical Course on Automotive Technologies",
     "inf_code": "INF-AP",
     "fields": {
+      "components": [
+        {
+          "teaching": "practical training",
+          "component": "Practical Course on Automotive Technologies",
+          "rota": "WiSe",
+          "attendance": "30 h (2 SWS)",
+          "selfstudy": "60 h",
+          "ects": "3 CP"
+        }
+      ],
       "type": "elective module with compulsory module components",
       "usability": "This module is offered in the following programmes",
       "time_during_study": "3. Semester",
@@ -1493,7 +1505,7 @@
       "teaching_lang": "German",
       "contents": "The Automotive Technologies module provides a practical introduction to the use of embedded microprocessor systems in the automotive sector, in particular in the areas of powertrain and safety. In particular the requirements in real-time and the constraints of power consumption and memory are addressed. The students will have the opportunity to work with real microprocessors from the automotive environment. After they are put into operation, it is shown how they can be used for digital and analog conversion and the input and output of data. A first system consisting of sensors and actuators is set up by the students. Finally it is practically taught how a cross-device communication using the CAN-bus can be realized. ## The main topics of the course are: - · Introduction and setup of a real system, - · Microarchitecture of real time systems and specific optimizations for embedded applications, - · Periphery: I/O, digital/analog conversion, - · Sensors, actors, - · Communication with the CAN bus. Students work independently and have the opportunity to form small teams. After an introduction to the specific topic area practical problems are solved independently.",
       "prior_knowledge": "Basic knowledge in C programming; Lecture: Computer Architecture",
-      "qualification_aims": "The Automotive Technologies module provides the knowledge about embedded microcontroller systems in the automotive sector. The participants acquire the skills to deal with the specific needs of real-time operation and the limitations in power and memory consumption. The event promotes the interpersonal skills to contribute to software development projects in the automotive industry. In addition the students gain insights to topics of electronical engineering and physics. ## 4 Curricula The course can be started in the winter semester and in the summer semester. For both start semesters curricula are proposed. The plans are only suggestions. Every student is free to follow another curriculum which is compatible with the examination regulations. ## 1. Semester (WiSe) | Shortname | Component | CP | |------------------------------------------------------|------------------------------------------------------|------------------------------------------------------| | You can choose fünf modules from the following list: | You can choose fünf modules from the following list: | You can choose fünf modules from the following list: | | INF-WAL | Scientific Working and Teaching | 6 | | INF-LoSp | Logic and Specification | 6 | | INF-MSE | Methods of Software Engineering | 6 | | INF-DSI | Declarative Languages I | 6 | | INF-AlK | Algorithmics and Complexity | 6 | | | 1 advanced module | 6 | ## 2. Semester (SoSe) | Shortname | Component | CP | |------------------------------------------------------|---------------------------------------------------------|------| | INF-PfTI | Practical Course in Advanced Topics in Computer Science | 6 | | You can choose vier modules from the following list: | You can choose vier modules from the following list: | | | INF-DBSII | Database Systems II | 6 | | INF-FTS | Formal Techniques for Software Development | 6 | | INF-MVS | Mobile and Distributed Systems | 6 | | INF-KDDI | Knowledge Discovery in Databases I | 6 | | INF-ITM | IT-Management | 6 | | INF-SEspA | Software Engineering for Special Application Areas | 6 | | INF-DSII | Declarative Languages II | 6 | | INF-STMDB | Spatial, Temporal and Multimedia Databases | 6 | | | 1 advanced module | 6 | ## 3. Semester (WiSe) | Shortname | Component | CP | |------------------------------------------------------|----------------------------------------------------------|------| | INF-PfTI | Practical Course in Advanced Topics in Computer Science | 6 | | INF-Ma-Sem | Seminar on Special Topics in Computer Science for Master | 6 | | You can choose drei modules from the following list: | You can choose drei modules from the following list: | | | INF-ITS | IT-Security | 6 | | INF-CtTs | Compiler Technique and Type Systems | 6 | | INF-KDDII | Knowledge Discovery in Databases II | 6 | | INF-KRR | Knowledge Representation and Reasoning | 6 | | | 1 advanced module | 6 | ## 4. Semester (SoSe) | Shortname | Component | CP | |-------------|-------------------------------|------| | INF-MA | Master Thesis and Examination | 30 | ## 1. Semester (SoSe) | Shortname | Component | CP | |------------------------------------------------------|------------------------------------------------------|------| | You can choose fünf modules from the following list: | You can choose fünf modules from the following list: | | | INF-WAL | Scientific Working and Teaching | 6 | | INF-DBSII | Database Systems II | 6 | | INF-FTS | Formal Techniques for Software Development | 6 | | INF-MVS | Mobile and Distributed Systems | 6 | | INF-KDDI | Knowledge Discovery in Databases I | 6 | | INF-ITM | IT-Management | 6 | | INF-SEspA | Software Engineering for Special Application Areas | 6 | | INF-STMDB | Spatial, Temporal and Multimedia Databases | 6 | | | 1 advanced module | 6 | ## 2. Semester (WiSe) | Shortname | Component | CP | |------------------------------------------------------|---------------------------------------------------------|------| | INF-PfTI | Practical Course in Advanced Topics in Computer Science | 6 | | You can choose vier modules from the following list: | You can choose vier modules from the following list: | | | INF-LoSp | Logic and Specification | 6 | | INF-MSE | Methods of Software Engineering | 6 | | INF-DSI | Declarative Languages I | 6 | | INF-ITS | IT-Security | 6 | | INF-AlK | Algorithmics and Complexity | 6 | | INF-CtTs | Compiler Technique and Type Systems | 6 | | INF-KDDII | Knowledge Discovery in Databases II | 6 | | INF-KRR | Knowledge Representation and Reasoning | 6 | ## 3. Semester (SoSe) | Shortname | Component | CP | |------------------------------------------------------|----------------------------------------------------------|------| | INF-PfTI | Practical Course in Advanced Topics in Computer Science | 6 | | INF-Ma-Sem | Seminar on Special Topics in Computer Science for Master | 6 | | You can choose drei modules from the following list: | You can choose drei modules from the following list: | | | INF-DBSII | Database Systems II | 6 | | INF-FTS | Formal Techniques for Software Development | 6 | | INF-MVS | Mobile and Distributed Systems | 6 | | INF-DSII | Declarative Languages II | 6 | | | 1 advanced module | 6 | ## 4. Semester (WiSe) | Shortname | Component | CP | |-------------|-------------------------------|------| | INF-MA | Master Thesis and Examination | 30 |"
+      "qualification_aims": "The Automotive Technologies module provides the knowledge about embedded microcontroller systems in the automotive sector. The participants acquire the skills to deal with the specific needs of real-time operation and the limitations in power and memory consumption. The event promotes the interpersonal skills to contribute to software development projects in the automotive industry. In addition the students gain insights to topics of electronical engineering and physics. ## 4 Curricula The course can be started in the winter semester and in the summer semester. For both start semesters curricula are proposed. The plans are only suggestions. Every student is free to follow another curriculum which is compatible with the examination regulations. ## 1. Semester (WiSe) Shortname Component CP ------------------------------------------------------ ------------------------------------------------------ ------------------------------------------------------ You can choose fünf modules from the following list: You can choose fünf modules from the following list: You can choose fünf modules from the following list: INF-WAL Scientific Working and Teaching 6 INF-LoSp Logic and Specification 6 INF-MSE Methods of Software Engineering 6 INF-DSI Declarative Languages I 6 INF-AlK Algorithmics and Complexity 6 1 advanced module 6 ## 2. Semester (SoSe) Shortname Component CP ------------------------------------------------------ --------------------------------------------------------- ------ INF-PfTI Practical Course in Advanced Topics in Computer Science 6 You can choose vier modules from the following list: You can choose vier modules from the following list: INF-DBSII Database Systems II 6 INF-FTS Formal Techniques for Software Development 6 INF-MVS Mobile and Distributed Systems 6 INF-KDDI Knowledge Discovery in Databases I 6 INF-ITM IT-Management 6 INF-SEspA Software Engineering for Special Application Areas 6 INF-DSII Declarative Languages II 6 INF-STMDB Spatial, Temporal and Multimedia Databases 6 1 advanced module 6 ## 3. Semester (WiSe) Shortname Component CP ------------------------------------------------------ ---------------------------------------------------------- ------ INF-PfTI Practical Course in Advanced Topics in Computer Science 6 INF-Ma-Sem Seminar on Special Topics in Computer Science for Master 6 You can choose drei modules from the following list: You can choose drei modules from the following list: INF-ITS IT-Security 6 INF-CtTs Compiler Technique and Type Systems 6 INF-KDDII Knowledge Discovery in Databases II 6 INF-KRR Knowledge Representation and Reasoning 6 1 advanced module 6 ## 4. Semester (SoSe) Shortname Component CP ------------- ------------------------------- ------ INF-MA Master Thesis and Examination 30 ## 1. Semester (SoSe) Shortname Component CP ------------------------------------------------------ ------------------------------------------------------ ------ You can choose fünf modules from the following list: You can choose fünf modules from the following list: INF-WAL Scientific Working and Teaching 6 INF-DBSII Database Systems II 6 INF-FTS Formal Techniques for Software Development 6 INF-MVS Mobile and Distributed Systems 6 INF-KDDI Knowledge Discovery in Databases I 6 INF-ITM IT-Management 6 INF-SEspA Software Engineering for Special Application Areas 6 INF-STMDB Spatial, Temporal and Multimedia Databases 6 1 advanced module 6 ## 2. Semester (WiSe) Shortname Component CP ------------------------------------------------------ --------------------------------------------------------- ------ INF-PfTI Practical Course in Advanced Topics in Computer Science 6 You can choose vier modules from the following list: You can choose vier modules from the following list: INF-LoSp Logic and Specification 6 INF-MSE Methods of Software Engineering 6 INF-DSI Declarative Languages I 6 INF-ITS IT-Security 6 INF-AlK Algorithmics and Complexity 6 INF-CtTs Compiler Technique and Type Systems 6 INF-KDDII Knowledge Discovery in Databases II 6 INF-KRR Knowledge Representation and Reasoning 6 ## 3. Semester (SoSe) Shortname Component CP ------------------------------------------------------ ---------------------------------------------------------- ------ INF-PfTI Practical Course in Advanced Topics in Computer Science 6 INF-Ma-Sem Seminar on Special Topics in Computer Science for Master 6 You can choose drei modules from the following list: You can choose drei modules from the following list: INF-DBSII Database Systems II 6 INF-FTS Formal Techniques for Software Development 6 INF-MVS Mobile and Distributed Systems 6 INF-DSII Declarative Languages II 6 1 advanced module 6 ## 4. Semester (WiSe) Shortname Component CP ------------- ------------------------------- ------ INF-MA Master Thesis and Examination"
     }
   }
 ]
