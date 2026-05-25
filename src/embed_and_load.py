@@ -17,14 +17,13 @@ EMBED_MODEL = "bge-m3"
 VECTOR_SIZE = 1024  # bge-m3 outputs 1024 dimensions
 
 
-# Format cleaning 
 def strip_trailing_page_number(text: str) -> str:
-    """Fields like qualification_aims often end with a stray page number like ' 29'."""
+    """Fields like qualification_aims often end with a stray page number like ' 29 '."""
     return re.sub(r"\s+\d{1,3}\s*$", "", text).strip()
 
 
 def dedupe_repeated_block(text: str) -> str:
-    """The provider field occasionally repeats the same content 2-4 times; deduplicate it."""
+    """The provider field occasionally repeats the same content 2-4 times like in WP 19, deduplicate it."""
     # Split on 'Ludwig-Maximilians' and keep only the first complete block
     parts = re.split(r"(?=Ludwig-Maximilians-University Munich)", text)
     parts = [p.strip() for p in parts if p.strip()]
@@ -42,19 +41,19 @@ def final_clean_fields(fields: dict) -> dict:
     """Apply final cleaning to every field."""
     cleaned = {}
     for k, v in fields.items():
+        if not isinstance(v, str):
+            cleaned[k] = v
+            continue
         v = strip_pipes(v)
         if k == "provider":
             v = dedupe_repeated_block(v)
         if k in ("qualification_aims", "contents", "literature"):
             v = strip_trailing_page_number(v)
-        # 通用：collapse multiple spaces
         v = re.sub(r"\s+", " ", v).strip()
         cleaned[k] = v
     return cleaned
 
-
-# ===== Chunk text assembly =====
-
+# =====  Chunk text assembly =====
 FIELD_ORDER = [
     ("type", "Type"),
     ("time_during_study", "Semester"),
@@ -102,10 +101,26 @@ def build_chunk_text(mod: dict) -> str:
         lines.append("")
         lines.append(f"Literature: {fields['literature']}")
 
+    components = fields.get("components", [])
+    if components:
+        lines.append("")
+        lines.append("Components:")
+        for comp in components:
+            parts = [comp.get("component", "")]
+            if "rota" in comp:
+                parts.append(f"({comp['rota']})")
+            if "attendance" in comp:
+                parts.append(f"Attendance: {comp['attendance']}")
+            if "selfstudy" in comp:
+                parts.append(f"Self-study: {comp['selfstudy']}")
+            if "ects" in comp:
+                parts.append(f"ECTS: {comp['ects']}")
+            lines.append("  - " + " | ".join(p for p in parts if p))
+
     return "\n".join(lines)
 
 
-# ===== Payload (structured metadata for Qdrant filtering) =====
+# ===== Playload (structured metadata for Qdrant filtering) =====
 
 def extract_semesters(time_during_study: str) -> list[int]:
     """Extract [1, 3] from '1. Semester (INF-M-120), 3. Semester (INF-M-120)'."""
@@ -113,20 +128,21 @@ def extract_semesters(time_during_study: str) -> list[int]:
 
 
 def extract_ects_from_components_or_text(mod: dict) -> int | None:
-    """Roughly extract ECTS from raw fields.
-    The components table is not retained in the final fields, but most modules have ECTS=6.
-    Fallback: search for 'X credit points' or 'X CP' hints in contents/qualification_aims.
-    """
-    blob = " ".join(mod["fields"].values())
+    """Extract total ECTS: prefer the components table, fall back to text hints."""
+    components = mod["fields"].get("components", [])
+    if components:
+        total = sum(int(c["ects"]) for c in components if str(c.get("ects", "")).isdigit())
+        if total > 0:
+            return total
+    blob = " ".join(v for v in mod["fields"].values() if isinstance(v, str))
     m = re.search(r"(\d+)\s*credit points are awarded", blob)
     if m:
         return int(m.group(1))
-    # fallback: module P 3 (Master Thesis) = 30 CP; P 1 = 12 CP; most others = 6 CP
     if mod["code"].strip() == "P 3":
         return 30
     if mod["code"].strip() == "P 1":
         return 12
-    return 6  # default for most modules
+    return 6
 
 
 def is_compulsory(mod: dict) -> bool:
