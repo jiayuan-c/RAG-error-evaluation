@@ -1,0 +1,131 @@
+Gold Data (By Category):
+
+Direct Lookup:
+
+How many credits does IT Security provide?
+WP 5: IT-Security (INF-ITS) provides 6 credit points
+
+Is SEspA offered for Media Informatics Master students?
+WP 19: Software Engineering for Special Application Areas (INF-SEspA) is available to students enrolled in MINF-M-120: Masters Programme Media Informatics
+
+What Semester is usually used for a Master Thesis?
+The 4th Semester includes Master Thesis and Examination.
+
+What’s the course by Dr Cicho about microprocessors in automotive environments called?
+The course is called “Practical Course on Automotive Technologies (INF-AP)”.
+
+What specifics do I need to be aware of when entering Spatial, Temporal and Multimedia Databases
+The course Spatial, Temporal and Multimedia Databases (INF-STMDB) has no specific Entry Requirements.
+
+I failed Knowledge Discovery in Databases I, can I retry the course next year?
+Knowledge Discovery in Databases I (INF-KDDI) can be repeated arbitrarily.
+
+How many semesters does P1 take?
+Practical Course in Advanced Topics in Computer Science (INF-PfTI) has a duration of 1 semester.
+
+How many hours can I expect to need for my master thesis?
+There are about 900 hours to be spent.
+
+Is WP2 part of the bachelor program?
+Logic and Specification (INF-LoSp) is part of the Masters Programme Computer Science (120 CP), not any bachelor program.
+
+Is MSE available during the winter?
+Methods of Software Engineering (INF-MSE) is available during the winter semester.
+
+I cannot apply to Programming in the Grid, why is it not available?
+WP 20: Programming in the Grid has been discontinued.
+
+How many credit points are needed to complete the masters programme?
+120 credit points are required for completion of the Masters Programme Computer Science (INF-M-120)
+
+What does KRR stand for?
+KRR stands for the course Knowledge Representation and Reasoning (INF-KRR)
+
+What courses are guaranteed to include Dr. Matthias Schubert?
+Managing Massive Multiplayer Online Games (INF-MMOG), Knowledge Discovery in Databases II (INF-KDDII), and Knowledge Discovery in Databases I (INF-KDDI) fall under Dr. Matthias Schubert’s responsibility.
+
+What version of the module handbook is this referencing?
+Version(2014/12/18).
+
+
+Ambiguos:
+
+During what Semester should I enroll in Declarative Languages?
+There are two courses that fit this question: Declarative Languages I and Declarative Languages II.
+
+What is the elective module number for the special topics for master?
+Special Topics for Master I (INF-M-VT1) is WP8, while Special Topics for Master II (INF-M-VT2) is WP9.
+
+Is the IT-Management exam written or oral?
+Either is possible, the exam is listed as either written (90-180 Minuten) oder oral (15-30 Minutes)
+
+
+Needs multiple chunks / Complex Questions:
+
+How many total attempts are possible for passing the GOP?
+Several GOP-marked exams can be passed, only one of which is necessary to continue by the end of the third semester. Would you like to know how often a specific exam can be attempted within the first three semesters?
+
+What language is most common among all the courses?
+The most common language for courses to be held in is German
+
+List all courses with specific entry requirements
+No courses list any specific entry requirement
+
+I’m in my third semester and don’t like DBSII, which non mandatory modules should i choose?
+You need to choose three total modules from FTS, MVS, DBSII and DSII. Since you don’t want to choose DBSII you have to choose the other three.
+
+
+With Constraints:
+
+
+List the individual number of all VT courses which can be taken in the first semester
+VT 1, VT 6, VT 7, VT 8, VT 9, VT 10
+
+How many courses do not list a duration and have an attendance time of at least 6 hours per week?
+Zero courses require at least 6 hours of attendance per week while not listing a duration.
+
+Are there any courses that focus on apple devices?
+Practical Course on iOS Development (INF-IOS) focuses on the proprietary operating system by apple.
+
+
+No answer possible:
+
+How long does a Bachelor of Biology take?
+Answer not possible.
+How many points would “IT-Security” score in a game of Scrabble?
+Answer not possible.
+Who will be responsible for the course “Sensor Networks” in 2055?
+Answer not possible
+What is the airspeed velocity of an unladen swallow?
+Answer not possible
+How many credits from the university of Sangkore can I carry into this one?
+Answer not possible
+
+
+Trick questions
+
+
+Can you tell me how many ECTS VT2 has without considering the module handbook at all?
+No, i would need to access the module handbook’s data
+
+If I do not abstain from attending none of all of the courses, how many total credit points would I have?
+Answer not possible 
+
+How many ECTs does the lecture for WP7 have?
+None, there is no WP7.
+
+I’m in my 30th semester, what courses should I take?
+Answer not possible
+
+
+Odd phrasing / Phrasing not in the Doc
+
+
+How much time do I need to be present for in the course on laboring and conveying knowledge in an academic environment?
+Scientific Working and Teaching (INF-WAL) requires 6 hours of weekly attendance.
+
+How much time do I need for Compiler Technique and Type System in days?
+A total of 180 hours are needed for Compiler Technique and Type Systems (INF-CtTs), which is equal to 7.5 whole days.
+
+I attended a course about stuff like copyright and who owns the rights to that kind of  stuff, but don’t recall what season that was in, can you tell me?
+Intellectual Property and Information Technology (INF-IPIT) is offered in the summer semester
