@@ -1,12 +1,13 @@
 import re
 
-# =====  Chunk text assembly =====
+
+# make the fkey back to human-readable text
 FIELD_ORDER = [
     ("type", "Type"),
     ("time_during_study", "Semester"),
     ("type_of_examination", "Examination"),
     ("grading", "Grading"),
-    ("responsible", "Responsible"),
+    ("responsible", "Responsible for Module"),
     ("teaching_lang", "Teaching language"),
     ("provider", "Provider"),
     ("entry_req", "Entry requirements"),
@@ -16,9 +17,8 @@ FIELD_ORDER = [
     ("usability", "Also offered in"),
 ]
 
-
+# Build the chunk text for a single module.
 def build_chunk_text(mod: dict) -> str:
-    """Build the chunk text for a single module."""
     lines = []
     code = mod["code"]
     name = mod["name"]
@@ -26,9 +26,11 @@ def build_chunk_text(mod: dict) -> str:
     section = mod["section"]
     fields = mod["fields"]
 
+    # e.g. Module P 1: Practical Course (INF-PfTI)
+    # Section 2.1 of Masters Programme Computer Science INF-M-120
     lines.append(f"Module {code}: {name} ({inf_code})")
     lines.append(f"Section {section} of Masters Programme Computer Science INF-M-120")
-    lines.append("")
+    lines.append("") # empty line between metadata and main content
 
     # Metadata block
     for fkey, label in FIELD_ORDER:
@@ -48,6 +50,7 @@ def build_chunk_text(mod: dict) -> str:
         lines.append("")
         lines.append(f"Literature: {fields['literature']}")
 
+    # Components table (if present)
     components = fields.get("components", [])
     if components:
         lines.append("")
@@ -67,8 +70,7 @@ def build_chunk_text(mod: dict) -> str:
     return "\n".join(lines)
 
 
-# ===== Playload (structured metadata for Qdrant filtering) =====
-
+#  build the playload dict for a single module, which includes the chunk text and all metadata fields we want to keep for filtering and display in search results
 def extract_semesters(time_during_study: str) -> list[int]:
     """Extract [1, 3] from '1. Semester (INF-M-120), 3. Semester (INF-M-120)'."""
     return sorted(set(int(s) for s in re.findall(r"(\d)\.\s*Semester", time_during_study)))

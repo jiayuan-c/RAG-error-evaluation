@@ -1,0 +1,8 @@
+# Requires Python >= 3.10 
+numpy
+torch
+sentence-transformers
+docling==2.14.0
+streamlit
+google-genai
+python-dotenv
