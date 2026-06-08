@@ -1,13 +1,13 @@
 """
-search_bm25.py — BM25-only retrieval over the parsed modules index.
+retriever_bm25.py — BM25-only retrieval over the parsed modules index.
 
 Dependencies:
     pip install rank-bm25
 
 Usage:
     # Index is built once at import / first query, then cached in memory.
-    python search_bm25.py                   # runs built-in demo queries
-    python search_bm25.py "machine learning"  # single query from CLI
+    python retriever_bm25.py                   # runs built-in demo queries
+    python retriever_bm25.py "machine learning"  # single query from CLI
 """
 
 from __future__ import annotations
