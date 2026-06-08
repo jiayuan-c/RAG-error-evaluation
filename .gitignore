@@ -1,0 +1,18 @@
+# Built index artifacts (regenerate with: python src/build_index.py)
+data/index/
+
+# Qdrant local storage (only if you experiment with the Qdrant approach)
+data/qdrant/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Env / secrets
+.env
+
+# OS
+.DS_Store
