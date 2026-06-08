@@ -17,6 +17,7 @@ PDF ─clean.py─> modules.json ─build_index.py─> data/index/ ─app.py─>
 - **retriever_dense.py** — cosine (dot-product) search over the vectors
 - **generator.py** — Gemini answer generation
 - **app.py** — Streamlit UI: retrieve → answer + references
+- **BM25_search.py** — sparse retrieval BM25 as baseline
 
 ## Setup
 
