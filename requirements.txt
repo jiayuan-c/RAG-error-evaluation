@@ -6,3 +6,5 @@ docling==2.14.0
 streamlit
 google-genai
 python-dotenv
+streamlit
+rank-bm25
