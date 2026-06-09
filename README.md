@@ -14,10 +14,12 @@ PDF ─clean.py─> modules.json ─build_index.py─> data/index/ ─app.py─>
 - **build_index.py** — encode chunks → `data/index/chunks.json` + `doc_embeddings.npy`
 - **encoder.py** — `bge-m3` text → vector (auto-picks CUDA / MPS / CPU)
 - **index_io.py** — load the index back; `Query` container
+- **retriever_bm25.py** — sparse retrieval BM25 as baseline
 - **retriever_dense.py** — cosine (dot-product) search over the vectors
+- **retriever_hybrid.py** — combine sparse and dense retrieval
 - **generator.py** — Gemini answer generation
 - **app.py** — Streamlit UI: retrieve → answer + references
-- **BM25_search.py** — sparse retrieval BM25 as baseline
+
 
 ## Setup
 
