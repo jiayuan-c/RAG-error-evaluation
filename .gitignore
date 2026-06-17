@@ -18,4 +18,5 @@ env/
 .DS_Store
 
 # IDE
-.idea
+.idea/
+*.iml
