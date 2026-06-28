@@ -25,7 +25,7 @@
               "type": "lookup" 
 },
          {
-              "question": "What specifics do I need to be aware of when entering Spatial, Temporal, and Multimedia Databases",
+              "question": "What specifics do I need to be aware of when entering Spatial, Temporal, and Multimedia Databases?",
               "gold_module": "INF-STMDB",
               "gold_answer": "None",
               "type": "lookup" 
@@ -82,7 +82,7 @@
               "question": "What courses are guaranteed to include Dr. Matthias Schubert?",
               "gold_module": ["INF-MMOG", "INF-KDDI", "INF-KDDII"],
               "gold_answer": "Managing Massive Multiplayer Online Games, Knowledge Discovery in Databases I, and Knowledge Discovery in Databases II",
-              "type": ["lookup","multi-chunck"] 
+              "type": ["lookup","multi-chunk"] 
 },
          {
               "question": "What version of the module handbook is this referencing?",
@@ -91,7 +91,7 @@
               "type": "lookup" 
 },
         {
-              "question": "I’m in my third semester and don’t like DBSII, which non mandatory modules should i choose?",
+              "question": "I’m in my third semester and don’t like DBSII, which non mandatory modules should I choose?",
               "gold_module": "4 Curricula",
               "gold_answer": "FTS, MVS, and DSII",
               "type": "lookup" 
@@ -100,13 +100,13 @@
               "question": "During what Semester should I enroll in Declarative Languages?",
               "gold_module": ["IINF-DSI","IINF-DSII"],
               "gold_answer": "Declarative Languages I in semester 1, Declarative Languages II in semester 2",
-              "type": ["ambiguous","multi-chunck"] 
+              "type": ["ambiguous","multi-chunk"] 
 },
         {
               "question": "What is the elective module number for the special topics for master?",
               "gold_module": ["INF-M-VT","INF-M-VT2"],
               "gold_answer": "WP8 or WP9 for Special Topics 1 and 2, respectively",
-              "type": ["ambiguous","multi-chunck"] 
+              "type": ["ambiguous","multi-chunk"] 
 },
         {
               "question": "Is the IT-Management exam written or oral?",
@@ -123,7 +123,7 @@
         {
               "question": "What language is most common among all the courses?",
               "gold_module": "1 Explanations",
-              "gold_answer": "",
+              "gold_answer": "German",
               "type": "multi-chunk" 
 },
         {
@@ -136,7 +136,7 @@
               "question": "List the individual number of all VT courses which can be taken in the first semester",
               "gold_module": ["INF-MK","INF-VR","INF-VS","INF-CG","INF-MMOG","INF-HC"],
               "gold_answer": "VT 1, VT 6, VT 7, VT 8, VT 9, and VT 10",
-              "type": ["constraints","multi-chunck"] 
+              "type": ["constraints","multi-chunk"] 
 },
         {
               "question": "How many courses do not list a duration and have an attendance time of at least 6 hours per week?",
@@ -145,7 +145,7 @@
               "type": "constraints" 
 },
         {
-              "question": "Are there any courses that focus on apple devices?",
+              "question": "Are there any courses that focus on Apple devices?",
               "gold_module": "INF-IOS",
               "gold_answer": "Practical Course on iOS Development",
               "type": "constraints" 
