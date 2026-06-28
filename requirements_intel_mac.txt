@@ -1,0 +1,12 @@
+# Requires Python >= 3.10 (tested on 3.11)
+# NOTE for Intel Mac (x86_64): PyTorch officially stopped publishing new
+# builds for macOS x86_64 after 2.2.2 — do not bump torch past this on Intel Macs.
+numpy<2,==1.26.4
+torch==2.2.2
+transformers==4.49.0
+sentence-transformers
+docling==2.14.0
+streamlit
+google-genai
+python-dotenv
+rank-bm25

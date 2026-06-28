@@ -155,7 +155,27 @@ def main() -> None:
     for query, kwargs in demo_queries:
         results = index.search(query, top_k=3, **kwargs)
         print_results(results, f"{query}  [filters={kwargs}]")
+        
+class BM25Retriever:
+    """Adapter exposing BM25Index via the shared retriever interface
+    (Query in -> list[(chunk_index, score)] out), as required by app.py."""
+
+    name = "bm25"
+
+    def __init__(self, chunks: list[dict[str, Any]]) -> None:
+        # chunks comes from index_io.load_chunks() — same list app.py uses,
+        # so the indices we return line up with chunks[i] in app.py.
+        self.chunks = chunks
+        corpus = [tokenise(c["text"]) for c in chunks]
+        self.bm25 = BM25Okapi(corpus)
+
+    def search(self, query: "Query", k: int = 10) -> list[tuple[int, float]]:
+        query_tokens = tokenise(query.text)
+        scores = self.bm25.get_scores(query_tokens)
+        ranked = sorted(range(len(scores)), key=lambda i: scores[i], reverse=True)
+        return [(i, float(scores[i])) for i in ranked[:k]]    
 
 
 if __name__ == "__main__":
     main()
+
