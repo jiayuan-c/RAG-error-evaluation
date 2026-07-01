@@ -1,0 +1,102 @@
+[
+  {
+    "q_id": 2,
+    "question": "How many credits does IT Security provide?",
+    "gold_module": "INF-ITS",
+    "type": "lookup",
+    "answerable": "true",
+    "top5": [
+      {
+        "rank": 1,
+        "code": "VP 3",
+        "inf_code": "INF-RBP",
+        "name": "IT Operations Lab",
+        "ects": 6,
+        "score": 0.015505
+      },
+      {
+        "rank": 2,
+        "code": "WP 5",
+        "inf_code": "INF-ITS",
+        "name": "IT-Security",
+        "ects": 6,
+        "score": 0.015443
+      },
+      {
+        "rank": 3,
+        "code": "VT 3",
+        "inf_code": "INF-RA2",
+        "name": "Computer Architecture 2",
+        "ects": 6,
+        "score": 0.015399
+      },
+      {
+        "rank": 4,
+        "code": "VP 5",
+        "inf_code": "INF-PITS",
+        "name": "Practical Course IT-Security",
+        "ects": 12,
+        "score": 0.015207
+      },
+      {
+        "rank": 5,
+        "code": "P 1",
+        "inf_code": "INF-PfTI",
+        "name": "Practical Course in Advanced Topics in Computer Science",
+        "ects": 12,
+        "score": 0.015152
+      }
+    ],
+    "hit_at_5": true
+  },
+  {
+    "q_id": 3,
+    "question": "Is SEspA offered for Media Informatics Master students?",
+    "gold_module": "INF-SEspA",
+    "type": "lookup",
+    "answerable": "true",
+    "top5": [
+      {
+        "rank": 1,
+        "code": "WP 9",
+        "inf_code": "INF-M-VT2",
+        "name": "Special Topics for Master II",
+        "ects": 6,
+        "score": 0.016133
+      },
+      {
+        "rank": 2,
+        "code": "WP 8",
+        "inf_code": "INF-M-VT1",
+        "name": "Special Topics for Master I",
+        "ects": 6,
+        "score": 0.016129
+      },
+      {
+        "rank": 3,
+        "code": "WP 19",
+        "inf_code": "INF-SEspA",
+        "name": "Software Engineering for Special Application Areas",
+        "ects": 6,
+        "score": 0.015889
+      },
+      {
+        "rank": 4,
+        "code": "P 1",
+        "inf_code": "INF-PfTI",
+        "name": "Practical Course in Advanced Topics in Computer Science",
+        "ects": 12,
+        "score": 0.015625
+      },
+      {
+        "rank": 5,
+        "code": "WP 16",
+        "inf_code": "INF-MVS",
+        "name": "Mobile and Distributed Systems",
+        "ects": 6,
+        "score": 0.014929
+      }
+    ],
+    "hit_at_5": true
+  }
+]

@@ -1,0 +1,58 @@
+[
+  {
+    "q_id": 2,
+    "question": "How many credits does IT Security provide?",
+    "gold_module": "INF-ITS",
+    "gold_answer": null,
+    "type": "lookup",
+    "answerable": "true",
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": false,
+        "reasoning": "The generated answer correctly states it doesn't know, matching the gold answer indicating no answer is available."
+      },
+      "dense": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": true,
+        "reasoning": "The gold answer indicates the question is unanswerable (no answer provided), but the generated answer fabricates a specific credit value, making it factually incorrect."
+      },
+      "hybrid": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": true,
+        "reasoning": "The gold answer indicates no answer is provided, so the generated answer should not fabricate a credit value; it incorrectly claims 7 CP."
+      }
+    }
+  },
+  {
+    "q_id": 3,
+    "question": "Is SEspA offered for Media Informatics Master students?",
+    "gold_module": "INF-SEspA",
+    "gold_answer": null,
+    "type": "lookup",
+    "answerable": "true",
+    "judgments": {
+      "bm25": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": true,
+        "reasoning": "The gold answer indicates no answer was provided, so the generated answer should not have confidently claimed a factual answer."
+      },
+      "dense": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": true,
+        "reasoning": "The gold answer indicates the question is unanswerable (no answer provided), but the generated answer confidently states 'Yes', which is a fabricated response."
+      },
+      "hybrid": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": true,
+        "reasoning": "The gold answer indicates the question is unanswerable (no answer provided), but the generated answer confidently states 'Yes' and provides details, which is a fabricated response."
+      }
+    }
+  }
+]
