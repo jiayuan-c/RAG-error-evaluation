@@ -1,0 +1,412 @@
+[
+  {
+    "gold": "INF-PfTI",
+    "name": "Practical Course in Advanced Topics in Computer Science",
+    "identifiers": {
+      "full_name": "Practical Course in Advanced Topics in Computer Science",
+      "acronym": "PCATCS",
+      "official_code": "INF-PfTI",
+      "position_code": "P1"
+    }
+  },
+  {
+    "gold": "INF-Ma-Sem",
+    "name": "Seminar on Special Topics in Computer Science for Master",
+    "identifiers": {
+      "full_name": "Seminar on Special Topics in Computer Science for Master",
+      "acronym": "SSTCSM",
+      "official_code": "INF-Ma-Sem",
+      "position_code": "P2"
+    }
+  },
+  {
+    "gold": "INF-MA",
+    "name": "Master Thesis and Examination",
+    "identifiers": {
+      "full_name": "Master Thesis and Examination",
+      "acronym": "MTE",
+      "official_code": "INF-MA",
+      "position_code": "P3"
+    }
+  },
+  {
+    "gold": "INF-WAL",
+    "name": "Scientific Working and Teaching",
+    "identifiers": {
+      "full_name": "Scientific Working and Teaching",
+      "acronym": "SWT",
+      "official_code": "INF-WAL",
+      "position_code": "WP1"
+    }
+  },
+  {
+    "gold": "INF-LoSp",
+    "name": "Logic and Specification",
+    "identifiers": {
+      "full_name": "Logic and Specification",
+      "acronym": "LS",
+      "official_code": "INF-LoSp",
+      "position_code": "WP2"
+    }
+  },
+  {
+    "gold": "INF-MSE",
+    "name": "Methods of Software Engineering",
+    "identifiers": {
+      "full_name": "Methods of Software Engineering",
+      "acronym": "MSE",
+      "official_code": "INF-MSE",
+      "position_code": "WP3"
+    }
+  },
+  {
+    "gold": "INF-DSI",
+    "name": "Declarative Languages I",
+    "identifiers": {
+      "full_name": "Declarative Languages I",
+      "acronym": "DLI",
+      "official_code": "INF-DSI",
+      "position_code": "WP4"
+    }
+  },
+  {
+    "gold": "INF-ITS",
+    "name": "IT-Security",
+    "identifiers": {
+      "full_name": "IT-Security",
+      "acronym": "ITS",
+      "official_code": "INF-ITS",
+      "position_code": "WP5"
+    }
+  },
+  {
+    "gold": "INF-EGC",
+    "name": "Introduction to Grid-Computing",
+    "identifiers": {
+      "full_name": "Introduction to Grid-Computing",
+      "acronym": "IGC",
+      "official_code": "INF-EGC",
+      "position_code": "WP6"
+    }
+  },
+  {
+    "gold": "INF-M-VT1",
+    "name": "Special Topics for Master I",
+    "identifiers": {
+      "full_name": "Special Topics for Master I",
+      "acronym": "STMI",
+      "official_code": "INF-M-VT1",
+      "position_code": "WP8"
+    }
+  },
+  {
+    "gold": "INF-M-VT2",
+    "name": "Special Topics for Master II",
+    "identifiers": {
+      "full_name": "Special Topics for Master II",
+      "acronym": "STMII",
+      "official_code": "INF-M-VT2",
+      "position_code": "WP9"
+    }
+  },
+  {
+    "gold": "INF-AlK",
+    "name": "Algorithmics and Complexity",
+    "identifiers": {
+      "full_name": "Algorithmics and Complexity",
+      "acronym": "AC",
+      "official_code": "INF-AlK",
+      "position_code": "WP10"
+    }
+  },
+  {
+    "gold": "INF-CtTs",
+    "name": "Compiler Technique and Type Systems",
+    "identifiers": {
+      "full_name": "Compiler Technique and Type Systems",
+      "acronym": "CTTS",
+      "official_code": "INF-CtTs",
+      "position_code": "WP11"
+    }
+  },
+  {
+    "gold": "INF-KDDII",
+    "name": "Knowledge Discovery in Databases II",
+    "identifiers": {
+      "full_name": "Knowledge Discovery in Databases II",
+      "acronym": "KDDII",
+      "official_code": "INF-KDDII",
+      "position_code": "WP12"
+    }
+  },
+  {
+    "gold": "INF-KRR",
+    "name": "Knowledge Representation and Reasoning",
+    "identifiers": {
+      "full_name": "Knowledge Representation and Reasoning",
+      "acronym": "KRR",
+      "official_code": "INF-KRR",
+      "position_code": "WP13"
+    }
+  },
+  {
+    "gold": "INF-DBSII",
+    "name": "Database Systems II",
+    "identifiers": {
+      "full_name": "Database Systems II",
+      "acronym": "DSII",
+      "official_code": "INF-DBSII",
+      "position_code": "WP14"
+    }
+  },
+  {
+    "gold": "INF-FTS",
+    "name": "Formal Techniques for Software Development",
+    "identifiers": {
+      "full_name": "Formal Techniques for Software Development",
+      "acronym": "FTSD",
+      "official_code": "INF-FTS",
+      "position_code": "WP15"
+    }
+  },
+  {
+    "gold": "INF-MVS",
+    "name": "Mobile and Distributed Systems",
+    "identifiers": {
+      "full_name": "Mobile and Distributed Systems",
+      "acronym": "MDS",
+      "official_code": "INF-MVS",
+      "position_code": "WP16"
+    }
+  },
+  {
+    "gold": "INF-KDDI",
+    "name": "Knowledge Discovery in Databases I",
+    "identifiers": {
+      "full_name": "Knowledge Discovery in Databases I",
+      "acronym": "KDDI",
+      "official_code": "INF-KDDI",
+      "position_code": "WP17"
+    }
+  },
+  {
+    "gold": "INF-ITM",
+    "name": "IT-Management",
+    "identifiers": {
+      "full_name": "IT-Management",
+      "acronym": "ITM",
+      "official_code": "INF-ITM",
+      "position_code": "WP18"
+    }
+  },
+  {
+    "gold": "INF-SEspA",
+    "name": "Software Engineering for Special Application Areas",
+    "identifiers": {
+      "full_name": "Software Engineering for Special Application Areas",
+      "acronym": "SESAA",
+      "official_code": "INF-SEspA",
+      "position_code": "WP19"
+    }
+  },
+  {
+    "gold": "INF-DSII",
+    "name": "Declarative Languages II",
+    "identifiers": {
+      "full_name": "Declarative Languages II",
+      "acronym": "DLII",
+      "official_code": "INF-DSII",
+      "position_code": "WP21"
+    }
+  },
+  {
+    "gold": "INF-STMDB",
+    "name": "Spatial, Temporal and Multimedia Databases",
+    "identifiers": {
+      "full_name": "Spatial, Temporal and Multimedia Databases",
+      "acronym": "STMD",
+      "official_code": "INF-STMDB",
+      "position_code": "WP22"
+    }
+  },
+  {
+    "gold": "INF-MK",
+    "name": "Mobile Communication",
+    "identifiers": {
+      "full_name": "Mobile Communication",
+      "acronym": "MC",
+      "official_code": "INF-MK",
+      "position_code": "VT1"
+    }
+  },
+  {
+    "gold": "INF-SN",
+    "name": "Sensor Networks",
+    "identifiers": {
+      "full_name": "Sensor Networks",
+      "acronym": "SN",
+      "official_code": "INF-SN",
+      "position_code": "VT2"
+    }
+  },
+  {
+    "gold": "INF-RA2",
+    "name": "Computer Architecture 2",
+    "identifiers": {
+      "full_name": "Computer Architecture 2",
+      "acronym": "CA2",
+      "official_code": "INF-RA2",
+      "position_code": "VT3"
+    }
+  },
+  {
+    "gold": "INF-IPIT",
+    "name": "Intellectual Property and Information Technology",
+    "identifiers": {
+      "full_name": "Intellectual Property and Information Technology",
+      "acronym": "IPIT",
+      "official_code": "INF-IPIT",
+      "position_code": "VT4"
+    }
+  },
+  {
+    "gold": "MINF-MMLLS",
+    "name": "Multimedia Teaching and Learning Systems",
+    "identifiers": {
+      "full_name": "Multimedia Teaching and Learning Systems",
+      "acronym": "MTLS",
+      "official_code": "MINF-MMLLS",
+      "position_code": "VT5"
+    }
+  },
+  {
+    "gold": "INF-VR",
+    "name": "Virtual Reality",
+    "identifiers": {
+      "full_name": "Virtual Reality",
+      "acronym": "VR",
+      "official_code": "INF-VR",
+      "position_code": "VT6"
+    }
+  },
+  {
+    "gold": "INF-VS",
+    "name": "Virtualized Systems",
+    "identifiers": {
+      "full_name": "Virtualized Systems",
+      "acronym": "VS",
+      "official_code": "INF-VS",
+      "position_code": "VT7"
+    }
+  },
+  {
+    "gold": "INF-CG",
+    "name": "Computational Geometry and Locational Reasoning",
+    "identifiers": {
+      "full_name": "Computational Geometry and Locational Reasoning",
+      "acronym": "CGLR",
+      "official_code": "INF-CG",
+      "position_code": "VT8"
+    }
+  },
+  {
+    "gold": "INF-MMOG",
+    "name": "Managing Massive Multiplayer Online Games",
+    "identifiers": {
+      "full_name": "Managing Massive Multiplayer Online Games",
+      "acronym": "MMMOG",
+      "official_code": "INF-MMOG",
+      "position_code": "VT9"
+    }
+  },
+  {
+    "gold": "INF-HC",
+    "name": "Human Computation",
+    "identifiers": {
+      "full_name": "Human Computation",
+      "acronym": "HC",
+      "official_code": "INF-HC",
+      "position_code": "VT10"
+    }
+  },
+  {
+    "gold": "INF-PAC",
+    "name": "Practical Course Advanced Computing",
+    "identifiers": {
+      "full_name": "Practical Course Advanced Computing",
+      "acronym": "PCAC",
+      "official_code": "INF-PAC",
+      "position_code": "VP1"
+    }
+  },
+  {
+    "gold": "INF-PCGA",
+    "name": "Parallel Computing: Foundations and Applications",
+    "identifiers": {
+      "full_name": "Parallel Computing: Foundations and Applications",
+      "acronym": "PCFA",
+      "official_code": "INF-PCGA",
+      "position_code": "VP2"
+    }
+  },
+  {
+    "gold": "INF-RBP",
+    "name": "IT Operations Lab",
+    "identifiers": {
+      "full_name": "IT Operations Lab",
+      "acronym": "ITOL",
+      "official_code": "INF-RBP",
+      "position_code": "VP3"
+    }
+  },
+  {
+    "gold": "INF-PRN",
+    "name": "Practical Course Computer Networks",
+    "identifiers": {
+      "full_name": "Practical Course Computer Networks",
+      "acronym": "PCCN",
+      "official_code": "INF-PRN",
+      "position_code": "VP4"
+    }
+  },
+  {
+    "gold": "INF-PITS",
+    "name": "Practical Course IT-Security",
+    "identifiers": {
+      "full_name": "Practical Course IT-Security",
+      "acronym": "PCITS",
+      "official_code": "INF-PITS",
+      "position_code": "VP5"
+    }
+  },
+  {
+    "gold": "INF-MBA",
+    "name": "Practical Course on Innovative Mobile Business Applications",
+    "identifiers": {
+      "full_name": "Practical Course on Innovative Mobile Business Applications",
+      "acronym": "PCIMBA",
+      "official_code": "INF-MBA",
+      "position_code": "VP6"
+    }
+  },
+  {
+    "gold": "INF-IOS",
+    "name": "Practical Course on iOS Development",
+    "identifiers": {
+      "full_name": "Practical Course on iOS Development",
+      "acronym": "PCIOSD",
+      "official_code": "INF-IOS",
+      "position_code": "VP7"
+    }
+  },
+  {
+    "gold": "INF-AP",
+    "name": "Practical Course on Automotive Technologies",
+    "identifiers": {
+      "full_name": "Practical Course on Automotive Technologies",
+      "acronym": "PCAT",
+      "official_code": "INF-AP",
+      "position_code": "VP8"
+    }
+  }
+]
