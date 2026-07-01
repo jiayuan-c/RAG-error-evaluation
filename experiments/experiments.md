@@ -10,7 +10,7 @@
     {
       "question": "How many credits does IT Security provide?",
       "gold_module": "INF-ITS",
-      "gold_answer": "6 ECTs"
+      "gold_answer": "6 ECTs",
       "type": "lookup",
       "answerable": true
     }
