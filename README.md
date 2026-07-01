@@ -78,6 +78,12 @@ for i, score in r.search(q, k=5):
     print(round(score, 3), chunks[i]["code"], chunks[i]["name"])
 PY
 ```
+## data
+### benchmarks
+Use `src/build_controlled_modules.py` to create structured module metadata, save the results 
+in `data/benchmark2/controlled_modules.json`. Then manually check and change some details to fit our task more.
+For example the acronym of ‘Practical Course on iOS Development’ module is marked as ‘PCIOSD’ instead of ‘PCOSD’, 
+and ‘Computer Architecture 2’ is marked as ‘CA2’ instead of ‘CA’.
 
 ## adding a retriever (BM25 / Hybrid)
 
