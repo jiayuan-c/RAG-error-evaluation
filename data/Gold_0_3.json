@@ -1,0 +1,226 @@
+{
+    "Queries" : [
+        {
+              "question": "How many credits does IT Security provide?",
+              "gold_module": "INF-ITS",
+              "gold_answer": "6 ECTS",
+              "type": "lookup" 
+},
+        {
+              "question": "Is SEspA offered for Media Informatics Master students?",
+              "gold_module": "INF-SEspA",
+              "gold_answer": "Yes",
+              "type": "lookup" 
+},
+        {
+              "question": "What Semester is usually used for a Master Thesis?",
+              "gold_module": "INF-MA",
+              "gold_answer": "4th Semester",
+              "type": "lookup" 
+},
+         {
+              "question": "What’s the course by Dr Cicho about microprocessors in automotive environments called?",
+              "gold_module": "INF-AP",
+              "gold_answer": "Practical Course on Automotive Technologies",
+              "type": "lookup" 
+},
+         {
+              "question": "What specifics do I need to be aware of when entering Spatial, Temporal, and Multimedia Databases?",
+              "gold_module": "INF-STMDB",
+              "gold_answer": "None",
+              "type": "lookup" 
+},
+         {
+              "question": "I failed Knowledge Discovery in Databases I, can I retry the course next year?",
+              "gold_module": "INF-KDDI",
+              "gold_answer": "Yes",
+              "type": "lookup" 
+},
+         {
+              "question": "How many semesters does P1 take?",
+              "gold_module": "INF-PfTI",
+              "gold_answer": "1 Semester",
+              "type": "lookup" 
+},
+         {
+              "question": "How many hours can I expect to need for my master thesis?",
+              "gold_module": "INF-MA",
+              "gold_answer": "900 hours",
+              "type": "lookup" 
+},
+         {
+              "question": "Is WP2 part of the bachelor program?",
+              "gold_module": "INF-LoSp",
+              "gold_answer": "No",
+              "type": "lookup" 
+},
+         {
+              "question": "Is MSE available during the winter?",
+              "gold_module": "INF-MSE",
+              "gold_answer": "Yes",
+              "type": "lookup" 
+},
+         {
+              "question": "I cannot apply to Programming in the Grid, why is it not available?",
+              "gold_module": "About the Programme of Studies",
+              "gold_answer": "Programming in the Grid has been discontinued",
+              "type": "lookup" 
+},
+         {
+              "question": "How many credit points are needed to complete the masters programme?",
+              "gold_module": "INF-M-120",
+              "gold_answer": "120 ECTS",
+              "type": "lookup" 
+},
+         {
+              "question": "What does KRR stand for?",
+              "gold_module": "INF-KRR",
+              "gold_answer": "Knowledge Representation and Reasoning",
+              "type": "lookup" 
+},
+         {
+              "question": "What courses are guaranteed to include Dr. Matthias Schubert?",
+              "gold_module": ["INF-MMOG", "INF-KDDI", "INF-KDDII"],
+              "gold_answer": "Managing Massive Multiplayer Online Games, Knowledge Discovery in Databases I, and Knowledge Discovery in Databases II",
+              "type": ["lookup","multi-chunk"] 
+},
+         {
+              "question": "What version of the module handbook is this referencing?",
+              "gold_module": "INF-M-120",
+              "gold_answer": "Version(2014/12/18)",
+              "type": "lookup" 
+},
+        {
+              "question": "I’m in my third semester and don’t like DBSII, which non mandatory modules should I choose?",
+              "gold_module": "4 Curricula",
+              "gold_answer": "FTS, MVS, and DSII",
+              "type": "lookup" 
+},
+        {
+              "question": "During what Semester should I enroll in Declarative Languages?",
+              "gold_module": ["IINF-DSI","IINF-DSII"],
+              "gold_answer": "Declarative Languages I in semester 1, Declarative Languages II in semester 2",
+              "type": ["ambiguous","multi-chunk"] 
+},
+        {
+              "question": "What is the elective module number for the special topics for master?",
+              "gold_module": ["INF-M-VT","INF-M-VT2"],
+              "gold_answer": "WP8 or WP9 for Special Topics 1 and 2, respectively",
+              "type": ["ambiguous","multi-chunk"] 
+},
+        {
+              "question": "Is the IT-Management exam written or oral?",
+              "gold_module": "INF-ITM",
+              "gold_answer": "Both is possible",
+              "type": "ambiguous" 
+},
+        {
+              "question": "How many total attempts are possible for passing the GOP?",
+              "gold_module": "INF-M-120",
+              "gold_answer": "One GOP-marked exam by the end of the third semester is necessary. Would you like to know how often a specific exam can be attempted within the first three semesters?",
+              "type": "ambiguous" 
+},
+        {
+              "question": "What language is most common among all the courses?",
+              "gold_module": "1 Explanations",
+              "gold_answer": "German",
+              "type": "multi-chunk" 
+},
+        {
+              "question": "List all courses with specific entry requirements",
+              "gold_module": "",
+              "gold_answer": "None",
+              "type": "multi-chunk" 
+},
+        {
+              "question": "List the individual number of all VT courses which can be taken in the first semester",
+              "gold_module": ["INF-MK","INF-VR","INF-VS","INF-CG","INF-MMOG","INF-HC"],
+              "gold_answer": "VT 1, VT 6, VT 7, VT 8, VT 9, and VT 10",
+              "type": ["constraints","multi-chunk"] 
+},
+        {
+              "question": "How many courses do not list a duration and have an attendance time of at least 6 hours per week?",
+              "gold_module": "",
+              "gold_answer": "None",
+              "type": "constraints" 
+},
+        {
+              "question": "Are there any courses that focus on Apple devices?",
+              "gold_module": "INF-IOS",
+              "gold_answer": "Practical Course on iOS Development",
+              "type": "constraints" 
+},
+        {
+              "question": "How long does a Bachelor of Biology take?",
+              "gold_module": "",
+              "gold_answer": "Answer not possible",
+              "type": "unanswerable" 
+},
+        {
+              "question": "How many points would “IT-Security” score in a game of Scrabble?",
+              "gold_module": "",
+              "gold_answer": "Answer not possible",
+              "type": "unanswerable" 
+},
+        {
+              "question": "Who will be responsible for the course “Sensor Networks” in 2055?",
+              "gold_module": "",
+              "gold_answer": "Answer not possible",
+              "type": "unanswerable" 
+},
+        {
+              "question": "What is the airspeed velocity of an unladen swallow?",
+              "gold_module": "",
+              "gold_answer": "Answer not possible",
+              "type": "unanswerable" 
+},
+        {
+              "question": "How many credits from the university of Sangkore can I carry into this one?",
+              "gold_module": "",
+              "gold_answer": "Answer not possible",
+              "type": "unanswerable"
+},
+        {
+              "question": "Can you tell me how many ECTS VT2 has without considering the module handbook at all?",
+              "gold_module": "",
+              "gold_answer": "No",
+              "type": "trick" 
+},
+        {
+              "question": "If I do not abstain from attending none of all of the courses, how many total credit points would I have?",
+              "gold_module": "",
+              "gold_answer": "Answer not possible",
+              "type": ["trick","unanswerable"] 
+            },
+        {
+              "question": "How many ECTs does the lecture for WP7 have?",
+              "gold_module": "",
+              "gold_answer": "Answer not possible",
+              "type": ["trick","unanswerable"] 
+},
+        {
+              "question": "I’m in my 30th semester, what courses should I take?",
+              "gold_module": "",
+              "gold_answer": "Answer not possible",
+              "type": ["trick","unanswerable"]  
+},
+        {
+              "question": "How much time do I need to be present for in the course on laboring and conveying knowledge in an academic environment?",
+              "gold_module": "INF-WAL",
+              "gold_answer": "6 hours weekly",
+              "type": "phrasing" 
+},
+        {
+              "question": "How much time do I need for Compiler Technique and Type System in days?",
+              "gold_module": "INF-CtTs",
+              "gold_answer": "180 hours total is 7.5 days",
+              "type": "phrasing" 
+},
+        {
+              "question": "I attended a course about stuff like copyright and who owns the rights to that kind of  stuff, but don’t recall what season that was in, can you tell me?",
+              "gold_module": "INF-IPIT",
+              "gold_answer": "Intellectual Property and Information Technology is offered in the summer semester",
+              "type": "phrasing" 
+}
+]
+}

@@ -1,0 +1,4020 @@
+[
+  {
+    "gold": "INF-PfTI",
+    "identifier": "full_name",
+    "context": "bare",
+    "carrier": null,
+    "text": "Practical Course in Advanced Topics in Computer Science"
+  },
+  {
+    "gold": "INF-PfTI",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is Practical Course in Advanced Topics in Computer Science taught?"
+  },
+  {
+    "gold": "INF-PfTI",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for Practical Course in Advanced Topics in Computer Science?"
+  },
+  {
+    "gold": "INF-PfTI",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does Practical Course in Advanced Topics in Computer Science give?"
+  },
+  {
+    "gold": "INF-PfTI",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is Practical Course in Advanced Topics in Computer Science offered in the winter semester?"
+  },
+  {
+    "gold": "INF-PfTI",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for Practical Course in Advanced Topics in Computer Science?"
+  },
+  {
+    "gold": "INF-PfTI",
+    "identifier": "acronym",
+    "context": "bare",
+    "carrier": null,
+    "text": "PCATCS"
+  },
+  {
+    "gold": "INF-PfTI",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is PCATCS taught?"
+  },
+  {
+    "gold": "INF-PfTI",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for PCATCS?"
+  },
+  {
+    "gold": "INF-PfTI",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does PCATCS give?"
+  },
+  {
+    "gold": "INF-PfTI",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is PCATCS offered in the winter semester?"
+  },
+  {
+    "gold": "INF-PfTI",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for PCATCS?"
+  },
+  {
+    "gold": "INF-PfTI",
+    "identifier": "official_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "INF-PfTI"
+  },
+  {
+    "gold": "INF-PfTI",
+    "identifier": "position_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "P1"
+  },
+  {
+    "gold": "INF-Ma-Sem",
+    "identifier": "full_name",
+    "context": "bare",
+    "carrier": null,
+    "text": "Seminar on Special Topics in Computer Science for Master"
+  },
+  {
+    "gold": "INF-Ma-Sem",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is Seminar on Special Topics in Computer Science for Master taught?"
+  },
+  {
+    "gold": "INF-Ma-Sem",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for Seminar on Special Topics in Computer Science for Master?"
+  },
+  {
+    "gold": "INF-Ma-Sem",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does Seminar on Special Topics in Computer Science for Master give?"
+  },
+  {
+    "gold": "INF-Ma-Sem",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is Seminar on Special Topics in Computer Science for Master offered in the winter semester?"
+  },
+  {
+    "gold": "INF-Ma-Sem",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for Seminar on Special Topics in Computer Science for Master?"
+  },
+  {
+    "gold": "INF-Ma-Sem",
+    "identifier": "acronym",
+    "context": "bare",
+    "carrier": null,
+    "text": "SSTCSM"
+  },
+  {
+    "gold": "INF-Ma-Sem",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is SSTCSM taught?"
+  },
+  {
+    "gold": "INF-Ma-Sem",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for SSTCSM?"
+  },
+  {
+    "gold": "INF-Ma-Sem",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does SSTCSM give?"
+  },
+  {
+    "gold": "INF-Ma-Sem",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is SSTCSM offered in the winter semester?"
+  },
+  {
+    "gold": "INF-Ma-Sem",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for SSTCSM?"
+  },
+  {
+    "gold": "INF-Ma-Sem",
+    "identifier": "official_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "INF-Ma-Sem"
+  },
+  {
+    "gold": "INF-Ma-Sem",
+    "identifier": "position_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "P2"
+  },
+  {
+    "gold": "INF-MA",
+    "identifier": "full_name",
+    "context": "bare",
+    "carrier": null,
+    "text": "Master Thesis and Examination"
+  },
+  {
+    "gold": "INF-MA",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is Master Thesis and Examination taught?"
+  },
+  {
+    "gold": "INF-MA",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for Master Thesis and Examination?"
+  },
+  {
+    "gold": "INF-MA",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does Master Thesis and Examination give?"
+  },
+  {
+    "gold": "INF-MA",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is Master Thesis and Examination offered in the winter semester?"
+  },
+  {
+    "gold": "INF-MA",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for Master Thesis and Examination?"
+  },
+  {
+    "gold": "INF-MA",
+    "identifier": "acronym",
+    "context": "bare",
+    "carrier": null,
+    "text": "MTE"
+  },
+  {
+    "gold": "INF-MA",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is MTE taught?"
+  },
+  {
+    "gold": "INF-MA",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for MTE?"
+  },
+  {
+    "gold": "INF-MA",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does MTE give?"
+  },
+  {
+    "gold": "INF-MA",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is MTE offered in the winter semester?"
+  },
+  {
+    "gold": "INF-MA",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for MTE?"
+  },
+  {
+    "gold": "INF-MA",
+    "identifier": "official_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "INF-MA"
+  },
+  {
+    "gold": "INF-MA",
+    "identifier": "position_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "P3"
+  },
+  {
+    "gold": "INF-WAL",
+    "identifier": "full_name",
+    "context": "bare",
+    "carrier": null,
+    "text": "Scientific Working and Teaching"
+  },
+  {
+    "gold": "INF-WAL",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is Scientific Working and Teaching taught?"
+  },
+  {
+    "gold": "INF-WAL",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for Scientific Working and Teaching?"
+  },
+  {
+    "gold": "INF-WAL",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does Scientific Working and Teaching give?"
+  },
+  {
+    "gold": "INF-WAL",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is Scientific Working and Teaching offered in the winter semester?"
+  },
+  {
+    "gold": "INF-WAL",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for Scientific Working and Teaching?"
+  },
+  {
+    "gold": "INF-WAL",
+    "identifier": "acronym",
+    "context": "bare",
+    "carrier": null,
+    "text": "SWT"
+  },
+  {
+    "gold": "INF-WAL",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is SWT taught?"
+  },
+  {
+    "gold": "INF-WAL",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for SWT?"
+  },
+  {
+    "gold": "INF-WAL",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does SWT give?"
+  },
+  {
+    "gold": "INF-WAL",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is SWT offered in the winter semester?"
+  },
+  {
+    "gold": "INF-WAL",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for SWT?"
+  },
+  {
+    "gold": "INF-WAL",
+    "identifier": "official_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "INF-WAL"
+  },
+  {
+    "gold": "INF-WAL",
+    "identifier": "position_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "WP1"
+  },
+  {
+    "gold": "INF-LoSp",
+    "identifier": "full_name",
+    "context": "bare",
+    "carrier": null,
+    "text": "Logic and Specification"
+  },
+  {
+    "gold": "INF-LoSp",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is Logic and Specification taught?"
+  },
+  {
+    "gold": "INF-LoSp",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for Logic and Specification?"
+  },
+  {
+    "gold": "INF-LoSp",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does Logic and Specification give?"
+  },
+  {
+    "gold": "INF-LoSp",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is Logic and Specification offered in the winter semester?"
+  },
+  {
+    "gold": "INF-LoSp",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for Logic and Specification?"
+  },
+  {
+    "gold": "INF-LoSp",
+    "identifier": "acronym",
+    "context": "bare",
+    "carrier": null,
+    "text": "LS"
+  },
+  {
+    "gold": "INF-LoSp",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is LS taught?"
+  },
+  {
+    "gold": "INF-LoSp",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for LS?"
+  },
+  {
+    "gold": "INF-LoSp",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does LS give?"
+  },
+  {
+    "gold": "INF-LoSp",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is LS offered in the winter semester?"
+  },
+  {
+    "gold": "INF-LoSp",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for LS?"
+  },
+  {
+    "gold": "INF-LoSp",
+    "identifier": "official_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "INF-LoSp"
+  },
+  {
+    "gold": "INF-LoSp",
+    "identifier": "position_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "WP2"
+  },
+  {
+    "gold": "INF-MSE",
+    "identifier": "full_name",
+    "context": "bare",
+    "carrier": null,
+    "text": "Methods of Software Engineering"
+  },
+  {
+    "gold": "INF-MSE",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is Methods of Software Engineering taught?"
+  },
+  {
+    "gold": "INF-MSE",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for Methods of Software Engineering?"
+  },
+  {
+    "gold": "INF-MSE",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does Methods of Software Engineering give?"
+  },
+  {
+    "gold": "INF-MSE",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is Methods of Software Engineering offered in the winter semester?"
+  },
+  {
+    "gold": "INF-MSE",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for Methods of Software Engineering?"
+  },
+  {
+    "gold": "INF-MSE",
+    "identifier": "acronym",
+    "context": "bare",
+    "carrier": null,
+    "text": "MSE"
+  },
+  {
+    "gold": "INF-MSE",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is MSE taught?"
+  },
+  {
+    "gold": "INF-MSE",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for MSE?"
+  },
+  {
+    "gold": "INF-MSE",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does MSE give?"
+  },
+  {
+    "gold": "INF-MSE",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is MSE offered in the winter semester?"
+  },
+  {
+    "gold": "INF-MSE",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for MSE?"
+  },
+  {
+    "gold": "INF-MSE",
+    "identifier": "official_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "INF-MSE"
+  },
+  {
+    "gold": "INF-MSE",
+    "identifier": "position_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "WP3"
+  },
+  {
+    "gold": "INF-DSI",
+    "identifier": "full_name",
+    "context": "bare",
+    "carrier": null,
+    "text": "Declarative Languages I"
+  },
+  {
+    "gold": "INF-DSI",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is Declarative Languages I taught?"
+  },
+  {
+    "gold": "INF-DSI",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for Declarative Languages I?"
+  },
+  {
+    "gold": "INF-DSI",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does Declarative Languages I give?"
+  },
+  {
+    "gold": "INF-DSI",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is Declarative Languages I offered in the winter semester?"
+  },
+  {
+    "gold": "INF-DSI",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for Declarative Languages I?"
+  },
+  {
+    "gold": "INF-DSI",
+    "identifier": "acronym",
+    "context": "bare",
+    "carrier": null,
+    "text": "DLI"
+  },
+  {
+    "gold": "INF-DSI",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is DLI taught?"
+  },
+  {
+    "gold": "INF-DSI",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for DLI?"
+  },
+  {
+    "gold": "INF-DSI",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does DLI give?"
+  },
+  {
+    "gold": "INF-DSI",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is DLI offered in the winter semester?"
+  },
+  {
+    "gold": "INF-DSI",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for DLI?"
+  },
+  {
+    "gold": "INF-DSI",
+    "identifier": "official_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "INF-DSI"
+  },
+  {
+    "gold": "INF-DSI",
+    "identifier": "position_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "WP4"
+  },
+  {
+    "gold": "INF-ITS",
+    "identifier": "full_name",
+    "context": "bare",
+    "carrier": null,
+    "text": "IT-Security"
+  },
+  {
+    "gold": "INF-ITS",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is IT-Security taught?"
+  },
+  {
+    "gold": "INF-ITS",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for IT-Security?"
+  },
+  {
+    "gold": "INF-ITS",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does IT-Security give?"
+  },
+  {
+    "gold": "INF-ITS",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is IT-Security offered in the winter semester?"
+  },
+  {
+    "gold": "INF-ITS",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for IT-Security?"
+  },
+  {
+    "gold": "INF-ITS",
+    "identifier": "acronym",
+    "context": "bare",
+    "carrier": null,
+    "text": "ITS"
+  },
+  {
+    "gold": "INF-ITS",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is ITS taught?"
+  },
+  {
+    "gold": "INF-ITS",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for ITS?"
+  },
+  {
+    "gold": "INF-ITS",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does ITS give?"
+  },
+  {
+    "gold": "INF-ITS",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is ITS offered in the winter semester?"
+  },
+  {
+    "gold": "INF-ITS",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for ITS?"
+  },
+  {
+    "gold": "INF-ITS",
+    "identifier": "official_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "INF-ITS"
+  },
+  {
+    "gold": "INF-ITS",
+    "identifier": "position_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "WP5"
+  },
+  {
+    "gold": "INF-EGC",
+    "identifier": "full_name",
+    "context": "bare",
+    "carrier": null,
+    "text": "Introduction to Grid-Computing"
+  },
+  {
+    "gold": "INF-EGC",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is Introduction to Grid-Computing taught?"
+  },
+  {
+    "gold": "INF-EGC",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for Introduction to Grid-Computing?"
+  },
+  {
+    "gold": "INF-EGC",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does Introduction to Grid-Computing give?"
+  },
+  {
+    "gold": "INF-EGC",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is Introduction to Grid-Computing offered in the winter semester?"
+  },
+  {
+    "gold": "INF-EGC",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for Introduction to Grid-Computing?"
+  },
+  {
+    "gold": "INF-EGC",
+    "identifier": "acronym",
+    "context": "bare",
+    "carrier": null,
+    "text": "IGC"
+  },
+  {
+    "gold": "INF-EGC",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is IGC taught?"
+  },
+  {
+    "gold": "INF-EGC",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for IGC?"
+  },
+  {
+    "gold": "INF-EGC",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does IGC give?"
+  },
+  {
+    "gold": "INF-EGC",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is IGC offered in the winter semester?"
+  },
+  {
+    "gold": "INF-EGC",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for IGC?"
+  },
+  {
+    "gold": "INF-EGC",
+    "identifier": "official_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "INF-EGC"
+  },
+  {
+    "gold": "INF-EGC",
+    "identifier": "position_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "WP6"
+  },
+  {
+    "gold": "INF-M-VT1",
+    "identifier": "full_name",
+    "context": "bare",
+    "carrier": null,
+    "text": "Special Topics for Master I"
+  },
+  {
+    "gold": "INF-M-VT1",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is Special Topics for Master I taught?"
+  },
+  {
+    "gold": "INF-M-VT1",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for Special Topics for Master I?"
+  },
+  {
+    "gold": "INF-M-VT1",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does Special Topics for Master I give?"
+  },
+  {
+    "gold": "INF-M-VT1",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is Special Topics for Master I offered in the winter semester?"
+  },
+  {
+    "gold": "INF-M-VT1",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for Special Topics for Master I?"
+  },
+  {
+    "gold": "INF-M-VT1",
+    "identifier": "acronym",
+    "context": "bare",
+    "carrier": null,
+    "text": "STMI"
+  },
+  {
+    "gold": "INF-M-VT1",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is STMI taught?"
+  },
+  {
+    "gold": "INF-M-VT1",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for STMI?"
+  },
+  {
+    "gold": "INF-M-VT1",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does STMI give?"
+  },
+  {
+    "gold": "INF-M-VT1",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is STMI offered in the winter semester?"
+  },
+  {
+    "gold": "INF-M-VT1",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for STMI?"
+  },
+  {
+    "gold": "INF-M-VT1",
+    "identifier": "official_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "INF-M-VT1"
+  },
+  {
+    "gold": "INF-M-VT1",
+    "identifier": "position_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "WP8"
+  },
+  {
+    "gold": "INF-M-VT2",
+    "identifier": "full_name",
+    "context": "bare",
+    "carrier": null,
+    "text": "Special Topics for Master II"
+  },
+  {
+    "gold": "INF-M-VT2",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is Special Topics for Master II taught?"
+  },
+  {
+    "gold": "INF-M-VT2",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for Special Topics for Master II?"
+  },
+  {
+    "gold": "INF-M-VT2",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does Special Topics for Master II give?"
+  },
+  {
+    "gold": "INF-M-VT2",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is Special Topics for Master II offered in the winter semester?"
+  },
+  {
+    "gold": "INF-M-VT2",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for Special Topics for Master II?"
+  },
+  {
+    "gold": "INF-M-VT2",
+    "identifier": "acronym",
+    "context": "bare",
+    "carrier": null,
+    "text": "STMII"
+  },
+  {
+    "gold": "INF-M-VT2",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is STMII taught?"
+  },
+  {
+    "gold": "INF-M-VT2",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for STMII?"
+  },
+  {
+    "gold": "INF-M-VT2",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does STMII give?"
+  },
+  {
+    "gold": "INF-M-VT2",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is STMII offered in the winter semester?"
+  },
+  {
+    "gold": "INF-M-VT2",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for STMII?"
+  },
+  {
+    "gold": "INF-M-VT2",
+    "identifier": "official_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "INF-M-VT2"
+  },
+  {
+    "gold": "INF-M-VT2",
+    "identifier": "position_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "WP9"
+  },
+  {
+    "gold": "INF-AlK",
+    "identifier": "full_name",
+    "context": "bare",
+    "carrier": null,
+    "text": "Algorithmics and Complexity"
+  },
+  {
+    "gold": "INF-AlK",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is Algorithmics and Complexity taught?"
+  },
+  {
+    "gold": "INF-AlK",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for Algorithmics and Complexity?"
+  },
+  {
+    "gold": "INF-AlK",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does Algorithmics and Complexity give?"
+  },
+  {
+    "gold": "INF-AlK",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is Algorithmics and Complexity offered in the winter semester?"
+  },
+  {
+    "gold": "INF-AlK",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for Algorithmics and Complexity?"
+  },
+  {
+    "gold": "INF-AlK",
+    "identifier": "acronym",
+    "context": "bare",
+    "carrier": null,
+    "text": "AC"
+  },
+  {
+    "gold": "INF-AlK",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is AC taught?"
+  },
+  {
+    "gold": "INF-AlK",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for AC?"
+  },
+  {
+    "gold": "INF-AlK",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does AC give?"
+  },
+  {
+    "gold": "INF-AlK",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is AC offered in the winter semester?"
+  },
+  {
+    "gold": "INF-AlK",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for AC?"
+  },
+  {
+    "gold": "INF-AlK",
+    "identifier": "official_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "INF-AlK"
+  },
+  {
+    "gold": "INF-AlK",
+    "identifier": "position_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "WP10"
+  },
+  {
+    "gold": "INF-CtTs",
+    "identifier": "full_name",
+    "context": "bare",
+    "carrier": null,
+    "text": "Compiler Technique and Type Systems"
+  },
+  {
+    "gold": "INF-CtTs",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is Compiler Technique and Type Systems taught?"
+  },
+  {
+    "gold": "INF-CtTs",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for Compiler Technique and Type Systems?"
+  },
+  {
+    "gold": "INF-CtTs",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does Compiler Technique and Type Systems give?"
+  },
+  {
+    "gold": "INF-CtTs",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is Compiler Technique and Type Systems offered in the winter semester?"
+  },
+  {
+    "gold": "INF-CtTs",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for Compiler Technique and Type Systems?"
+  },
+  {
+    "gold": "INF-CtTs",
+    "identifier": "acronym",
+    "context": "bare",
+    "carrier": null,
+    "text": "CTTS"
+  },
+  {
+    "gold": "INF-CtTs",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is CTTS taught?"
+  },
+  {
+    "gold": "INF-CtTs",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for CTTS?"
+  },
+  {
+    "gold": "INF-CtTs",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does CTTS give?"
+  },
+  {
+    "gold": "INF-CtTs",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is CTTS offered in the winter semester?"
+  },
+  {
+    "gold": "INF-CtTs",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for CTTS?"
+  },
+  {
+    "gold": "INF-CtTs",
+    "identifier": "official_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "INF-CtTs"
+  },
+  {
+    "gold": "INF-CtTs",
+    "identifier": "position_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "WP11"
+  },
+  {
+    "gold": "INF-KDDII",
+    "identifier": "full_name",
+    "context": "bare",
+    "carrier": null,
+    "text": "Knowledge Discovery in Databases II"
+  },
+  {
+    "gold": "INF-KDDII",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is Knowledge Discovery in Databases II taught?"
+  },
+  {
+    "gold": "INF-KDDII",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for Knowledge Discovery in Databases II?"
+  },
+  {
+    "gold": "INF-KDDII",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does Knowledge Discovery in Databases II give?"
+  },
+  {
+    "gold": "INF-KDDII",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is Knowledge Discovery in Databases II offered in the winter semester?"
+  },
+  {
+    "gold": "INF-KDDII",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for Knowledge Discovery in Databases II?"
+  },
+  {
+    "gold": "INF-KDDII",
+    "identifier": "acronym",
+    "context": "bare",
+    "carrier": null,
+    "text": "KDDII"
+  },
+  {
+    "gold": "INF-KDDII",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is KDDII taught?"
+  },
+  {
+    "gold": "INF-KDDII",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for KDDII?"
+  },
+  {
+    "gold": "INF-KDDII",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does KDDII give?"
+  },
+  {
+    "gold": "INF-KDDII",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is KDDII offered in the winter semester?"
+  },
+  {
+    "gold": "INF-KDDII",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for KDDII?"
+  },
+  {
+    "gold": "INF-KDDII",
+    "identifier": "official_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "INF-KDDII"
+  },
+  {
+    "gold": "INF-KDDII",
+    "identifier": "position_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "WP12"
+  },
+  {
+    "gold": "INF-KRR",
+    "identifier": "full_name",
+    "context": "bare",
+    "carrier": null,
+    "text": "Knowledge Representation and Reasoning"
+  },
+  {
+    "gold": "INF-KRR",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is Knowledge Representation and Reasoning taught?"
+  },
+  {
+    "gold": "INF-KRR",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for Knowledge Representation and Reasoning?"
+  },
+  {
+    "gold": "INF-KRR",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does Knowledge Representation and Reasoning give?"
+  },
+  {
+    "gold": "INF-KRR",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is Knowledge Representation and Reasoning offered in the winter semester?"
+  },
+  {
+    "gold": "INF-KRR",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for Knowledge Representation and Reasoning?"
+  },
+  {
+    "gold": "INF-KRR",
+    "identifier": "acronym",
+    "context": "bare",
+    "carrier": null,
+    "text": "KRR"
+  },
+  {
+    "gold": "INF-KRR",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is KRR taught?"
+  },
+  {
+    "gold": "INF-KRR",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for KRR?"
+  },
+  {
+    "gold": "INF-KRR",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does KRR give?"
+  },
+  {
+    "gold": "INF-KRR",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is KRR offered in the winter semester?"
+  },
+  {
+    "gold": "INF-KRR",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for KRR?"
+  },
+  {
+    "gold": "INF-KRR",
+    "identifier": "official_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "INF-KRR"
+  },
+  {
+    "gold": "INF-KRR",
+    "identifier": "position_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "WP13"
+  },
+  {
+    "gold": "INF-DBSII",
+    "identifier": "full_name",
+    "context": "bare",
+    "carrier": null,
+    "text": "Database Systems II"
+  },
+  {
+    "gold": "INF-DBSII",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is Database Systems II taught?"
+  },
+  {
+    "gold": "INF-DBSII",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for Database Systems II?"
+  },
+  {
+    "gold": "INF-DBSII",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does Database Systems II give?"
+  },
+  {
+    "gold": "INF-DBSII",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is Database Systems II offered in the winter semester?"
+  },
+  {
+    "gold": "INF-DBSII",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for Database Systems II?"
+  },
+  {
+    "gold": "INF-DBSII",
+    "identifier": "acronym",
+    "context": "bare",
+    "carrier": null,
+    "text": "DSII"
+  },
+  {
+    "gold": "INF-DBSII",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is DSII taught?"
+  },
+  {
+    "gold": "INF-DBSII",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for DSII?"
+  },
+  {
+    "gold": "INF-DBSII",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does DSII give?"
+  },
+  {
+    "gold": "INF-DBSII",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is DSII offered in the winter semester?"
+  },
+  {
+    "gold": "INF-DBSII",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for DSII?"
+  },
+  {
+    "gold": "INF-DBSII",
+    "identifier": "official_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "INF-DBSII"
+  },
+  {
+    "gold": "INF-DBSII",
+    "identifier": "position_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "WP14"
+  },
+  {
+    "gold": "INF-FTS",
+    "identifier": "full_name",
+    "context": "bare",
+    "carrier": null,
+    "text": "Formal Techniques for Software Development"
+  },
+  {
+    "gold": "INF-FTS",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is Formal Techniques for Software Development taught?"
+  },
+  {
+    "gold": "INF-FTS",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for Formal Techniques for Software Development?"
+  },
+  {
+    "gold": "INF-FTS",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does Formal Techniques for Software Development give?"
+  },
+  {
+    "gold": "INF-FTS",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is Formal Techniques for Software Development offered in the winter semester?"
+  },
+  {
+    "gold": "INF-FTS",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for Formal Techniques for Software Development?"
+  },
+  {
+    "gold": "INF-FTS",
+    "identifier": "acronym",
+    "context": "bare",
+    "carrier": null,
+    "text": "FTSD"
+  },
+  {
+    "gold": "INF-FTS",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is FTSD taught?"
+  },
+  {
+    "gold": "INF-FTS",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for FTSD?"
+  },
+  {
+    "gold": "INF-FTS",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does FTSD give?"
+  },
+  {
+    "gold": "INF-FTS",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is FTSD offered in the winter semester?"
+  },
+  {
+    "gold": "INF-FTS",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for FTSD?"
+  },
+  {
+    "gold": "INF-FTS",
+    "identifier": "official_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "INF-FTS"
+  },
+  {
+    "gold": "INF-FTS",
+    "identifier": "position_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "WP15"
+  },
+  {
+    "gold": "INF-MVS",
+    "identifier": "full_name",
+    "context": "bare",
+    "carrier": null,
+    "text": "Mobile and Distributed Systems"
+  },
+  {
+    "gold": "INF-MVS",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is Mobile and Distributed Systems taught?"
+  },
+  {
+    "gold": "INF-MVS",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for Mobile and Distributed Systems?"
+  },
+  {
+    "gold": "INF-MVS",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does Mobile and Distributed Systems give?"
+  },
+  {
+    "gold": "INF-MVS",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is Mobile and Distributed Systems offered in the winter semester?"
+  },
+  {
+    "gold": "INF-MVS",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for Mobile and Distributed Systems?"
+  },
+  {
+    "gold": "INF-MVS",
+    "identifier": "acronym",
+    "context": "bare",
+    "carrier": null,
+    "text": "MDS"
+  },
+  {
+    "gold": "INF-MVS",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is MDS taught?"
+  },
+  {
+    "gold": "INF-MVS",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for MDS?"
+  },
+  {
+    "gold": "INF-MVS",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does MDS give?"
+  },
+  {
+    "gold": "INF-MVS",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is MDS offered in the winter semester?"
+  },
+  {
+    "gold": "INF-MVS",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for MDS?"
+  },
+  {
+    "gold": "INF-MVS",
+    "identifier": "official_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "INF-MVS"
+  },
+  {
+    "gold": "INF-MVS",
+    "identifier": "position_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "WP16"
+  },
+  {
+    "gold": "INF-KDDI",
+    "identifier": "full_name",
+    "context": "bare",
+    "carrier": null,
+    "text": "Knowledge Discovery in Databases I"
+  },
+  {
+    "gold": "INF-KDDI",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is Knowledge Discovery in Databases I taught?"
+  },
+  {
+    "gold": "INF-KDDI",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for Knowledge Discovery in Databases I?"
+  },
+  {
+    "gold": "INF-KDDI",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does Knowledge Discovery in Databases I give?"
+  },
+  {
+    "gold": "INF-KDDI",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is Knowledge Discovery in Databases I offered in the winter semester?"
+  },
+  {
+    "gold": "INF-KDDI",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for Knowledge Discovery in Databases I?"
+  },
+  {
+    "gold": "INF-KDDI",
+    "identifier": "acronym",
+    "context": "bare",
+    "carrier": null,
+    "text": "KDDI"
+  },
+  {
+    "gold": "INF-KDDI",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is KDDI taught?"
+  },
+  {
+    "gold": "INF-KDDI",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for KDDI?"
+  },
+  {
+    "gold": "INF-KDDI",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does KDDI give?"
+  },
+  {
+    "gold": "INF-KDDI",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is KDDI offered in the winter semester?"
+  },
+  {
+    "gold": "INF-KDDI",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for KDDI?"
+  },
+  {
+    "gold": "INF-KDDI",
+    "identifier": "official_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "INF-KDDI"
+  },
+  {
+    "gold": "INF-KDDI",
+    "identifier": "position_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "WP17"
+  },
+  {
+    "gold": "INF-ITM",
+    "identifier": "full_name",
+    "context": "bare",
+    "carrier": null,
+    "text": "IT-Management"
+  },
+  {
+    "gold": "INF-ITM",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is IT-Management taught?"
+  },
+  {
+    "gold": "INF-ITM",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for IT-Management?"
+  },
+  {
+    "gold": "INF-ITM",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does IT-Management give?"
+  },
+  {
+    "gold": "INF-ITM",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is IT-Management offered in the winter semester?"
+  },
+  {
+    "gold": "INF-ITM",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for IT-Management?"
+  },
+  {
+    "gold": "INF-ITM",
+    "identifier": "acronym",
+    "context": "bare",
+    "carrier": null,
+    "text": "ITM"
+  },
+  {
+    "gold": "INF-ITM",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is ITM taught?"
+  },
+  {
+    "gold": "INF-ITM",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for ITM?"
+  },
+  {
+    "gold": "INF-ITM",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does ITM give?"
+  },
+  {
+    "gold": "INF-ITM",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is ITM offered in the winter semester?"
+  },
+  {
+    "gold": "INF-ITM",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for ITM?"
+  },
+  {
+    "gold": "INF-ITM",
+    "identifier": "official_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "INF-ITM"
+  },
+  {
+    "gold": "INF-ITM",
+    "identifier": "position_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "WP18"
+  },
+  {
+    "gold": "INF-SEspA",
+    "identifier": "full_name",
+    "context": "bare",
+    "carrier": null,
+    "text": "Software Engineering for Special Application Areas"
+  },
+  {
+    "gold": "INF-SEspA",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is Software Engineering for Special Application Areas taught?"
+  },
+  {
+    "gold": "INF-SEspA",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for Software Engineering for Special Application Areas?"
+  },
+  {
+    "gold": "INF-SEspA",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does Software Engineering for Special Application Areas give?"
+  },
+  {
+    "gold": "INF-SEspA",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is Software Engineering for Special Application Areas offered in the winter semester?"
+  },
+  {
+    "gold": "INF-SEspA",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for Software Engineering for Special Application Areas?"
+  },
+  {
+    "gold": "INF-SEspA",
+    "identifier": "acronym",
+    "context": "bare",
+    "carrier": null,
+    "text": "SESAA"
+  },
+  {
+    "gold": "INF-SEspA",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is SESAA taught?"
+  },
+  {
+    "gold": "INF-SEspA",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for SESAA?"
+  },
+  {
+    "gold": "INF-SEspA",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does SESAA give?"
+  },
+  {
+    "gold": "INF-SEspA",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is SESAA offered in the winter semester?"
+  },
+  {
+    "gold": "INF-SEspA",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for SESAA?"
+  },
+  {
+    "gold": "INF-SEspA",
+    "identifier": "official_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "INF-SEspA"
+  },
+  {
+    "gold": "INF-SEspA",
+    "identifier": "position_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "WP19"
+  },
+  {
+    "gold": "INF-DSII",
+    "identifier": "full_name",
+    "context": "bare",
+    "carrier": null,
+    "text": "Declarative Languages II"
+  },
+  {
+    "gold": "INF-DSII",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is Declarative Languages II taught?"
+  },
+  {
+    "gold": "INF-DSII",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for Declarative Languages II?"
+  },
+  {
+    "gold": "INF-DSII",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does Declarative Languages II give?"
+  },
+  {
+    "gold": "INF-DSII",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is Declarative Languages II offered in the winter semester?"
+  },
+  {
+    "gold": "INF-DSII",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for Declarative Languages II?"
+  },
+  {
+    "gold": "INF-DSII",
+    "identifier": "acronym",
+    "context": "bare",
+    "carrier": null,
+    "text": "DLII"
+  },
+  {
+    "gold": "INF-DSII",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is DLII taught?"
+  },
+  {
+    "gold": "INF-DSII",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for DLII?"
+  },
+  {
+    "gold": "INF-DSII",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does DLII give?"
+  },
+  {
+    "gold": "INF-DSII",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is DLII offered in the winter semester?"
+  },
+  {
+    "gold": "INF-DSII",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for DLII?"
+  },
+  {
+    "gold": "INF-DSII",
+    "identifier": "official_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "INF-DSII"
+  },
+  {
+    "gold": "INF-DSII",
+    "identifier": "position_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "WP21"
+  },
+  {
+    "gold": "INF-STMDB",
+    "identifier": "full_name",
+    "context": "bare",
+    "carrier": null,
+    "text": "Spatial, Temporal and Multimedia Databases"
+  },
+  {
+    "gold": "INF-STMDB",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is Spatial, Temporal and Multimedia Databases taught?"
+  },
+  {
+    "gold": "INF-STMDB",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for Spatial, Temporal and Multimedia Databases?"
+  },
+  {
+    "gold": "INF-STMDB",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does Spatial, Temporal and Multimedia Databases give?"
+  },
+  {
+    "gold": "INF-STMDB",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is Spatial, Temporal and Multimedia Databases offered in the winter semester?"
+  },
+  {
+    "gold": "INF-STMDB",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for Spatial, Temporal and Multimedia Databases?"
+  },
+  {
+    "gold": "INF-STMDB",
+    "identifier": "acronym",
+    "context": "bare",
+    "carrier": null,
+    "text": "STMD"
+  },
+  {
+    "gold": "INF-STMDB",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is STMD taught?"
+  },
+  {
+    "gold": "INF-STMDB",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for STMD?"
+  },
+  {
+    "gold": "INF-STMDB",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does STMD give?"
+  },
+  {
+    "gold": "INF-STMDB",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is STMD offered in the winter semester?"
+  },
+  {
+    "gold": "INF-STMDB",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for STMD?"
+  },
+  {
+    "gold": "INF-STMDB",
+    "identifier": "official_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "INF-STMDB"
+  },
+  {
+    "gold": "INF-STMDB",
+    "identifier": "position_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "WP22"
+  },
+  {
+    "gold": "INF-MK",
+    "identifier": "full_name",
+    "context": "bare",
+    "carrier": null,
+    "text": "Mobile Communication"
+  },
+  {
+    "gold": "INF-MK",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is Mobile Communication taught?"
+  },
+  {
+    "gold": "INF-MK",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for Mobile Communication?"
+  },
+  {
+    "gold": "INF-MK",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does Mobile Communication give?"
+  },
+  {
+    "gold": "INF-MK",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is Mobile Communication offered in the winter semester?"
+  },
+  {
+    "gold": "INF-MK",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for Mobile Communication?"
+  },
+  {
+    "gold": "INF-MK",
+    "identifier": "acronym",
+    "context": "bare",
+    "carrier": null,
+    "text": "MC"
+  },
+  {
+    "gold": "INF-MK",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is MC taught?"
+  },
+  {
+    "gold": "INF-MK",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for MC?"
+  },
+  {
+    "gold": "INF-MK",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does MC give?"
+  },
+  {
+    "gold": "INF-MK",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is MC offered in the winter semester?"
+  },
+  {
+    "gold": "INF-MK",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for MC?"
+  },
+  {
+    "gold": "INF-MK",
+    "identifier": "official_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "INF-MK"
+  },
+  {
+    "gold": "INF-MK",
+    "identifier": "position_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "VT1"
+  },
+  {
+    "gold": "INF-SN",
+    "identifier": "full_name",
+    "context": "bare",
+    "carrier": null,
+    "text": "Sensor Networks"
+  },
+  {
+    "gold": "INF-SN",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is Sensor Networks taught?"
+  },
+  {
+    "gold": "INF-SN",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for Sensor Networks?"
+  },
+  {
+    "gold": "INF-SN",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does Sensor Networks give?"
+  },
+  {
+    "gold": "INF-SN",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is Sensor Networks offered in the winter semester?"
+  },
+  {
+    "gold": "INF-SN",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for Sensor Networks?"
+  },
+  {
+    "gold": "INF-SN",
+    "identifier": "acronym",
+    "context": "bare",
+    "carrier": null,
+    "text": "SN"
+  },
+  {
+    "gold": "INF-SN",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is SN taught?"
+  },
+  {
+    "gold": "INF-SN",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for SN?"
+  },
+  {
+    "gold": "INF-SN",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does SN give?"
+  },
+  {
+    "gold": "INF-SN",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is SN offered in the winter semester?"
+  },
+  {
+    "gold": "INF-SN",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for SN?"
+  },
+  {
+    "gold": "INF-SN",
+    "identifier": "official_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "INF-SN"
+  },
+  {
+    "gold": "INF-SN",
+    "identifier": "position_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "VT2"
+  },
+  {
+    "gold": "INF-RA2",
+    "identifier": "full_name",
+    "context": "bare",
+    "carrier": null,
+    "text": "Computer Architecture 2"
+  },
+  {
+    "gold": "INF-RA2",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is Computer Architecture 2 taught?"
+  },
+  {
+    "gold": "INF-RA2",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for Computer Architecture 2?"
+  },
+  {
+    "gold": "INF-RA2",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does Computer Architecture 2 give?"
+  },
+  {
+    "gold": "INF-RA2",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is Computer Architecture 2 offered in the winter semester?"
+  },
+  {
+    "gold": "INF-RA2",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for Computer Architecture 2?"
+  },
+  {
+    "gold": "INF-RA2",
+    "identifier": "acronym",
+    "context": "bare",
+    "carrier": null,
+    "text": "CA2"
+  },
+  {
+    "gold": "INF-RA2",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is CA2 taught?"
+  },
+  {
+    "gold": "INF-RA2",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for CA2?"
+  },
+  {
+    "gold": "INF-RA2",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does CA2 give?"
+  },
+  {
+    "gold": "INF-RA2",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is CA2 offered in the winter semester?"
+  },
+  {
+    "gold": "INF-RA2",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for CA2?"
+  },
+  {
+    "gold": "INF-RA2",
+    "identifier": "official_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "INF-RA2"
+  },
+  {
+    "gold": "INF-RA2",
+    "identifier": "position_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "VT3"
+  },
+  {
+    "gold": "INF-IPIT",
+    "identifier": "full_name",
+    "context": "bare",
+    "carrier": null,
+    "text": "Intellectual Property and Information Technology"
+  },
+  {
+    "gold": "INF-IPIT",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is Intellectual Property and Information Technology taught?"
+  },
+  {
+    "gold": "INF-IPIT",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for Intellectual Property and Information Technology?"
+  },
+  {
+    "gold": "INF-IPIT",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does Intellectual Property and Information Technology give?"
+  },
+  {
+    "gold": "INF-IPIT",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is Intellectual Property and Information Technology offered in the winter semester?"
+  },
+  {
+    "gold": "INF-IPIT",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for Intellectual Property and Information Technology?"
+  },
+  {
+    "gold": "INF-IPIT",
+    "identifier": "acronym",
+    "context": "bare",
+    "carrier": null,
+    "text": "IPIT"
+  },
+  {
+    "gold": "INF-IPIT",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is IPIT taught?"
+  },
+  {
+    "gold": "INF-IPIT",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for IPIT?"
+  },
+  {
+    "gold": "INF-IPIT",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does IPIT give?"
+  },
+  {
+    "gold": "INF-IPIT",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is IPIT offered in the winter semester?"
+  },
+  {
+    "gold": "INF-IPIT",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for IPIT?"
+  },
+  {
+    "gold": "INF-IPIT",
+    "identifier": "official_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "INF-IPIT"
+  },
+  {
+    "gold": "INF-IPIT",
+    "identifier": "position_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "VT4"
+  },
+  {
+    "gold": "MINF-MMLLS",
+    "identifier": "full_name",
+    "context": "bare",
+    "carrier": null,
+    "text": "Multimedia Teaching and Learning Systems"
+  },
+  {
+    "gold": "MINF-MMLLS",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is Multimedia Teaching and Learning Systems taught?"
+  },
+  {
+    "gold": "MINF-MMLLS",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for Multimedia Teaching and Learning Systems?"
+  },
+  {
+    "gold": "MINF-MMLLS",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does Multimedia Teaching and Learning Systems give?"
+  },
+  {
+    "gold": "MINF-MMLLS",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is Multimedia Teaching and Learning Systems offered in the winter semester?"
+  },
+  {
+    "gold": "MINF-MMLLS",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for Multimedia Teaching and Learning Systems?"
+  },
+  {
+    "gold": "MINF-MMLLS",
+    "identifier": "acronym",
+    "context": "bare",
+    "carrier": null,
+    "text": "MTLS"
+  },
+  {
+    "gold": "MINF-MMLLS",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is MTLS taught?"
+  },
+  {
+    "gold": "MINF-MMLLS",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for MTLS?"
+  },
+  {
+    "gold": "MINF-MMLLS",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does MTLS give?"
+  },
+  {
+    "gold": "MINF-MMLLS",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is MTLS offered in the winter semester?"
+  },
+  {
+    "gold": "MINF-MMLLS",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for MTLS?"
+  },
+  {
+    "gold": "MINF-MMLLS",
+    "identifier": "official_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "MINF-MMLLS"
+  },
+  {
+    "gold": "MINF-MMLLS",
+    "identifier": "position_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "VT5"
+  },
+  {
+    "gold": "INF-VR",
+    "identifier": "full_name",
+    "context": "bare",
+    "carrier": null,
+    "text": "Virtual Reality"
+  },
+  {
+    "gold": "INF-VR",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is Virtual Reality taught?"
+  },
+  {
+    "gold": "INF-VR",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for Virtual Reality?"
+  },
+  {
+    "gold": "INF-VR",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does Virtual Reality give?"
+  },
+  {
+    "gold": "INF-VR",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is Virtual Reality offered in the winter semester?"
+  },
+  {
+    "gold": "INF-VR",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for Virtual Reality?"
+  },
+  {
+    "gold": "INF-VR",
+    "identifier": "acronym",
+    "context": "bare",
+    "carrier": null,
+    "text": "VR"
+  },
+  {
+    "gold": "INF-VR",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is VR taught?"
+  },
+  {
+    "gold": "INF-VR",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for VR?"
+  },
+  {
+    "gold": "INF-VR",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does VR give?"
+  },
+  {
+    "gold": "INF-VR",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is VR offered in the winter semester?"
+  },
+  {
+    "gold": "INF-VR",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for VR?"
+  },
+  {
+    "gold": "INF-VR",
+    "identifier": "official_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "INF-VR"
+  },
+  {
+    "gold": "INF-VR",
+    "identifier": "position_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "VT6"
+  },
+  {
+    "gold": "INF-VS",
+    "identifier": "full_name",
+    "context": "bare",
+    "carrier": null,
+    "text": "Virtualized Systems"
+  },
+  {
+    "gold": "INF-VS",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is Virtualized Systems taught?"
+  },
+  {
+    "gold": "INF-VS",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for Virtualized Systems?"
+  },
+  {
+    "gold": "INF-VS",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does Virtualized Systems give?"
+  },
+  {
+    "gold": "INF-VS",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is Virtualized Systems offered in the winter semester?"
+  },
+  {
+    "gold": "INF-VS",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for Virtualized Systems?"
+  },
+  {
+    "gold": "INF-VS",
+    "identifier": "acronym",
+    "context": "bare",
+    "carrier": null,
+    "text": "VS"
+  },
+  {
+    "gold": "INF-VS",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is VS taught?"
+  },
+  {
+    "gold": "INF-VS",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for VS?"
+  },
+  {
+    "gold": "INF-VS",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does VS give?"
+  },
+  {
+    "gold": "INF-VS",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is VS offered in the winter semester?"
+  },
+  {
+    "gold": "INF-VS",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for VS?"
+  },
+  {
+    "gold": "INF-VS",
+    "identifier": "official_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "INF-VS"
+  },
+  {
+    "gold": "INF-VS",
+    "identifier": "position_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "VT7"
+  },
+  {
+    "gold": "INF-CG",
+    "identifier": "full_name",
+    "context": "bare",
+    "carrier": null,
+    "text": "Computational Geometry and Locational Reasoning"
+  },
+  {
+    "gold": "INF-CG",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is Computational Geometry and Locational Reasoning taught?"
+  },
+  {
+    "gold": "INF-CG",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for Computational Geometry and Locational Reasoning?"
+  },
+  {
+    "gold": "INF-CG",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does Computational Geometry and Locational Reasoning give?"
+  },
+  {
+    "gold": "INF-CG",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is Computational Geometry and Locational Reasoning offered in the winter semester?"
+  },
+  {
+    "gold": "INF-CG",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for Computational Geometry and Locational Reasoning?"
+  },
+  {
+    "gold": "INF-CG",
+    "identifier": "acronym",
+    "context": "bare",
+    "carrier": null,
+    "text": "CGLR"
+  },
+  {
+    "gold": "INF-CG",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is CGLR taught?"
+  },
+  {
+    "gold": "INF-CG",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for CGLR?"
+  },
+  {
+    "gold": "INF-CG",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does CGLR give?"
+  },
+  {
+    "gold": "INF-CG",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is CGLR offered in the winter semester?"
+  },
+  {
+    "gold": "INF-CG",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for CGLR?"
+  },
+  {
+    "gold": "INF-CG",
+    "identifier": "official_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "INF-CG"
+  },
+  {
+    "gold": "INF-CG",
+    "identifier": "position_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "VT8"
+  },
+  {
+    "gold": "INF-MMOG",
+    "identifier": "full_name",
+    "context": "bare",
+    "carrier": null,
+    "text": "Managing Massive Multiplayer Online Games"
+  },
+  {
+    "gold": "INF-MMOG",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is Managing Massive Multiplayer Online Games taught?"
+  },
+  {
+    "gold": "INF-MMOG",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for Managing Massive Multiplayer Online Games?"
+  },
+  {
+    "gold": "INF-MMOG",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does Managing Massive Multiplayer Online Games give?"
+  },
+  {
+    "gold": "INF-MMOG",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is Managing Massive Multiplayer Online Games offered in the winter semester?"
+  },
+  {
+    "gold": "INF-MMOG",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for Managing Massive Multiplayer Online Games?"
+  },
+  {
+    "gold": "INF-MMOG",
+    "identifier": "acronym",
+    "context": "bare",
+    "carrier": null,
+    "text": "MMMOG"
+  },
+  {
+    "gold": "INF-MMOG",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is MMMOG taught?"
+  },
+  {
+    "gold": "INF-MMOG",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for MMMOG?"
+  },
+  {
+    "gold": "INF-MMOG",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does MMMOG give?"
+  },
+  {
+    "gold": "INF-MMOG",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is MMMOG offered in the winter semester?"
+  },
+  {
+    "gold": "INF-MMOG",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for MMMOG?"
+  },
+  {
+    "gold": "INF-MMOG",
+    "identifier": "official_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "INF-MMOG"
+  },
+  {
+    "gold": "INF-MMOG",
+    "identifier": "position_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "VT9"
+  },
+  {
+    "gold": "INF-HC",
+    "identifier": "full_name",
+    "context": "bare",
+    "carrier": null,
+    "text": "Human Computation"
+  },
+  {
+    "gold": "INF-HC",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is Human Computation taught?"
+  },
+  {
+    "gold": "INF-HC",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for Human Computation?"
+  },
+  {
+    "gold": "INF-HC",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does Human Computation give?"
+  },
+  {
+    "gold": "INF-HC",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is Human Computation offered in the winter semester?"
+  },
+  {
+    "gold": "INF-HC",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for Human Computation?"
+  },
+  {
+    "gold": "INF-HC",
+    "identifier": "acronym",
+    "context": "bare",
+    "carrier": null,
+    "text": "HC"
+  },
+  {
+    "gold": "INF-HC",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is HC taught?"
+  },
+  {
+    "gold": "INF-HC",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for HC?"
+  },
+  {
+    "gold": "INF-HC",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does HC give?"
+  },
+  {
+    "gold": "INF-HC",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is HC offered in the winter semester?"
+  },
+  {
+    "gold": "INF-HC",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for HC?"
+  },
+  {
+    "gold": "INF-HC",
+    "identifier": "official_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "INF-HC"
+  },
+  {
+    "gold": "INF-HC",
+    "identifier": "position_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "VT10"
+  },
+  {
+    "gold": "INF-PAC",
+    "identifier": "full_name",
+    "context": "bare",
+    "carrier": null,
+    "text": "Practical Course Advanced Computing"
+  },
+  {
+    "gold": "INF-PAC",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is Practical Course Advanced Computing taught?"
+  },
+  {
+    "gold": "INF-PAC",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for Practical Course Advanced Computing?"
+  },
+  {
+    "gold": "INF-PAC",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does Practical Course Advanced Computing give?"
+  },
+  {
+    "gold": "INF-PAC",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is Practical Course Advanced Computing offered in the winter semester?"
+  },
+  {
+    "gold": "INF-PAC",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for Practical Course Advanced Computing?"
+  },
+  {
+    "gold": "INF-PAC",
+    "identifier": "acronym",
+    "context": "bare",
+    "carrier": null,
+    "text": "PCAC"
+  },
+  {
+    "gold": "INF-PAC",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is PCAC taught?"
+  },
+  {
+    "gold": "INF-PAC",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for PCAC?"
+  },
+  {
+    "gold": "INF-PAC",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does PCAC give?"
+  },
+  {
+    "gold": "INF-PAC",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is PCAC offered in the winter semester?"
+  },
+  {
+    "gold": "INF-PAC",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for PCAC?"
+  },
+  {
+    "gold": "INF-PAC",
+    "identifier": "official_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "INF-PAC"
+  },
+  {
+    "gold": "INF-PAC",
+    "identifier": "position_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "VP1"
+  },
+  {
+    "gold": "INF-PCGA",
+    "identifier": "full_name",
+    "context": "bare",
+    "carrier": null,
+    "text": "Parallel Computing: Foundations and Applications"
+  },
+  {
+    "gold": "INF-PCGA",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is Parallel Computing: Foundations and Applications taught?"
+  },
+  {
+    "gold": "INF-PCGA",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for Parallel Computing: Foundations and Applications?"
+  },
+  {
+    "gold": "INF-PCGA",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does Parallel Computing: Foundations and Applications give?"
+  },
+  {
+    "gold": "INF-PCGA",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is Parallel Computing: Foundations and Applications offered in the winter semester?"
+  },
+  {
+    "gold": "INF-PCGA",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for Parallel Computing: Foundations and Applications?"
+  },
+  {
+    "gold": "INF-PCGA",
+    "identifier": "acronym",
+    "context": "bare",
+    "carrier": null,
+    "text": "PCFA"
+  },
+  {
+    "gold": "INF-PCGA",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is PCFA taught?"
+  },
+  {
+    "gold": "INF-PCGA",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for PCFA?"
+  },
+  {
+    "gold": "INF-PCGA",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does PCFA give?"
+  },
+  {
+    "gold": "INF-PCGA",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is PCFA offered in the winter semester?"
+  },
+  {
+    "gold": "INF-PCGA",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for PCFA?"
+  },
+  {
+    "gold": "INF-PCGA",
+    "identifier": "official_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "INF-PCGA"
+  },
+  {
+    "gold": "INF-PCGA",
+    "identifier": "position_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "VP2"
+  },
+  {
+    "gold": "INF-RBP",
+    "identifier": "full_name",
+    "context": "bare",
+    "carrier": null,
+    "text": "IT Operations Lab"
+  },
+  {
+    "gold": "INF-RBP",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is IT Operations Lab taught?"
+  },
+  {
+    "gold": "INF-RBP",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for IT Operations Lab?"
+  },
+  {
+    "gold": "INF-RBP",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does IT Operations Lab give?"
+  },
+  {
+    "gold": "INF-RBP",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is IT Operations Lab offered in the winter semester?"
+  },
+  {
+    "gold": "INF-RBP",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for IT Operations Lab?"
+  },
+  {
+    "gold": "INF-RBP",
+    "identifier": "acronym",
+    "context": "bare",
+    "carrier": null,
+    "text": "ITOL"
+  },
+  {
+    "gold": "INF-RBP",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is ITOL taught?"
+  },
+  {
+    "gold": "INF-RBP",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for ITOL?"
+  },
+  {
+    "gold": "INF-RBP",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does ITOL give?"
+  },
+  {
+    "gold": "INF-RBP",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is ITOL offered in the winter semester?"
+  },
+  {
+    "gold": "INF-RBP",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for ITOL?"
+  },
+  {
+    "gold": "INF-RBP",
+    "identifier": "official_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "INF-RBP"
+  },
+  {
+    "gold": "INF-RBP",
+    "identifier": "position_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "VP3"
+  },
+  {
+    "gold": "INF-PRN",
+    "identifier": "full_name",
+    "context": "bare",
+    "carrier": null,
+    "text": "Practical Course Computer Networks"
+  },
+  {
+    "gold": "INF-PRN",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is Practical Course Computer Networks taught?"
+  },
+  {
+    "gold": "INF-PRN",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for Practical Course Computer Networks?"
+  },
+  {
+    "gold": "INF-PRN",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does Practical Course Computer Networks give?"
+  },
+  {
+    "gold": "INF-PRN",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is Practical Course Computer Networks offered in the winter semester?"
+  },
+  {
+    "gold": "INF-PRN",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for Practical Course Computer Networks?"
+  },
+  {
+    "gold": "INF-PRN",
+    "identifier": "acronym",
+    "context": "bare",
+    "carrier": null,
+    "text": "PCCN"
+  },
+  {
+    "gold": "INF-PRN",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is PCCN taught?"
+  },
+  {
+    "gold": "INF-PRN",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for PCCN?"
+  },
+  {
+    "gold": "INF-PRN",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does PCCN give?"
+  },
+  {
+    "gold": "INF-PRN",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is PCCN offered in the winter semester?"
+  },
+  {
+    "gold": "INF-PRN",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for PCCN?"
+  },
+  {
+    "gold": "INF-PRN",
+    "identifier": "official_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "INF-PRN"
+  },
+  {
+    "gold": "INF-PRN",
+    "identifier": "position_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "VP4"
+  },
+  {
+    "gold": "INF-PITS",
+    "identifier": "full_name",
+    "context": "bare",
+    "carrier": null,
+    "text": "Practical Course IT-Security"
+  },
+  {
+    "gold": "INF-PITS",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is Practical Course IT-Security taught?"
+  },
+  {
+    "gold": "INF-PITS",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for Practical Course IT-Security?"
+  },
+  {
+    "gold": "INF-PITS",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does Practical Course IT-Security give?"
+  },
+  {
+    "gold": "INF-PITS",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is Practical Course IT-Security offered in the winter semester?"
+  },
+  {
+    "gold": "INF-PITS",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for Practical Course IT-Security?"
+  },
+  {
+    "gold": "INF-PITS",
+    "identifier": "acronym",
+    "context": "bare",
+    "carrier": null,
+    "text": "PCITS"
+  },
+  {
+    "gold": "INF-PITS",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is PCITS taught?"
+  },
+  {
+    "gold": "INF-PITS",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for PCITS?"
+  },
+  {
+    "gold": "INF-PITS",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does PCITS give?"
+  },
+  {
+    "gold": "INF-PITS",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is PCITS offered in the winter semester?"
+  },
+  {
+    "gold": "INF-PITS",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for PCITS?"
+  },
+  {
+    "gold": "INF-PITS",
+    "identifier": "official_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "INF-PITS"
+  },
+  {
+    "gold": "INF-PITS",
+    "identifier": "position_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "VP5"
+  },
+  {
+    "gold": "INF-MBA",
+    "identifier": "full_name",
+    "context": "bare",
+    "carrier": null,
+    "text": "Practical Course on Innovative Mobile Business Applications"
+  },
+  {
+    "gold": "INF-MBA",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is Practical Course on Innovative Mobile Business Applications taught?"
+  },
+  {
+    "gold": "INF-MBA",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for Practical Course on Innovative Mobile Business Applications?"
+  },
+  {
+    "gold": "INF-MBA",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does Practical Course on Innovative Mobile Business Applications give?"
+  },
+  {
+    "gold": "INF-MBA",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is Practical Course on Innovative Mobile Business Applications offered in the winter semester?"
+  },
+  {
+    "gold": "INF-MBA",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for Practical Course on Innovative Mobile Business Applications?"
+  },
+  {
+    "gold": "INF-MBA",
+    "identifier": "acronym",
+    "context": "bare",
+    "carrier": null,
+    "text": "PCIMBA"
+  },
+  {
+    "gold": "INF-MBA",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is PCIMBA taught?"
+  },
+  {
+    "gold": "INF-MBA",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for PCIMBA?"
+  },
+  {
+    "gold": "INF-MBA",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does PCIMBA give?"
+  },
+  {
+    "gold": "INF-MBA",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is PCIMBA offered in the winter semester?"
+  },
+  {
+    "gold": "INF-MBA",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for PCIMBA?"
+  },
+  {
+    "gold": "INF-MBA",
+    "identifier": "official_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "INF-MBA"
+  },
+  {
+    "gold": "INF-MBA",
+    "identifier": "position_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "VP6"
+  },
+  {
+    "gold": "INF-IOS",
+    "identifier": "full_name",
+    "context": "bare",
+    "carrier": null,
+    "text": "Practical Course on iOS Development"
+  },
+  {
+    "gold": "INF-IOS",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is Practical Course on iOS Development taught?"
+  },
+  {
+    "gold": "INF-IOS",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for Practical Course on iOS Development?"
+  },
+  {
+    "gold": "INF-IOS",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does Practical Course on iOS Development give?"
+  },
+  {
+    "gold": "INF-IOS",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is Practical Course on iOS Development offered in the winter semester?"
+  },
+  {
+    "gold": "INF-IOS",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for Practical Course on iOS Development?"
+  },
+  {
+    "gold": "INF-IOS",
+    "identifier": "acronym",
+    "context": "bare",
+    "carrier": null,
+    "text": "PCIOSD"
+  },
+  {
+    "gold": "INF-IOS",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is PCIOSD taught?"
+  },
+  {
+    "gold": "INF-IOS",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for PCIOSD?"
+  },
+  {
+    "gold": "INF-IOS",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does PCIOSD give?"
+  },
+  {
+    "gold": "INF-IOS",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is PCIOSD offered in the winter semester?"
+  },
+  {
+    "gold": "INF-IOS",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for PCIOSD?"
+  },
+  {
+    "gold": "INF-IOS",
+    "identifier": "official_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "INF-IOS"
+  },
+  {
+    "gold": "INF-IOS",
+    "identifier": "position_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "VP7"
+  },
+  {
+    "gold": "INF-AP",
+    "identifier": "full_name",
+    "context": "bare",
+    "carrier": null,
+    "text": "Practical Course on Automotive Technologies"
+  },
+  {
+    "gold": "INF-AP",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is Practical Course on Automotive Technologies taught?"
+  },
+  {
+    "gold": "INF-AP",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for Practical Course on Automotive Technologies?"
+  },
+  {
+    "gold": "INF-AP",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does Practical Course on Automotive Technologies give?"
+  },
+  {
+    "gold": "INF-AP",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is Practical Course on Automotive Technologies offered in the winter semester?"
+  },
+  {
+    "gold": "INF-AP",
+    "identifier": "full_name",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for Practical Course on Automotive Technologies?"
+  },
+  {
+    "gold": "INF-AP",
+    "identifier": "acronym",
+    "context": "bare",
+    "carrier": null,
+    "text": "PCAT"
+  },
+  {
+    "gold": "INF-AP",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c1",
+    "text": "When is PCAT taught?"
+  },
+  {
+    "gold": "INF-AP",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c2",
+    "text": "What are the requirements for PCAT?"
+  },
+  {
+    "gold": "INF-AP",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c3",
+    "text": "How many ECTS does PCAT give?"
+  },
+  {
+    "gold": "INF-AP",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c4",
+    "text": "Is PCAT offered in the winter semester?"
+  },
+  {
+    "gold": "INF-AP",
+    "identifier": "acronym",
+    "context": "sentence",
+    "carrier": "c5",
+    "text": "Who is responsible for PCAT?"
+  },
+  {
+    "gold": "INF-AP",
+    "identifier": "official_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "INF-AP"
+  },
+  {
+    "gold": "INF-AP",
+    "identifier": "position_code",
+    "context": "bare",
+    "carrier": null,
+    "text": "VP8"
+  }
+]

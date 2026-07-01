@@ -13,55 +13,18 @@ Usage:
 from __future__ import annotations
 
 import json
-import math
 import re
 import sys
-from collections import Counter
 from pathlib import Path
 from typing import Any
 
-try:
-    from rank_bm25 import BM25Okapi
-except ImportError:
-    class BM25Okapi:
-        """Small fallback used when rank-bm25 is not installed."""
-
-        def __init__(self, corpus: list[list[str]], k1: float = 1.5, b: float = 0.75) -> None:
-            self.corpus = corpus
-            self.k1 = k1
-            self.b = b
-            self.doc_len = [len(doc) for doc in corpus]
-            self.avgdl = sum(self.doc_len) / len(self.doc_len) if self.doc_len else 0.0
-            self.doc_freqs = [Counter(doc) for doc in corpus]
-
-            df: Counter[str] = Counter()
-            for doc in corpus:
-                df.update(set(doc))
-            corpus_size = len(corpus)
-            self.idf = {
-                term: math.log(1 + (corpus_size - freq + 0.5) / (freq + 0.5))
-                for term, freq in df.items()
-            }
-
-        def get_scores(self, query_tokens: list[str]) -> list[float]:
-            scores = []
-            for freqs, doc_len in zip(self.doc_freqs, self.doc_len):
-                score = 0.0
-                for term in query_tokens:
-                    term_freq = freqs.get(term, 0)
-                    if term_freq == 0:
-                        continue
-                    denom = term_freq + self.k1 * (1 - self.b + self.b * doc_len / self.avgdl)
-                    score += self.idf.get(term, 0.0) * term_freq * (self.k1 + 1) / denom
-                scores.append(score)
-            return scores
+from rank_bm25 import BM25Okapi
 
 # ── paths ────────────────────────────────────────────────────────────────────
 MODULES_PATH = Path("data/chunks/modules.json")
 
 # ── local imports (same repo) ─────────────────────────────────────────────────
 from chunk_utils import build_chunk_text, build_payload
-from index_io import Query
 
 
 # ── tokeniser ────────────────────────────────────────────────────────────────
@@ -79,7 +42,7 @@ class BM25Index:
     """Build a BM25 index from modules.json and expose a search() method."""
 
     def __init__(self, modules_path: Path = MODULES_PATH) -> None:
-        modules: list[dict[str, Any]] = json.loads(modules_path.read_text(encoding="utf-8"))
+        modules: list[dict[str, Any]] = json.loads(modules_path.read_text())
 
         self.payloads: list[dict[str, Any]] = []
         corpus: list[list[str]] = []
@@ -152,21 +115,6 @@ class BM25Index:
         ]
 
 
-class BM25Retriever:
-    """BM25 retriever using the shared app retriever interface."""
-
-    name = "bm25"
-
-    def __init__(self, chunks: list[dict[str, Any]]) -> None:
-        self.chunks = chunks
-        self.bm25 = BM25Okapi([tokenise(chunk["text"]) for chunk in chunks])
-
-    def search(self, query: Query, k: int = 10) -> list[tuple[int, float]]:
-        scores = self.bm25.get_scores(tokenise(query.text))
-        ranked = sorted(enumerate(scores), key=lambda item: item[1], reverse=True)
-        return [(int(i), float(score)) for i, score in ranked[:k]]
-
-
 # ── pretty printer ────────────────────────────────────────────────────────────
 
 def print_results(results: list[dict], query: str) -> None:
@@ -207,7 +155,27 @@ def main() -> None:
     for query, kwargs in demo_queries:
         results = index.search(query, top_k=3, **kwargs)
         print_results(results, f"{query}  [filters={kwargs}]")
+        
+class BM25Retriever:
+    """Adapter exposing BM25Index via the shared retriever interface
+    (Query in -> list[(chunk_index, score)] out), as required by app.py."""
+
+    name = "bm25"
+
+    def __init__(self, chunks: list[dict[str, Any]]) -> None:
+        # chunks comes from index_io.load_chunks() — same list app.py uses,
+        # so the indices we return line up with chunks[i] in app.py.
+        self.chunks = chunks
+        corpus = [tokenise(c["text"]) for c in chunks]
+        self.bm25 = BM25Okapi(corpus)
+
+    def search(self, query: "Query", k: int = 10) -> list[tuple[int, float]]:
+        query_tokens = tokenise(query.text)
+        scores = self.bm25.get_scores(query_tokens)
+        ranked = sorted(range(len(scores)), key=lambda i: scores[i], reverse=True)
+        return [(i, float(scores[i])) for i in ranked[:k]]    
 
 
 if __name__ == "__main__":
     main()
+
