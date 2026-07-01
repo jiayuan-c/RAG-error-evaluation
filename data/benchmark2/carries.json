@@ -1,0 +1,7 @@
+[
+  {"id": "c1", "template": "When is {X} taught?"},
+  {"id": "c2", "template": "What are the requirements for {X}?"},
+  {"id": "c3", "template": "How many ECTS does {X} give?"},
+  {"id": "c4", "template": "Is {X} offered in the winter semester?"},
+  {"id": "c5", "template": "Who is responsible for {X}?"}
+]
