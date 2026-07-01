@@ -11,20 +11,25 @@ def main():
     carriers = json.load(open(CARRIERS, encoding="utf-8"))
 
     rows = []
+
+    def add_row(row):
+        row = {"query_id": f"q{len(rows) + 1:04d}", **row}
+        rows.append(row)
+
     for m in mods:
         gold = m["gold"]
         for form, val in m["identifiers"].items():
             if not val:                       # acronym is None -> skip
                 continue
             # bare: 4 types of identifiers
-            rows.append({"gold": gold, "identifier": form,
-                         "context": "bare", "carrier": None, "text": val})
+            add_row({"gold": gold, "identifier": form,
+                     "context": "bare", "carrier": None, "text": val})
             # sentence：only full_name and acronym are used in sentences
             if form in SENTENCE_FORMS:
                 for c in carriers:
-                    rows.append({"gold": gold, "identifier": form,
-                                 "context": "sentence", "carrier": c["id"],
-                                 "text": c["template"].format(X=val)})
+                    add_row({"gold": gold, "identifier": form,
+                             "context": "sentence", "carrier": c["id"],
+                             "text": c["template"].format(X=val)})
 
     json.dump(rows, open(DST, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
     print(f"wrote {len(rows)} queries -> {DST}")
