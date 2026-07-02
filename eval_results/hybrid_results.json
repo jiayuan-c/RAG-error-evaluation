@@ -11,43 +11,43 @@
     "top5": [
       {
         "rank": 1,
-        "code": "WP 9",
-        "inf_code": "INF-M-VT2",
-        "name": "Special Topics for Master II",
-        "ects": 6,
-        "score": 11.8423
-      },
-      {
-        "rank": 2,
         "code": "WP 8",
         "inf_code": "INF-M-VT1",
         "name": "Special Topics for Master I",
         "ects": 6,
-        "score": 11.624
+        "score": 0.016261
+      },
+      {
+        "rank": 2,
+        "code": "WP 9",
+        "inf_code": "INF-M-VT2",
+        "name": "Special Topics for Master II",
+        "ects": 6,
+        "score": 0.016261
       },
       {
         "rank": 3,
-        "code": "VP 8",
-        "inf_code": "INF-AP",
-        "name": "Practical Course on Automotive Technologies",
-        "ects": 6,
-        "score": 8.0727
-      },
-      {
-        "rank": 4,
         "code": "P 1",
         "inf_code": "INF-PfTI",
         "name": "Practical Course in Advanced Topics in Computer Science",
         "ects": 12,
-        "score": 7.5692
+        "score": 0.015749
       },
       {
-        "rank": 5,
+        "rank": 4,
         "code": "P 2",
         "inf_code": "INF-Ma-Sem",
         "name": "Seminar on Special Topics in Computer Science for Master",
         "ects": 6,
-        "score": 5.995
+        "score": 0.015505
+      },
+      {
+        "rank": 5,
+        "code": "VP 8",
+        "inf_code": "INF-AP",
+        "name": "Practical Course on Automotive Technologies",
+        "ects": 6,
+        "score": 0.015289
       }
     ],
     "hit_at_5": false
@@ -65,39 +65,39 @@
         "inf_code": "INF-ITM",
         "name": "IT-Management",
         "ects": 6,
-        "score": 6.2983
+        "score": 0.016261
       },
       {
         "rank": 2,
+        "code": "VP 3",
+        "inf_code": "INF-RBP",
+        "name": "IT Operations Lab",
+        "ects": 6,
+        "score": 0.015772
+      },
+      {
+        "rank": 3,
         "code": "WP 1",
         "inf_code": "INF-WAL",
         "name": "Scientific Working and Teaching",
         "ects": 6,
-        "score": 6.0361
-      },
-      {
-        "rank": 3,
-        "code": "VP 4",
-        "inf_code": "INF-PRN",
-        "name": "Practical Course Computer Networks",
-        "ects": 12,
-        "score": 5.3372
+        "score": 0.014914
       },
       {
         "rank": 4,
-        "code": "VP 6",
-        "inf_code": "INF-MBA",
-        "name": "Practical Course on Innovative Mobile Business Applications",
+        "code": "WP 21",
+        "inf_code": "INF-DSII",
+        "name": "Declarative Languages II",
         "ects": 6,
-        "score": 5.0069
+        "score": 0.014709
       },
       {
         "rank": 5,
-        "code": "VP 8",
-        "inf_code": "INF-AP",
-        "name": "Practical Course on Automotive Technologies",
+        "code": "WP 5",
+        "inf_code": "INF-ITS",
+        "name": "IT-Security",
         "ects": 6,
-        "score": 4.6583
+        "score": 0.014662
       }
     ],
     "hit_at_5": true
@@ -118,39 +118,39 @@
         "inf_code": "INF-VR",
         "name": "Virtual Reality",
         "ects": 6,
-        "score": 10.1624
+        "score": 0.016393
       },
       {
         "rank": 2,
-        "code": "P 1",
-        "inf_code": "INF-PfTI",
-        "name": "Practical Course in Advanced Topics in Computer Science",
-        "ects": 12,
-        "score": 9.1256
-      },
-      {
-        "rank": 3,
         "code": "VT 7",
         "inf_code": "INF-VS",
         "name": "Virtualized Systems",
         "ects": 6,
-        "score": 9.0788
+        "score": 0.016001
+      },
+      {
+        "rank": 3,
+        "code": "VP 8",
+        "inf_code": "INF-AP",
+        "name": "Practical Course on Automotive Technologies",
+        "ects": 6,
+        "score": 0.015183
       },
       {
         "rank": 4,
-        "code": "WP 9",
-        "inf_code": "INF-M-VT2",
-        "name": "Special Topics for Master II",
+        "code": "VP 6",
+        "inf_code": "INF-MBA",
+        "name": "Practical Course on Innovative Mobile Business Applications",
         "ects": 6,
-        "score": 8.47
+        "score": 0.014835
       },
       {
         "rank": 5,
-        "code": "WP 8",
-        "inf_code": "INF-M-VT1",
-        "name": "Special Topics for Master I",
-        "ects": 6,
-        "score": 8.3932
+        "code": "P 1",
+        "inf_code": "INF-PfTI",
+        "name": "Practical Course in Advanced Topics in Computer Science",
+        "ects": 12,
+        "score": 0.014731
       }
     ],
     "hit_at_5": false
@@ -172,27 +172,27 @@
     "top5": [
       {
         "rank": 1,
-        "code": "WP 11",
-        "inf_code": "INF-CtTs",
-        "name": "Compiler Technique and Type Systems",
+        "code": "VP 6",
+        "inf_code": "INF-MBA",
+        "name": "Practical Course on Innovative Mobile Business Applications",
         "ects": 6,
-        "score": 10.0047
+        "score": 0.015889
       },
       {
         "rank": 2,
-        "code": "WP 4",
-        "inf_code": "INF-DSI",
-        "name": "Declarative Languages I",
-        "ects": 6,
-        "score": 8.8486
-      },
-      {
-        "rank": 3,
         "code": "P 1",
         "inf_code": "INF-PfTI",
         "name": "Practical Course in Advanced Topics in Computer Science",
         "ects": 12,
-        "score": 8.042
+        "score": 0.015873
+      },
+      {
+        "rank": 3,
+        "code": "VP 4",
+        "inf_code": "INF-PRN",
+        "name": "Practical Course Computer Networks",
+        "ects": 12,
+        "score": 0.01564
       },
       {
         "rank": 4,
@@ -200,15 +200,15 @@
         "inf_code": "INF-AP",
         "name": "Practical Course on Automotive Technologies",
         "ects": 6,
-        "score": 7.7626
+        "score": 0.015625
       },
       {
         "rank": 5,
-        "code": "VP 6",
-        "inf_code": "INF-MBA",
-        "name": "Practical Course on Innovative Mobile Business Applications",
+        "code": "WP 11",
+        "inf_code": "INF-CtTs",
+        "name": "Compiler Technique and Type Systems",
         "ects": 6,
-        "score": 7.4694
+        "score": 0.015141
       }
     ],
     "hit_at_5": false
@@ -229,39 +229,39 @@
         "inf_code": "INF-KDDI",
         "name": "Knowledge Discovery in Databases I",
         "ects": 6,
-        "score": 12.3373
+        "score": 0.016393
       },
       {
         "rank": 2,
-        "code": "VP 8",
-        "inf_code": "INF-AP",
-        "name": "Practical Course on Automotive Technologies",
-        "ects": 6,
-        "score": 10.7445
-      },
-      {
-        "rank": 3,
-        "code": "WP 4",
-        "inf_code": "INF-DSI",
-        "name": "Declarative Languages I",
-        "ects": 6,
-        "score": 9.0866
-      },
-      {
-        "rank": 4,
         "code": "WP 12",
         "inf_code": "INF-KDDII",
         "name": "Knowledge Discovery in Databases II",
         "ects": 6,
-        "score": 8.3007
+        "score": 0.015877
       },
       {
-        "rank": 5,
+        "rank": 3,
+        "code": "WP 22",
+        "inf_code": "INF-STMDB",
+        "name": "Spatial, Temporal and Multimedia Databases",
+        "ects": 6,
+        "score": 0.015388
+      },
+      {
+        "rank": 4,
         "code": "WP 13",
         "inf_code": "INF-KRR",
         "name": "Knowledge Representation and Reasoning",
         "ects": 6,
-        "score": 6.912
+        "score": 0.015385
+      },
+      {
+        "rank": 5,
+        "code": "WP 4",
+        "inf_code": "INF-DSI",
+        "name": "Declarative Languages I",
+        "ects": 6,
+        "score": 0.015183
       }
     ],
     "hit_at_5": false
@@ -282,39 +282,39 @@
         "inf_code": "INF-PITS",
         "name": "Practical Course IT-Security",
         "ects": 12,
-        "score": 5.7391
+        "score": 0.016261
       },
       {
         "rank": 2,
+        "code": "WP 5",
+        "inf_code": "INF-ITS",
+        "name": "IT-Security",
+        "ects": 6,
+        "score": 0.015772
+      },
+      {
+        "rank": 3,
         "code": "VP 8",
         "inf_code": "INF-AP",
         "name": "Practical Course on Automotive Technologies",
         "ects": 6,
-        "score": 5.5825
-      },
-      {
-        "rank": 3,
-        "code": "WP 4",
-        "inf_code": "INF-DSI",
-        "name": "Declarative Languages I",
-        "ects": 6,
-        "score": 5.5182
+        "score": 0.015311
       },
       {
         "rank": 4,
-        "code": "WP 13",
-        "inf_code": "INF-KRR",
-        "name": "Knowledge Representation and Reasoning",
-        "ects": 6,
-        "score": 5.1445
-      },
-      {
-        "rank": 5,
         "code": "VT 3",
         "inf_code": "INF-RA2",
         "name": "Computer Architecture 2",
         "ects": 6,
-        "score": 3.7501
+        "score": 0.015045
+      },
+      {
+        "rank": 5,
+        "code": "VP 3",
+        "inf_code": "INF-RBP",
+        "name": "IT Operations Lab",
+        "ects": 6,
+        "score": 0.014786
       }
     ],
     "hit_at_5": false
@@ -333,43 +333,43 @@
     "top5": [
       {
         "rank": 1,
-        "code": "P 1",
-        "inf_code": "INF-PfTI",
-        "name": "Practical Course in Advanced Topics in Computer Science",
-        "ects": 12,
-        "score": 9.2407
-      },
-      {
-        "rank": 2,
         "code": "WP 14",
         "inf_code": "INF-DBSII",
         "name": "Database Systems II",
         "ects": 6,
-        "score": 8.1628
+        "score": 0.016261
       },
       {
-        "rank": 3,
-        "code": "VP 8",
-        "inf_code": "INF-AP",
-        "name": "Practical Course on Automotive Technologies",
-        "ects": 6,
-        "score": 7.7976
-      },
-      {
-        "rank": 4,
+        "rank": 2,
         "code": "WP 22",
         "inf_code": "INF-STMDB",
         "name": "Spatial, Temporal and Multimedia Databases",
         "ects": 6,
-        "score": 6.3411
+        "score": 0.015625
+      },
+      {
+        "rank": 3,
+        "code": "WP 17",
+        "inf_code": "INF-KDDI",
+        "name": "Knowledge Discovery in Databases I",
+        "ects": 6,
+        "score": 0.014914
+      },
+      {
+        "rank": 4,
+        "code": "VP 4",
+        "inf_code": "INF-PRN",
+        "name": "Practical Course Computer Networks",
+        "ects": 12,
+        "score": 0.014719
       },
       {
         "rank": 5,
-        "code": "VT 9",
-        "inf_code": "INF-MMOG",
-        "name": "Managing Massive Multiplayer Online Games",
+        "code": "WP 12",
+        "inf_code": "INF-KDDII",
+        "name": "Knowledge Discovery in Databases II",
         "ects": 6,
-        "score": 5.7668
+        "score": 0.014603
       }
     ],
     "hit_at_5": false
@@ -393,39 +393,39 @@
         "inf_code": "INF-DSI",
         "name": "Declarative Languages I",
         "ects": 6,
-        "score": 17.3112
+        "score": 0.016393
       },
       {
         "rank": 2,
-        "code": "VP 8",
-        "inf_code": "INF-AP",
-        "name": "Practical Course on Automotive Technologies",
-        "ects": 6,
-        "score": 10.2933
-      },
-      {
-        "rank": 3,
         "code": "WP 21",
         "inf_code": "INF-DSII",
         "name": "Declarative Languages II",
         "ects": 6,
-        "score": 9.59
+        "score": 0.016001
+      },
+      {
+        "rank": 3,
+        "code": "WP 2",
+        "inf_code": "INF-LoSp",
+        "name": "Logic and Specification",
+        "ects": 6,
+        "score": 0.015275
       },
       {
         "rank": 4,
-        "code": "VT 3",
-        "inf_code": "INF-RA2",
-        "name": "Computer Architecture 2",
+        "code": "WP 17",
+        "inf_code": "INF-KDDI",
+        "name": "Knowledge Discovery in Databases I",
         "ects": 6,
-        "score": 5.5631
+        "score": 0.015268
       },
       {
         "rank": 5,
-        "code": "WP 10",
-        "inf_code": "INF-AlK",
-        "name": "Algorithmics and Complexity",
+        "code": "WP 13",
+        "inf_code": "INF-KRR",
+        "name": "Knowledge Representation and Reasoning",
         "ects": 6,
-        "score": 5.4121
+        "score": 0.014881
       }
     ],
     "hit_at_5": false
@@ -445,43 +445,43 @@
     "top5": [
       {
         "rank": 1,
-        "code": "WP 9",
-        "inf_code": "INF-M-VT2",
-        "name": "Special Topics for Master II",
-        "ects": 6,
-        "score": 14.6983
-      },
-      {
-        "rank": 2,
         "code": "WP 8",
         "inf_code": "INF-M-VT1",
         "name": "Special Topics for Master I",
         "ects": 6,
-        "score": 14.4734
+        "score": 0.016261
+      },
+      {
+        "rank": 2,
+        "code": "WP 9",
+        "inf_code": "INF-M-VT2",
+        "name": "Special Topics for Master II",
+        "ects": 6,
+        "score": 0.016261
       },
       {
         "rank": 3,
-        "code": "VP 8",
-        "inf_code": "INF-AP",
-        "name": "Practical Course on Automotive Technologies",
-        "ects": 6,
-        "score": 13.4787
-      },
-      {
-        "rank": 4,
         "code": "P 2",
         "inf_code": "INF-Ma-Sem",
         "name": "Seminar on Special Topics in Computer Science for Master",
         "ects": 6,
-        "score": 13.329
+        "score": 0.015625
+      },
+      {
+        "rank": 4,
+        "code": "VP 8",
+        "inf_code": "INF-AP",
+        "name": "Practical Course on Automotive Technologies",
+        "ects": 6,
+        "score": 0.015512
       },
       {
         "rank": 5,
-        "code": "WP 4",
-        "inf_code": "INF-DSI",
-        "name": "Declarative Languages I",
-        "ects": 6,
-        "score": 13.1336
+        "code": "P 1",
+        "inf_code": "INF-PfTI",
+        "name": "Practical Course in Advanced Topics in Computer Science",
+        "ects": 12,
+        "score": 0.015399
       }
     ],
     "hit_at_5": false
@@ -499,42 +499,42 @@
         "inf_code": "INF-PfTI",
         "name": "Practical Course in Advanced Topics in Computer Science",
         "ects": 12,
-        "score": 6.3023
+        "score": 0.01555
       },
       {
         "rank": 2,
-        "code": "VT 8",
-        "inf_code": "INF-CG",
-        "name": "Computational Geometry and Locational Reasoning",
-        "ects": 6,
-        "score": 6.1437
-      },
-      {
-        "rank": 3,
-        "code": "WP 13",
-        "inf_code": "INF-KRR",
-        "name": "Knowledge Representation and Reasoning",
-        "ects": 6,
-        "score": 5.3999
-      },
-      {
-        "rank": 4,
-        "code": "WP 22",
-        "inf_code": "INF-STMDB",
-        "name": "Spatial, Temporal and Multimedia Databases",
-        "ects": 6,
-        "score": 5.1895
-      },
-      {
-        "rank": 5,
         "code": "VT 4",
         "inf_code": "INF-IPIT",
         "name": "Intellectual Property and Information Technology",
         "ects": 6,
-        "score": 4.6897
+        "score": 0.015385
+      },
+      {
+        "rank": 3,
+        "code": "VP 7",
+        "inf_code": "INF-IOS",
+        "name": "Practical Course on iOS Development",
+        "ects": 6,
+        "score": 0.014607
+      },
+      {
+        "rank": 4,
+        "code": "WP 16",
+        "inf_code": "INF-MVS",
+        "name": "Mobile and Distributed Systems",
+        "ects": 6,
+        "score": 0.014395
+      },
+      {
+        "rank": 5,
+        "code": "VP 2",
+        "inf_code": "INF-PCGA",
+        "name": "Parallel Computing: Foundations and Applications",
+        "ects": 6,
+        "score": 0.014391
       }
     ],
-    "hit_at_5": false
+    "hit_at_5": true
   },
   {
     "query_id": "q0011",
@@ -549,11 +549,11 @@
     "top5": [
       {
         "rank": 1,
-        "code": "WP 21",
-        "inf_code": "INF-DSII",
-        "name": "Declarative Languages II",
+        "code": "WP 9",
+        "inf_code": "INF-M-VT2",
+        "name": "Special Topics for Master II",
         "ects": 6,
-        "score": 17.8757
+        "score": 0.016133
       },
       {
         "rank": 2,
@@ -561,31 +561,31 @@
         "inf_code": "INF-M-VT1",
         "name": "Special Topics for Master I",
         "ects": 6,
-        "score": 8.9703
+        "score": 0.016129
       },
       {
         "rank": 3,
-        "code": "WP 9",
-        "inf_code": "INF-M-VT2",
-        "name": "Special Topics for Master II",
+        "code": "WP 21",
+        "inf_code": "INF-DSII",
+        "name": "Declarative Languages II",
         "ects": 6,
-        "score": 8.9511
+        "score": 0.015046
       },
       {
         "rank": 4,
-        "code": "VP 8",
-        "inf_code": "INF-AP",
-        "name": "Practical Course on Automotive Technologies",
-        "ects": 6,
-        "score": 8.7225
+        "code": "P 1",
+        "inf_code": "INF-PfTI",
+        "name": "Practical Course in Advanced Topics in Computer Science",
+        "ects": 12,
+        "score": 0.015038
       },
       {
         "rank": 5,
-        "code": "VT 8",
-        "inf_code": "INF-CG",
-        "name": "Computational Geometry and Locational Reasoning",
+        "code": "WP 10",
+        "inf_code": "INF-AlK",
+        "name": "Algorithmics and Complexity",
         "ects": 6,
-        "score": 8.6818
+        "score": 0.014939
       }
     ],
     "hit_at_5": false
@@ -599,43 +599,43 @@
     "top5": [
       {
         "rank": 1,
-        "code": "WP 21",
-        "inf_code": "INF-DSII",
-        "name": "Declarative Languages II",
+        "code": "WP 8",
+        "inf_code": "INF-M-VT1",
+        "name": "Special Topics for Master I",
         "ects": 6,
-        "score": 21.0884
+        "score": 0.015443
       },
       {
         "rank": 2,
-        "code": "VP 8",
-        "inf_code": "INF-AP",
-        "name": "Practical Course on Automotive Technologies",
-        "ects": 6,
-        "score": 17.6353
-      },
-      {
-        "rank": 3,
-        "code": "VT 8",
-        "inf_code": "INF-CG",
-        "name": "Computational Geometry and Locational Reasoning",
-        "ects": 6,
-        "score": 14.3546
-      },
-      {
-        "rank": 4,
         "code": "WP 4",
         "inf_code": "INF-DSI",
         "name": "Declarative Languages I",
         "ects": 6,
-        "score": 12.9437
+        "score": 0.015275
+      },
+      {
+        "rank": 3,
+        "code": "WP 9",
+        "inf_code": "INF-M-VT2",
+        "name": "Special Topics for Master II",
+        "ects": 6,
+        "score": 0.015207
+      },
+      {
+        "rank": 4,
+        "code": "WP 6",
+        "inf_code": "INF-EGC",
+        "name": "Introduction to Grid-Computing",
+        "ects": 6,
+        "score": 0.014757
       },
       {
         "rank": 5,
-        "code": "P 1",
-        "inf_code": "INF-PfTI",
-        "name": "Practical Course in Advanced Topics in Computer Science",
-        "ects": 12,
-        "score": 12.3699
+        "code": "VT 8",
+        "inf_code": "INF-CG",
+        "name": "Computational Geometry and Locational Reasoning",
+        "ects": 6,
+        "score": 0.014693
       }
     ]
   },
@@ -660,15 +660,15 @@
         "inf_code": "INF-AP",
         "name": "Practical Course on Automotive Technologies",
         "ects": 6,
-        "score": 14.1597
+        "score": 0.016393
       },
       {
         "rank": 2,
-        "code": "WP 8",
-        "inf_code": "INF-M-VT1",
-        "name": "Special Topics for Master I",
+        "code": "VT 2",
+        "inf_code": "INF-SN",
+        "name": "Sensor Networks",
         "ects": 6,
-        "score": 13.5343
+        "score": 0.015527
       },
       {
         "rank": 3,
@@ -676,23 +676,23 @@
         "inf_code": "INF-M-VT2",
         "name": "Special Topics for Master II",
         "ects": 6,
-        "score": 13.5233
+        "score": 0.015079
       },
       {
         "rank": 4,
-        "code": "WP 22",
-        "inf_code": "INF-STMDB",
-        "name": "Spatial, Temporal and Multimedia Databases",
+        "code": "WP 8",
+        "inf_code": "INF-M-VT1",
+        "name": "Special Topics for Master I",
         "ects": 6,
-        "score": 10.8671
+        "score": 0.015009
       },
       {
         "rank": 5,
-        "code": "P 1",
-        "inf_code": "INF-PfTI",
-        "name": "Practical Course in Advanced Topics in Computer Science",
-        "ects": 12,
-        "score": 10.775
+        "code": "WP 3",
+        "inf_code": "INF-MSE",
+        "name": "Methods of Software Engineering",
+        "ects": 6,
+        "score": 0.014569
       }
     ],
     "hit_at_5": false
@@ -713,39 +713,39 @@
         "inf_code": "INF-AP",
         "name": "Practical Course on Automotive Technologies",
         "ects": 6,
-        "score": 6.911
+        "score": 0.016393
       },
       {
         "rank": 2,
-        "code": "WP 22",
-        "inf_code": "INF-STMDB",
-        "name": "Spatial, Temporal and Multimedia Databases",
+        "code": "VT 6",
+        "inf_code": "INF-VR",
+        "name": "Virtual Reality",
         "ects": 6,
-        "score": 6.2115
+        "score": 0.014929
       },
       {
         "rank": 3,
-        "code": "WP 8",
-        "inf_code": "INF-M-VT1",
-        "name": "Special Topics for Master I",
+        "code": "VT 2",
+        "inf_code": "INF-SN",
+        "name": "Sensor Networks",
         "ects": 6,
-        "score": 5.2356
+        "score": 0.014855
       },
       {
         "rank": 4,
+        "code": "VT 5",
+        "inf_code": "MINF-MMLLS",
+        "name": "Multimedia Teaching and Learning Systems",
+        "ects": 6,
+        "score": 0.014835
+      },
+      {
+        "rank": 5,
         "code": "WP 9",
         "inf_code": "INF-M-VT2",
         "name": "Special Topics for Master II",
         "ects": 6,
-        "score": 5.2245
-      },
-      {
-        "rank": 5,
-        "code": "P 1",
-        "inf_code": "INF-PfTI",
-        "name": "Practical Course in Advanced Topics in Computer Science",
-        "ects": 12,
-        "score": 5.1577
+        "score": 0.014569
       }
     ],
     "hit_at_5": false
@@ -763,19 +763,19 @@
     "top5": [
       {
         "rank": 1,
-        "code": "WP 22",
-        "inf_code": "INF-STMDB",
-        "name": "Spatial, Temporal and Multimedia Databases",
-        "ects": 6,
-        "score": 8.5399
-      },
-      {
-        "rank": 2,
         "code": "WP 9",
         "inf_code": "INF-M-VT2",
         "name": "Special Topics for Master II",
         "ects": 6,
-        "score": 7.5906
+        "score": 0.016129
+      },
+      {
+        "rank": 2,
+        "code": "WP 22",
+        "inf_code": "INF-STMDB",
+        "name": "Spatial, Temporal and Multimedia Databases",
+        "ects": 6,
+        "score": 0.015889
       },
       {
         "rank": 3,
@@ -783,23 +783,23 @@
         "inf_code": "INF-M-VT1",
         "name": "Special Topics for Master I",
         "ects": 6,
-        "score": 7.5076
+        "score": 0.015873
       },
       {
         "rank": 4,
+        "code": "P 1",
+        "inf_code": "INF-PfTI",
+        "name": "Practical Course in Advanced Topics in Computer Science",
+        "ects": 12,
+        "score": 0.01555
+      },
+      {
+        "rank": 5,
         "code": "VP 8",
         "inf_code": "INF-AP",
         "name": "Practical Course on Automotive Technologies",
         "ects": 6,
-        "score": 7.3827
-      },
-      {
-        "rank": 5,
-        "code": "VT 5",
-        "inf_code": "MINF-MMLLS",
-        "name": "Multimedia Teaching and Learning Systems",
-        "ects": 6,
-        "score": 6.6911
+        "score": 0.015275
       }
     ],
     "hit_at_5": false
@@ -819,31 +819,31 @@
         "inf_code": "INF-DSII",
         "name": "Declarative Languages II",
         "ects": 6,
-        "score": 18.308
+        "score": 0.015659
       },
       {
         "rank": 2,
-        "code": "VT 2",
-        "inf_code": "INF-SN",
-        "name": "Sensor Networks",
-        "ects": 6,
-        "score": 8.0626
-      },
-      {
-        "rank": 3,
-        "code": "VT 5",
-        "inf_code": "MINF-MMLLS",
-        "name": "Multimedia Teaching and Learning Systems",
-        "ects": 6,
-        "score": 7.6028
-      },
-      {
-        "rank": 4,
         "code": "VP 2",
         "inf_code": "INF-PCGA",
         "name": "Parallel Computing: Foundations and Applications",
         "ects": 6,
-        "score": 6.6589
+        "score": 0.015059
+      },
+      {
+        "rank": 3,
+        "code": "WP 10",
+        "inf_code": "INF-AlK",
+        "name": "Algorithmics and Complexity",
+        "ects": 6,
+        "score": 0.014776
+      },
+      {
+        "rank": 4,
+        "code": "WP 22",
+        "inf_code": "INF-STMDB",
+        "name": "Spatial, Temporal and Multimedia Databases",
+        "ects": 6,
+        "score": 0.014662
       },
       {
         "rank": 5,
@@ -851,7 +851,7 @@
         "inf_code": "INF-VS",
         "name": "Virtualized Systems",
         "ects": 6,
-        "score": 6.4905
+        "score": 0.014542
       }
     ],
     "hit_at_5": false
@@ -865,43 +865,43 @@
     "top5": [
       {
         "rank": 1,
+        "code": "WP 8",
+        "inf_code": "INF-M-VT1",
+        "name": "Special Topics for Master I",
+        "ects": 6,
+        "score": 0.015772
+      },
+      {
+        "rank": 2,
         "code": "WP 21",
         "inf_code": "INF-DSII",
         "name": "Declarative Languages II",
         "ects": 6,
-        "score": 22.5355
-      },
-      {
-        "rank": 2,
-        "code": "VT 5",
-        "inf_code": "MINF-MMLLS",
-        "name": "Multimedia Teaching and Learning Systems",
-        "ects": 6,
-        "score": 12.9003
+        "score": 0.014863
       },
       {
         "rank": 3,
-        "code": "VT 2",
-        "inf_code": "INF-SN",
-        "name": "Sensor Networks",
-        "ects": 6,
-        "score": 12.7419
-      },
-      {
-        "rank": 4,
-        "code": "VP 2",
-        "inf_code": "INF-PCGA",
-        "name": "Parallel Computing: Foundations and Applications",
-        "ects": 6,
-        "score": 12.7151
-      },
-      {
-        "rank": 5,
         "code": "WP 4",
         "inf_code": "INF-DSI",
         "name": "Declarative Languages I",
         "ects": 6,
-        "score": 11.9147
+        "score": 0.014735
+      },
+      {
+        "rank": 4,
+        "code": "WP 5",
+        "inf_code": "INF-ITS",
+        "name": "IT-Security",
+        "ects": 6,
+        "score": 0.014599
+      },
+      {
+        "rank": 5,
+        "code": "WP 3",
+        "inf_code": "INF-MSE",
+        "name": "Methods of Software Engineering",
+        "ects": 6,
+        "score": 0.014569
       }
     ]
   },
@@ -918,7 +918,7 @@
         "inf_code": "INF-AP",
         "name": "Practical Course on Automotive Technologies",
         "ects": 6,
-        "score": 11.474
+        "score": 0.016393
       },
       {
         "rank": 2,
@@ -926,31 +926,31 @@
         "inf_code": "INF-VR",
         "name": "Virtual Reality",
         "ects": 6,
-        "score": 10.3457
+        "score": 0.016129
       },
       {
         "rank": 3,
-        "code": "VP 7",
-        "inf_code": "INF-IOS",
-        "name": "Practical Course on iOS Development",
-        "ects": 6,
-        "score": 9.6326
-      },
-      {
-        "rank": 4,
-        "code": "WP 22",
-        "inf_code": "INF-STMDB",
-        "name": "Spatial, Temporal and Multimedia Databases",
-        "ects": 6,
-        "score": 9.2133
-      },
-      {
-        "rank": 5,
         "code": "VT 5",
         "inf_code": "MINF-MMLLS",
         "name": "Multimedia Teaching and Learning Systems",
         "ects": 6,
-        "score": 9.0866
+        "score": 0.015629
+      },
+      {
+        "rank": 4,
+        "code": "WP 9",
+        "inf_code": "INF-M-VT2",
+        "name": "Special Topics for Master II",
+        "ects": 6,
+        "score": 0.014816
+      },
+      {
+        "rank": 5,
+        "code": "VP 6",
+        "inf_code": "INF-MBA",
+        "name": "Practical Course on Innovative Mobile Business Applications",
+        "ects": 6,
+        "score": 0.014757
       }
     ]
   },
@@ -965,43 +965,43 @@
     "top5": [
       {
         "rank": 1,
-        "code": "VP 8",
-        "inf_code": "INF-AP",
-        "name": "Practical Course on Automotive Technologies",
-        "ects": 6,
-        "score": 9.1408
-      },
-      {
-        "rank": 2,
-        "code": "VT 5",
-        "inf_code": "MINF-MMLLS",
-        "name": "Multimedia Teaching and Learning Systems",
-        "ects": 6,
-        "score": 8.2294
-      },
-      {
-        "rank": 3,
         "code": "WP 4",
         "inf_code": "INF-DSI",
         "name": "Declarative Languages I",
         "ects": 6,
-        "score": 7.0842
+        "score": 0.016133
+      },
+      {
+        "rank": 2,
+        "code": "VP 8",
+        "inf_code": "INF-AP",
+        "name": "Practical Course on Automotive Technologies",
+        "ects": 6,
+        "score": 0.016009
+      },
+      {
+        "rank": 3,
+        "code": "VT 5",
+        "inf_code": "MINF-MMLLS",
+        "name": "Multimedia Teaching and Learning Systems",
+        "ects": 6,
+        "score": 0.016001
       },
       {
         "rank": 4,
-        "code": "WP 22",
-        "inf_code": "INF-STMDB",
-        "name": "Spatial, Temporal and Multimedia Databases",
+        "code": "WP 9",
+        "inf_code": "INF-M-VT2",
+        "name": "Special Topics for Master II",
         "ects": 6,
-        "score": 6.7303
+        "score": 0.014929
       },
       {
         "rank": 5,
-        "code": "VT 6",
-        "inf_code": "INF-VR",
-        "name": "Virtual Reality",
+        "code": "WP 8",
+        "inf_code": "INF-M-VT1",
+        "name": "Special Topics for Master I",
         "ects": 6,
-        "score": 6.6772
+        "score": 0.014925
       }
     ],
     "hit_at_5": false
@@ -1022,39 +1022,39 @@
         "inf_code": "INF-SN",
         "name": "Sensor Networks",
         "ects": 6,
-        "score": 16.8912
+        "score": 0.016261
       },
       {
         "rank": 2,
-        "code": "VP 8",
-        "inf_code": "INF-AP",
-        "name": "Practical Course on Automotive Technologies",
-        "ects": 6,
-        "score": 16.4931
-      },
-      {
-        "rank": 3,
         "code": "VT 1",
         "inf_code": "INF-MK",
         "name": "Mobile Communication",
         "ects": 6,
-        "score": 15.6689
+        "score": 0.015629
+      },
+      {
+        "rank": 3,
+        "code": "VP 8",
+        "inf_code": "INF-AP",
+        "name": "Practical Course on Automotive Technologies",
+        "ects": 6,
+        "score": 0.015417
       },
       {
         "rank": 4,
-        "code": "WP 22",
-        "inf_code": "INF-STMDB",
-        "name": "Spatial, Temporal and Multimedia Databases",
-        "ects": 6,
-        "score": 12.1545
+        "code": "VP 4",
+        "inf_code": "INF-PRN",
+        "name": "Practical Course Computer Networks",
+        "ects": 12,
+        "score": 0.014953
       },
       {
         "rank": 5,
-        "code": "WP 2",
-        "inf_code": "INF-LoSp",
-        "name": "Logic and Specification",
+        "code": "WP 17",
+        "inf_code": "INF-KDDI",
+        "name": "Knowledge Discovery in Databases I",
         "ects": 6,
-        "score": 10.622
+        "score": 0.014925
       }
     ],
     "hit_at_5": false
@@ -1076,27 +1076,27 @@
     "top5": [
       {
         "rank": 1,
-        "code": "WP 21",
-        "inf_code": "INF-DSII",
-        "name": "Declarative Languages II",
-        "ects": 6,
-        "score": 22.3848
-      },
-      {
-        "rank": 2,
         "code": "VP 8",
         "inf_code": "INF-AP",
         "name": "Practical Course on Automotive Technologies",
         "ects": 6,
-        "score": 13.3367
+        "score": 0.01564
+      },
+      {
+        "rank": 2,
+        "code": "WP 9",
+        "inf_code": "INF-M-VT2",
+        "name": "Special Topics for Master II",
+        "ects": 6,
+        "score": 0.015399
       },
       {
         "rank": 3,
-        "code": "WP 22",
-        "inf_code": "INF-STMDB",
-        "name": "Spatial, Temporal and Multimedia Databases",
+        "code": "WP 8",
+        "inf_code": "INF-M-VT1",
+        "name": "Special Topics for Master I",
         "ects": 6,
-        "score": 13.3104
+        "score": 0.015268
       },
       {
         "rank": 4,
@@ -1104,15 +1104,15 @@
         "inf_code": "MINF-MMLLS",
         "name": "Multimedia Teaching and Learning Systems",
         "ects": 6,
-        "score": 12.5075
+        "score": 0.015165
       },
       {
         "rank": 5,
-        "code": "VP 3",
-        "inf_code": "INF-RBP",
-        "name": "IT Operations Lab",
+        "code": "WP 22",
+        "inf_code": "INF-STMDB",
+        "name": "Spatial, Temporal and Multimedia Databases",
         "ects": 6,
-        "score": 12.4014
+        "score": 0.015079
       }
     ],
     "hit_at_5": false
@@ -1140,39 +1140,39 @@
         "inf_code": "INF-AP",
         "name": "Practical Course on Automotive Technologies",
         "ects": 6,
-        "score": 17.3098
+        "score": 0.016133
       },
       {
         "rank": 2,
+        "code": "WP 8",
+        "inf_code": "INF-M-VT1",
+        "name": "Special Topics for Master I",
+        "ects": 6,
+        "score": 0.015038
+      },
+      {
+        "rank": 3,
         "code": "P 1",
         "inf_code": "INF-PfTI",
         "name": "Practical Course in Advanced Topics in Computer Science",
         "ects": 12,
-        "score": 15.9633
+        "score": 0.015009
       },
       {
-        "rank": 3,
+        "rank": 4,
         "code": "VT 10",
         "inf_code": "INF-HC",
         "name": "Human Computation",
         "ects": 6,
-        "score": 15.6569
-      },
-      {
-        "rank": 4,
-        "code": "VT 5",
-        "inf_code": "MINF-MMLLS",
-        "name": "Multimedia Teaching and Learning Systems",
-        "ects": 6,
-        "score": 15.0659
+        "score": 0.014979
       },
       {
         "rank": 5,
-        "code": "VT 2",
-        "inf_code": "INF-SN",
-        "name": "Sensor Networks",
+        "code": "VP 2",
+        "inf_code": "INF-PCGA",
+        "name": "Parallel Computing: Foundations and Applications",
         "ects": 6,
-        "score": 14.3261
+        "score": 0.014955
       }
     ],
     "hit_at_5": false
@@ -1186,43 +1186,43 @@
     "top5": [
       {
         "rank": 1,
-        "code": "WP 4",
-        "inf_code": "INF-DSI",
-        "name": "Declarative Languages I",
-        "ects": 6,
-        "score": 10.652
-      },
-      {
-        "rank": 2,
-        "code": "WP 13",
-        "inf_code": "INF-KRR",
-        "name": "Knowledge Representation and Reasoning",
-        "ects": 6,
-        "score": 9.9925
-      },
-      {
-        "rank": 3,
-        "code": "VP 6",
-        "inf_code": "INF-MBA",
-        "name": "Practical Course on Innovative Mobile Business Applications",
-        "ects": 6,
-        "score": 9.9641
-      },
-      {
-        "rank": 4,
         "code": "WP 18",
         "inf_code": "INF-ITM",
         "name": "IT-Management",
         "ects": 6,
-        "score": 9.7432
+        "score": 0.016009
       },
       {
-        "rank": 5,
+        "rank": 2,
         "code": "VP 4",
         "inf_code": "INF-PRN",
         "name": "Practical Course Computer Networks",
         "ects": 12,
-        "score": 9.242
+        "score": 0.015045
+      },
+      {
+        "rank": 3,
+        "code": "WP 5",
+        "inf_code": "INF-ITS",
+        "name": "IT-Security",
+        "ects": 6,
+        "score": 0.014881
+      },
+      {
+        "rank": 4,
+        "code": "VP 6",
+        "inf_code": "INF-MBA",
+        "name": "Practical Course on Innovative Mobile Business Applications",
+        "ects": 6,
+        "score": 0.014515
+      },
+      {
+        "rank": 5,
+        "code": "WP 11",
+        "inf_code": "INF-CtTs",
+        "name": "Compiler Technique and Type Systems",
+        "ects": 6,
+        "score": 0.014505
       }
     ],
     "hit_at_5": true
@@ -1240,39 +1240,39 @@
         "inf_code": "INF-HC",
         "name": "Human Computation",
         "ects": 6,
-        "score": 16.1467
+        "score": 0.016393
       },
       {
         "rank": 2,
-        "code": "VT 5",
-        "inf_code": "MINF-MMLLS",
-        "name": "Multimedia Teaching and Learning Systems",
-        "ects": 6,
-        "score": 12.0952
+        "code": "P 1",
+        "inf_code": "INF-PfTI",
+        "name": "Practical Course in Advanced Topics in Computer Science",
+        "ects": 12,
+        "score": 0.014955
       },
       {
         "rank": 3,
-        "code": "VP 6",
-        "inf_code": "INF-MBA",
-        "name": "Practical Course on Innovative Mobile Business Applications",
-        "ects": 6,
-        "score": 11.6538
-      },
-      {
-        "rank": 4,
-        "code": "WP 4",
-        "inf_code": "INF-DSI",
-        "name": "Declarative Languages I",
-        "ects": 6,
-        "score": 11.2611
-      },
-      {
-        "rank": 5,
         "code": "VT 6",
         "inf_code": "INF-VR",
         "name": "Virtual Reality",
         "ects": 6,
-        "score": 9.65
+        "score": 0.014939
+      },
+      {
+        "rank": 4,
+        "code": "VP 3",
+        "inf_code": "INF-RBP",
+        "name": "IT Operations Lab",
+        "ects": 6,
+        "score": 0.014735
+      },
+      {
+        "rank": 5,
+        "code": "WP 9",
+        "inf_code": "INF-M-VT2",
+        "name": "Special Topics for Master II",
+        "ects": 6,
+        "score": 0.014395
       }
     ],
     "hit_at_5": true
@@ -1290,15 +1290,15 @@
         "inf_code": "INF-WAL",
         "name": "Scientific Working and Teaching",
         "ects": 6,
-        "score": 12.1801
+        "score": 0.016393
       },
       {
         "rank": 2,
-        "code": "WP 8",
-        "inf_code": "INF-M-VT1",
-        "name": "Special Topics for Master I",
+        "code": "WP 6",
+        "inf_code": "INF-EGC",
+        "name": "Introduction to Grid-Computing",
         "ects": 6,
-        "score": 11.8815
+        "score": 0.015207
       },
       {
         "rank": 3,
@@ -1306,23 +1306,23 @@
         "inf_code": "INF-M-VT2",
         "name": "Special Topics for Master II",
         "ects": 6,
-        "score": 11.8723
+        "score": 0.014347
       },
       {
         "rank": 4,
-        "code": "VP 8",
-        "inf_code": "INF-AP",
-        "name": "Practical Course on Automotive Technologies",
+        "code": "VP 2",
+        "inf_code": "INF-PCGA",
+        "name": "Parallel Computing: Foundations and Applications",
         "ects": 6,
-        "score": 11.3459
+        "score": 0.014306
       },
       {
         "rank": 5,
-        "code": "VT 10",
-        "inf_code": "INF-HC",
-        "name": "Human Computation",
+        "code": "VT 5",
+        "inf_code": "MINF-MMLLS",
+        "name": "Multimedia Teaching and Learning Systems",
         "ects": 6,
-        "score": 9.5466
+        "score": 0.014271
       }
     ],
     "hit_at_5": true
@@ -1336,43 +1336,43 @@
     "top5": [
       {
         "rank": 1,
-        "code": "VP 8",
-        "inf_code": "INF-AP",
-        "name": "Practical Course on Automotive Technologies",
-        "ects": 6,
-        "score": 7.5461
-      },
-      {
-        "rank": 2,
         "code": "WP 3",
         "inf_code": "INF-MSE",
         "name": "Methods of Software Engineering",
         "ects": 6,
-        "score": 7.0837
+        "score": 0.016261
       },
       {
-        "rank": 3,
+        "rank": 2,
         "code": "WP 19",
         "inf_code": "INF-SEspA",
         "name": "Software Engineering for Special Application Areas",
         "ects": 6,
-        "score": 6.6085
+        "score": 0.016001
+      },
+      {
+        "rank": 3,
+        "code": "WP 15",
+        "inf_code": "INF-FTS",
+        "name": "Formal Techniques for Software Development",
+        "ects": 6,
+        "score": 0.014881
       },
       {
         "rank": 4,
-        "code": "VT 10",
-        "inf_code": "INF-HC",
-        "name": "Human Computation",
+        "code": "VT 5",
+        "inf_code": "MINF-MMLLS",
+        "name": "Multimedia Teaching and Learning Systems",
         "ects": 6,
-        "score": 4.8709
+        "score": 0.014425
       },
       {
         "rank": 5,
-        "code": "WP 13",
-        "inf_code": "INF-KRR",
-        "name": "Knowledge Representation and Reasoning",
+        "code": "WP 11",
+        "inf_code": "INF-CtTs",
+        "name": "Compiler Technique and Type Systems",
         "ects": 6,
-        "score": 4.7329
+        "score": 0.014391
       }
     ],
     "hit_at_5": true
@@ -1386,43 +1386,43 @@
     "top5": [
       {
         "rank": 1,
-        "code": "WP 9",
-        "inf_code": "INF-M-VT2",
-        "name": "Special Topics for Master II",
-        "ects": 6,
-        "score": 12.5611
-      },
-      {
-        "rank": 2,
-        "code": "WP 8",
-        "inf_code": "INF-M-VT1",
-        "name": "Special Topics for Master I",
-        "ects": 6,
-        "score": 12.3178
-      },
-      {
-        "rank": 3,
         "code": "P 1",
         "inf_code": "INF-PfTI",
         "name": "Practical Course in Advanced Topics in Computer Science",
         "ects": 12,
-        "score": 12.2542
+        "score": 0.016133
+      },
+      {
+        "rank": 2,
+        "code": "WP 9",
+        "inf_code": "INF-M-VT2",
+        "name": "Special Topics for Master II",
+        "ects": 6,
+        "score": 0.016009
+      },
+      {
+        "rank": 3,
+        "code": "WP 8",
+        "inf_code": "INF-M-VT1",
+        "name": "Special Topics for Master I",
+        "ects": 6,
+        "score": 0.015757
       },
       {
         "rank": 4,
-        "code": "VP 8",
-        "inf_code": "INF-AP",
-        "name": "Practical Course on Automotive Technologies",
-        "ects": 6,
-        "score": 10.4001
+        "code": "P 3",
+        "inf_code": "INF-MA",
+        "name": "Master Thesis and Examination",
+        "ects": 30,
+        "score": 0.015289
       },
       {
         "rank": 5,
-        "code": "VP 6",
-        "inf_code": "INF-MBA",
-        "name": "Practical Course on Innovative Mobile Business Applications",
+        "code": "P 2",
+        "inf_code": "INF-Ma-Sem",
+        "name": "Seminar on Special Topics in Computer Science for Master",
         "ects": 6,
-        "score": 9.9147
+        "score": 0.014914
       }
     ],
     "hit_at_5": false
@@ -1440,39 +1440,39 @@
         "inf_code": "INF-PfTI",
         "name": "Practical Course in Advanced Topics in Computer Science",
         "ects": 12,
-        "score": 10.7272
+        "score": 0.016261
       },
       {
         "rank": 2,
-        "code": "VT 3",
-        "inf_code": "INF-RA2",
-        "name": "Computer Architecture 2",
-        "ects": 6,
-        "score": 8.898
-      },
-      {
-        "rank": 3,
-        "code": "WP 6",
-        "inf_code": "INF-EGC",
-        "name": "Introduction to Grid-Computing",
-        "ects": 6,
-        "score": 8.7875
-      },
-      {
-        "rank": 4,
-        "code": "VP 8",
-        "inf_code": "INF-AP",
-        "name": "Practical Course on Automotive Technologies",
-        "ects": 6,
-        "score": 8.4324
-      },
-      {
-        "rank": 5,
         "code": "VP 1",
         "inf_code": "INF-PAC",
         "name": "Practical Course Advanced Computing",
         "ects": 12,
-        "score": 7.9201
+        "score": 0.015889
+      },
+      {
+        "rank": 3,
+        "code": "VP 8",
+        "inf_code": "INF-AP",
+        "name": "Practical Course on Automotive Technologies",
+        "ects": 6,
+        "score": 0.015749
+      },
+      {
+        "rank": 4,
+        "code": "VT 3",
+        "inf_code": "INF-RA2",
+        "name": "Computer Architecture 2",
+        "ects": 6,
+        "score": 0.015527
+      },
+      {
+        "rank": 5,
+        "code": "WP 6",
+        "inf_code": "INF-EGC",
+        "name": "Introduction to Grid-Computing",
+        "ects": 6,
+        "score": 0.015289
       }
     ],
     "hit_at_5": true
@@ -1486,19 +1486,19 @@
     "top5": [
       {
         "rank": 1,
-        "code": "WP 8",
-        "inf_code": "INF-M-VT1",
-        "name": "Special Topics for Master I",
+        "code": "VP 3",
+        "inf_code": "INF-RBP",
+        "name": "IT Operations Lab",
         "ects": 6,
-        "score": 4.6208
+        "score": 0.015505
       },
       {
         "rank": 2,
-        "code": "WP 9",
-        "inf_code": "INF-M-VT2",
-        "name": "Special Topics for Master II",
+        "code": "WP 5",
+        "inf_code": "INF-ITS",
+        "name": "IT-Security",
         "ects": 6,
-        "score": 4.605
+        "score": 0.015443
       },
       {
         "rank": 3,
@@ -1506,26 +1506,26 @@
         "inf_code": "INF-RA2",
         "name": "Computer Architecture 2",
         "ects": 6,
-        "score": 4.508
+        "score": 0.015399
       },
       {
         "rank": 4,
-        "code": "VP 3",
-        "inf_code": "INF-RBP",
-        "name": "IT Operations Lab",
-        "ects": 6,
-        "score": 4.3577
+        "code": "VP 5",
+        "inf_code": "INF-PITS",
+        "name": "Practical Course IT-Security",
+        "ects": 12,
+        "score": 0.015207
       },
       {
         "rank": 5,
-        "code": "VT 5",
-        "inf_code": "MINF-MMLLS",
-        "name": "Multimedia Teaching and Learning Systems",
-        "ects": 6,
-        "score": 4.1312
+        "code": "P 1",
+        "inf_code": "INF-PfTI",
+        "name": "Practical Course in Advanced Topics in Computer Science",
+        "ects": 12,
+        "score": 0.015152
       }
     ],
-    "hit_at_5": false
+    "hit_at_5": true
   },
   {
     "query_id": "q0030",
@@ -1540,39 +1540,39 @@
         "inf_code": "INF-IPIT",
         "name": "Intellectual Property and Information Technology",
         "ects": 6,
-        "score": 23.2032
+        "score": 0.016393
       },
       {
         "rank": 2,
-        "code": "VT 5",
-        "inf_code": "MINF-MMLLS",
-        "name": "Multimedia Teaching and Learning Systems",
+        "code": "VT 3",
+        "inf_code": "INF-RA2",
+        "name": "Computer Architecture 2",
         "ects": 6,
-        "score": 8.7606
+        "score": 0.015275
       },
       {
         "rank": 3,
-        "code": "VT 10",
-        "inf_code": "INF-HC",
-        "name": "Human Computation",
-        "ects": 6,
-        "score": 7.9918
-      },
-      {
-        "rank": 4,
         "code": "VP 3",
         "inf_code": "INF-RBP",
         "name": "IT Operations Lab",
         "ects": 6,
-        "score": 7.6228
+        "score": 0.014757
+      },
+      {
+        "rank": 4,
+        "code": "VT 5",
+        "inf_code": "MINF-MMLLS",
+        "name": "Multimedia Teaching and Learning Systems",
+        "ects": 6,
+        "score": 0.014643
       },
       {
         "rank": 5,
-        "code": "WP 8",
-        "inf_code": "INF-M-VT1",
-        "name": "Special Topics for Master I",
-        "ects": 6,
-        "score": 5.9239
+        "code": "P 1",
+        "inf_code": "INF-PfTI",
+        "name": "Practical Course in Advanced Topics in Computer Science",
+        "ects": 12,
+        "score": 0.014493
       }
     ],
     "hit_at_5": true
@@ -1586,43 +1586,43 @@
     "top5": [
       {
         "rank": 1,
-        "code": "VP 8",
-        "inf_code": "INF-AP",
-        "name": "Practical Course on Automotive Technologies",
-        "ects": 6,
-        "score": 13.4258
-      },
-      {
-        "rank": 2,
         "code": "P 3",
         "inf_code": "INF-MA",
         "name": "Master Thesis and Examination",
         "ects": 30,
-        "score": 11.8253
+        "score": 0.016261
       },
       {
-        "rank": 3,
+        "rank": 2,
         "code": "WP 8",
         "inf_code": "INF-M-VT1",
         "name": "Special Topics for Master I",
         "ects": 6,
-        "score": 10.9616
+        "score": 0.015873
       },
       {
-        "rank": 4,
-        "code": "VT 4",
-        "inf_code": "INF-IPIT",
-        "name": "Intellectual Property and Information Technology",
-        "ects": 6,
-        "score": 9.1458
-      },
-      {
-        "rank": 5,
+        "rank": 3,
         "code": "WP 9",
         "inf_code": "INF-M-VT2",
         "name": "Special Topics for Master II",
         "ects": 6,
-        "score": 9.0536
+        "score": 0.015505
+      },
+      {
+        "rank": 4,
+        "code": "P 2",
+        "inf_code": "INF-Ma-Sem",
+        "name": "Seminar on Special Topics in Computer Science for Master",
+        "ects": 6,
+        "score": 0.014914
+      },
+      {
+        "rank": 5,
+        "code": "P 1",
+        "inf_code": "INF-PfTI",
+        "name": "Practical Course in Advanced Topics in Computer Science",
+        "ects": 12,
+        "score": 0.014496
       }
     ],
     "hit_at_5": true
@@ -1640,42 +1640,42 @@
         "inf_code": "INF-AP",
         "name": "Practical Course on Automotive Technologies",
         "ects": 6,
-        "score": 4.0795
+        "score": 0.01534
       },
       {
         "rank": 2,
-        "code": "VT 10",
-        "inf_code": "INF-HC",
-        "name": "Human Computation",
+        "code": "WP 8",
+        "inf_code": "INF-M-VT1",
+        "name": "Special Topics for Master I",
         "ects": 6,
-        "score": 3.4754
+        "score": 0.015152
       },
       {
         "rank": 3,
-        "code": "WP 13",
-        "inf_code": "INF-KRR",
-        "name": "Knowledge Representation and Reasoning",
-        "ects": 6,
-        "score": 3.2841
+        "code": "P 1",
+        "inf_code": "INF-PfTI",
+        "name": "Practical Course in Advanced Topics in Computer Science",
+        "ects": 12,
+        "score": 0.015141
       },
       {
         "rank": 4,
-        "code": "VT 3",
-        "inf_code": "INF-RA2",
-        "name": "Computer Architecture 2",
-        "ects": 6,
-        "score": 3.1443
+        "code": "P 3",
+        "inf_code": "INF-MA",
+        "name": "Master Thesis and Examination",
+        "ects": 30,
+        "score": 0.014821
       },
       {
         "rank": 5,
-        "code": "WP 15",
-        "inf_code": "INF-FTS",
-        "name": "Formal Techniques for Software Development",
+        "code": "WP 4",
+        "inf_code": "INF-DSI",
+        "name": "Declarative Languages I",
         "ects": 6,
-        "score": 2.1904
+        "score": 0.014103
       }
     ],
-    "hit_at_5": false
+    "hit_at_5": true
   },
   {
     "query_id": "q0033",
@@ -1686,19 +1686,19 @@
     "top5": [
       {
         "rank": 1,
-        "code": "VP 8",
-        "inf_code": "INF-AP",
-        "name": "Practical Course on Automotive Technologies",
-        "ects": 6,
-        "score": 17.6619
-      },
-      {
-        "rank": 2,
         "code": "P 3",
         "inf_code": "INF-MA",
         "name": "Master Thesis and Examination",
         "ects": 30,
-        "score": 16.3614
+        "score": 0.016261
+      },
+      {
+        "rank": 2,
+        "code": "WP 8",
+        "inf_code": "INF-M-VT1",
+        "name": "Special Topics for Master I",
+        "ects": 6,
+        "score": 0.015749
       },
       {
         "rank": 3,
@@ -1706,23 +1706,23 @@
         "inf_code": "INF-M-VT2",
         "name": "Special Topics for Master II",
         "ects": 6,
-        "score": 14.7895
+        "score": 0.015749
       },
       {
         "rank": 4,
-        "code": "WP 8",
-        "inf_code": "INF-M-VT1",
-        "name": "Special Topics for Master I",
-        "ects": 6,
-        "score": 14.5748
+        "code": "P 1",
+        "inf_code": "INF-PfTI",
+        "name": "Practical Course in Advanced Topics in Computer Science",
+        "ects": 12,
+        "score": 0.015268
       },
       {
         "rank": 5,
-        "code": "WP 21",
-        "inf_code": "INF-DSII",
-        "name": "Declarative Languages II",
+        "code": "P 2",
+        "inf_code": "INF-Ma-Sem",
+        "name": "Seminar on Special Topics in Computer Science for Master",
         "ects": 6,
-        "score": 14.3925
+        "score": 0.014914
       }
     ],
     "hit_at_5": true
@@ -1736,43 +1736,43 @@
     "top5": [
       {
         "rank": 1,
-        "code": "VP 8",
-        "inf_code": "INF-AP",
-        "name": "Practical Course on Automotive Technologies",
-        "ects": 6,
-        "score": 15.6501
-      },
-      {
-        "rank": 2,
-        "code": "VP 3",
-        "inf_code": "INF-RBP",
-        "name": "IT Operations Lab",
-        "ects": 6,
-        "score": 15.0013
-      },
-      {
-        "rank": 3,
         "code": "P 1",
         "inf_code": "INF-PfTI",
         "name": "Practical Course in Advanced Topics in Computer Science",
         "ects": 12,
-        "score": 14.5896
+        "score": 0.016133
       },
       {
-        "rank": 4,
-        "code": "VT 10",
-        "inf_code": "INF-HC",
-        "name": "Human Computation",
-        "ects": 6,
-        "score": 13.6264
+        "rank": 2,
+        "code": "VP 1",
+        "inf_code": "INF-PAC",
+        "name": "Practical Course Advanced Computing",
+        "ects": 12,
+        "score": 0.015311
       },
       {
-        "rank": 5,
+        "rank": 3,
         "code": "WP 9",
         "inf_code": "INF-M-VT2",
         "name": "Special Topics for Master II",
         "ects": 6,
-        "score": 13.0935
+        "score": 0.015268
+      },
+      {
+        "rank": 4,
+        "code": "WP 8",
+        "inf_code": "INF-M-VT1",
+        "name": "Special Topics for Master I",
+        "ects": 6,
+        "score": 0.015038
+      },
+      {
+        "rank": 5,
+        "code": "VP 4",
+        "inf_code": "INF-PRN",
+        "name": "Practical Course Computer Networks",
+        "ects": 12,
+        "score": 0.014855
       }
     ],
     "hit_at_5": true
@@ -1786,43 +1786,43 @@
     "top5": [
       {
         "rank": 1,
-        "code": "VP 8",
-        "inf_code": "INF-AP",
-        "name": "Practical Course on Automotive Technologies",
-        "ects": 6,
-        "score": 20.3221
-      },
-      {
-        "rank": 2,
         "code": "WP 4",
         "inf_code": "INF-DSI",
         "name": "Declarative Languages I",
         "ects": 6,
-        "score": 16.7295
+        "score": 0.015877
+      },
+      {
+        "rank": 2,
+        "code": "WP 14",
+        "inf_code": "INF-DBSII",
+        "name": "Database Systems II",
+        "ects": 6,
+        "score": 0.015046
       },
       {
         "rank": 3,
-        "code": "WP 8",
-        "inf_code": "INF-M-VT1",
-        "name": "Special Topics for Master I",
+        "code": "WP 17",
+        "inf_code": "INF-KDDI",
+        "name": "Knowledge Discovery in Databases I",
         "ects": 6,
-        "score": 13.4722
+        "score": 0.014835
       },
       {
         "rank": 4,
-        "code": "VT 8",
-        "inf_code": "INF-CG",
-        "name": "Computational Geometry and Locational Reasoning",
+        "code": "VP 8",
+        "inf_code": "INF-AP",
+        "name": "Practical Course on Automotive Technologies",
         "ects": 6,
-        "score": 12.7682
+        "score": 0.014776
       },
       {
         "rank": 5,
-        "code": "VT 4",
-        "inf_code": "INF-IPIT",
-        "name": "Intellectual Property and Information Technology",
+        "code": "WP 9",
+        "inf_code": "INF-M-VT2",
+        "name": "Special Topics for Master II",
         "ects": 6,
-        "score": 12.6856
+        "score": 0.014599
       }
     ],
     "hit_at_5": false
@@ -1836,43 +1836,43 @@
     "top5": [
       {
         "rank": 1,
-        "code": "VT 10",
-        "inf_code": "INF-HC",
-        "name": "Human Computation",
-        "ects": 6,
-        "score": 11.5623
-      },
-      {
-        "rank": 2,
-        "code": "WP 4",
-        "inf_code": "INF-DSI",
-        "name": "Declarative Languages I",
-        "ects": 6,
-        "score": 10.3618
-      },
-      {
-        "rank": 3,
         "code": "WP 6",
         "inf_code": "INF-EGC",
         "name": "Introduction to Grid-Computing",
         "ects": 6,
-        "score": 10.2805
+        "score": 0.016133
       },
       {
-        "rank": 4,
+        "rank": 2,
         "code": "VP 1",
         "inf_code": "INF-PAC",
         "name": "Practical Course Advanced Computing",
         "ects": 12,
-        "score": 9.4877
+        "score": 0.015877
       },
       {
-        "rank": 5,
+        "rank": 3,
         "code": "VP 2",
         "inf_code": "INF-PCGA",
         "name": "Parallel Computing: Foundations and Applications",
         "ects": 6,
-        "score": 8.4698
+        "score": 0.015629
+      },
+      {
+        "rank": 4,
+        "code": "VT 8",
+        "inf_code": "INF-CG",
+        "name": "Computational Geometry and Locational Reasoning",
+        "ects": 6,
+        "score": 0.015268
+      },
+      {
+        "rank": 5,
+        "code": "VT 10",
+        "inf_code": "INF-HC",
+        "name": "Human Computation",
+        "ects": 6,
+        "score": 0.014953
       }
     ]
   },
@@ -1885,43 +1885,43 @@
     "top5": [
       {
         "rank": 1,
-        "code": "VP 8",
-        "inf_code": "INF-AP",
-        "name": "Practical Course on Automotive Technologies",
-        "ects": 6,
-        "score": 17.6502
-      },
-      {
-        "rank": 2,
         "code": "WP 17",
         "inf_code": "INF-KDDI",
         "name": "Knowledge Discovery in Databases I",
         "ects": 6,
-        "score": 15.9956
+        "score": 0.016261
+      },
+      {
+        "rank": 2,
+        "code": "WP 12",
+        "inf_code": "INF-KDDII",
+        "name": "Knowledge Discovery in Databases II",
+        "ects": 6,
+        "score": 0.015527
       },
       {
         "rank": 3,
-        "code": "WP 8",
-        "inf_code": "INF-M-VT1",
-        "name": "Special Topics for Master I",
-        "ects": 6,
-        "score": 10.4497
-      },
-      {
-        "rank": 4,
         "code": "WP 4",
         "inf_code": "INF-DSI",
         "name": "Declarative Languages I",
         "ects": 6,
-        "score": 10.1602
+        "score": 0.015165
+      },
+      {
+        "rank": 4,
+        "code": "VP 8",
+        "inf_code": "INF-AP",
+        "name": "Practical Course on Automotive Technologies",
+        "ects": 6,
+        "score": 0.014953
       },
       {
         "rank": 5,
-        "code": "VT 3",
-        "inf_code": "INF-RA2",
-        "name": "Computer Architecture 2",
+        "code": "WP 22",
+        "inf_code": "INF-STMDB",
+        "name": "Spatial, Temporal and Multimedia Databases",
         "ects": 6,
-        "score": 8.9542
+        "score": 0.014855
       }
     ],
     "hit_at_5": true
@@ -1939,7 +1939,7 @@
         "inf_code": "INF-EGC",
         "name": "Introduction to Grid-Computing",
         "ects": 6,
-        "score": 14.5532
+        "score": 0.016393
       },
       {
         "rank": 2,
@@ -1947,31 +1947,31 @@
         "inf_code": "INF-PAC",
         "name": "Practical Course Advanced Computing",
         "ects": 12,
-        "score": 12.8129
+        "score": 0.016129
       },
       {
         "rank": 3,
-        "code": "P 1",
-        "inf_code": "INF-PfTI",
-        "name": "Practical Course in Advanced Topics in Computer Science",
-        "ects": 12,
-        "score": 10.0046
-      },
-      {
-        "rank": 4,
         "code": "VP 2",
         "inf_code": "INF-PCGA",
         "name": "Parallel Computing: Foundations and Applications",
         "ects": 6,
-        "score": 9.0963
+        "score": 0.015749
+      },
+      {
+        "rank": 4,
+        "code": "VT 3",
+        "inf_code": "INF-RA2",
+        "name": "Computer Architecture 2",
+        "ects": 6,
+        "score": 0.015388
       },
       {
         "rank": 5,
-        "code": "WP 4",
-        "inf_code": "INF-DSI",
-        "name": "Declarative Languages I",
+        "code": "VP 8",
+        "inf_code": "INF-AP",
+        "name": "Practical Course on Automotive Technologies",
         "ects": 6,
-        "score": 8.4183
+        "score": 0.014835
       }
     ],
     "hit_at_5": true
@@ -1989,39 +1989,39 @@
         "inf_code": "INF-DSI",
         "name": "Declarative Languages I",
         "ects": 6,
-        "score": 16.1777
+        "score": 0.016393
       },
       {
         "rank": 2,
-        "code": "VP 8",
-        "inf_code": "INF-AP",
-        "name": "Practical Course on Automotive Technologies",
-        "ects": 6,
-        "score": 11.5323
-      },
-      {
-        "rank": 3,
         "code": "WP 21",
         "inf_code": "INF-DSII",
         "name": "Declarative Languages II",
         "ects": 6,
-        "score": 10.1742
+        "score": 0.016001
       },
       {
-        "rank": 4,
+        "rank": 3,
         "code": "VT 5",
         "inf_code": "MINF-MMLLS",
         "name": "Multimedia Teaching and Learning Systems",
         "ects": 6,
-        "score": 8.8217
+        "score": 0.015505
+      },
+      {
+        "rank": 4,
+        "code": "WP 13",
+        "inf_code": "INF-KRR",
+        "name": "Knowledge Representation and Reasoning",
+        "ects": 6,
+        "score": 0.014786
       },
       {
         "rank": 5,
-        "code": "VT 3",
-        "inf_code": "INF-RA2",
-        "name": "Computer Architecture 2",
+        "code": "WP 8",
+        "inf_code": "INF-M-VT1",
+        "name": "Special Topics for Master I",
         "ects": 6,
-        "score": 6.0611
+        "score": 0.014719
       }
     ],
     "hit_at_5": true
@@ -2035,43 +2035,43 @@
     "top5": [
       {
         "rank": 1,
-        "code": "WP 4",
-        "inf_code": "INF-DSI",
-        "name": "Declarative Languages I",
-        "ects": 6,
-        "score": 14.1198
-      },
-      {
-        "rank": 2,
         "code": "WP 21",
         "inf_code": "INF-DSII",
         "name": "Declarative Languages II",
         "ects": 6,
-        "score": 12.7882
+        "score": 0.016261
+      },
+      {
+        "rank": 2,
+        "code": "WP 4",
+        "inf_code": "INF-DSI",
+        "name": "Declarative Languages I",
+        "ects": 6,
+        "score": 0.016261
       },
       {
         "rank": 3,
-        "code": "VP 8",
-        "inf_code": "INF-AP",
-        "name": "Practical Course on Automotive Technologies",
-        "ects": 6,
-        "score": 12.5894
-      },
-      {
-        "rank": 4,
         "code": "VT 5",
         "inf_code": "MINF-MMLLS",
         "name": "Multimedia Teaching and Learning Systems",
         "ects": 6,
-        "score": 8.8217
+        "score": 0.015165
       },
       {
-        "rank": 5,
+        "rank": 4,
         "code": "WP 14",
         "inf_code": "INF-DBSII",
         "name": "Database Systems II",
         "ects": 6,
-        "score": 7.6431
+        "score": 0.015155
+      },
+      {
+        "rank": 5,
+        "code": "WP 9",
+        "inf_code": "INF-M-VT2",
+        "name": "Special Topics for Master II",
+        "ects": 6,
+        "score": 0.015038
       }
     ],
     "hit_at_5": true
@@ -2085,43 +2085,43 @@
     "top5": [
       {
         "rank": 1,
-        "code": "VP 8",
-        "inf_code": "INF-AP",
-        "name": "Practical Course on Automotive Technologies",
-        "ects": 6,
-        "score": 7.6418
-      },
-      {
-        "rank": 2,
-        "code": "WP 3",
-        "inf_code": "INF-MSE",
-        "name": "Methods of Software Engineering",
-        "ects": 6,
-        "score": 5.6629
-      },
-      {
-        "rank": 3,
-        "code": "VP 2",
-        "inf_code": "INF-PCGA",
-        "name": "Parallel Computing: Foundations and Applications",
-        "ects": 6,
-        "score": 5.4185
-      },
-      {
-        "rank": 4,
         "code": "VT 5",
         "inf_code": "MINF-MMLLS",
         "name": "Multimedia Teaching and Learning Systems",
         "ects": 6,
-        "score": 5.4121
+        "score": 0.015873
       },
       {
-        "rank": 5,
+        "rank": 2,
         "code": "VT 10",
         "inf_code": "INF-HC",
         "name": "Human Computation",
         "ects": 6,
-        "score": 5.2963
+        "score": 0.014835
+      },
+      {
+        "rank": 3,
+        "code": "WP 3",
+        "inf_code": "INF-MSE",
+        "name": "Methods of Software Engineering",
+        "ects": 6,
+        "score": 0.014731
+      },
+      {
+        "rank": 4,
+        "code": "WP 22",
+        "inf_code": "INF-STMDB",
+        "name": "Spatial, Temporal and Multimedia Databases",
+        "ects": 6,
+        "score": 0.014569
+      },
+      {
+        "rank": 5,
+        "code": "WP 1",
+        "inf_code": "INF-WAL",
+        "name": "Scientific Working and Teaching",
+        "ects": 6,
+        "score": 0.014558
       }
     ],
     "hit_at_5": true
@@ -2139,7 +2139,7 @@
         "inf_code": "INF-M-VT2",
         "name": "Special Topics for Master II",
         "ects": 6,
-        "score": 10.4
+        "score": 0.016133
       },
       {
         "rank": 2,
@@ -2147,15 +2147,15 @@
         "inf_code": "INF-M-VT1",
         "name": "Special Topics for Master I",
         "ects": 6,
-        "score": 10.172
+        "score": 0.016129
       },
       {
         "rank": 3,
-        "code": "VP 8",
-        "inf_code": "INF-AP",
-        "name": "Practical Course on Automotive Technologies",
+        "code": "WP 19",
+        "inf_code": "INF-SEspA",
+        "name": "Software Engineering for Special Application Areas",
         "ects": 6,
-        "score": 9.4159
+        "score": 0.015889
       },
       {
         "rank": 4,
@@ -2163,15 +2163,15 @@
         "inf_code": "INF-PfTI",
         "name": "Practical Course in Advanced Topics in Computer Science",
         "ects": 12,
-        "score": 9.1132
+        "score": 0.015625
       },
       {
         "rank": 5,
-        "code": "WP 19",
-        "inf_code": "INF-SEspA",
-        "name": "Software Engineering for Special Application Areas",
+        "code": "WP 16",
+        "inf_code": "INF-MVS",
+        "name": "Mobile and Distributed Systems",
         "ects": 6,
-        "score": 8.1905
+        "score": 0.014929
       }
     ],
     "hit_at_5": true
@@ -2185,43 +2185,43 @@
     "top5": [
       {
         "rank": 1,
-        "code": "VP 7",
-        "inf_code": "INF-IOS",
-        "name": "Practical Course on iOS Development",
+        "code": "WP 3",
+        "inf_code": "INF-MSE",
+        "name": "Methods of Software Engineering",
         "ects": 6,
-        "score": 9.1527
+        "score": 0.014929
       },
       {
         "rank": 2,
+        "code": "VP 2",
+        "inf_code": "INF-PCGA",
+        "name": "Parallel Computing: Foundations and Applications",
+        "ects": 6,
+        "score": 0.014816
+      },
+      {
+        "rank": 3,
         "code": "WP 11",
         "inf_code": "INF-CtTs",
         "name": "Compiler Technique and Type Systems",
         "ects": 6,
-        "score": 7.4585
+        "score": 0.014731
       },
       {
-        "rank": 3,
+        "rank": 4,
+        "code": "WP 10",
+        "inf_code": "INF-AlK",
+        "name": "Algorithmics and Complexity",
+        "ects": 6,
+        "score": 0.014709
+      },
+      {
+        "rank": 5,
         "code": "WP 4",
         "inf_code": "INF-DSI",
         "name": "Declarative Languages I",
         "ects": 6,
-        "score": 6.4352
-      },
-      {
-        "rank": 4,
-        "code": "VT 4",
-        "inf_code": "INF-IPIT",
-        "name": "Intellectual Property and Information Technology",
-        "ects": 6,
-        "score": 6.3638
-      },
-      {
-        "rank": 5,
-        "code": "VT 6",
-        "inf_code": "INF-VR",
-        "name": "Virtual Reality",
-        "ects": 6,
-        "score": 6.0919
+        "score": 0.014693
       }
     ],
     "hit_at_5": false
@@ -2239,23 +2239,23 @@
         "inf_code": "INF-Ma-Sem",
         "name": "Seminar on Special Topics in Computer Science for Master",
         "ects": 6,
-        "score": 17.9356
+        "score": 0.016393
       },
       {
         "rank": 2,
-        "code": "VP 8",
-        "inf_code": "INF-AP",
-        "name": "Practical Course on Automotive Technologies",
-        "ects": 6,
-        "score": 16.0205
-      },
-      {
-        "rank": 3,
         "code": "WP 9",
         "inf_code": "INF-M-VT2",
         "name": "Special Topics for Master II",
         "ects": 6,
-        "score": 13.7676
+        "score": 0.015873
+      },
+      {
+        "rank": 3,
+        "code": "P 1",
+        "inf_code": "INF-PfTI",
+        "name": "Practical Course in Advanced Topics in Computer Science",
+        "ects": 12,
+        "score": 0.01564
       },
       {
         "rank": 4,
@@ -2263,15 +2263,15 @@
         "inf_code": "INF-M-VT1",
         "name": "Special Topics for Master I",
         "ects": 6,
-        "score": 13.5225
+        "score": 0.015625
       },
       {
         "rank": 5,
-        "code": "WP 21",
-        "inf_code": "INF-DSII",
-        "name": "Declarative Languages II",
-        "ects": 6,
-        "score": 12.2151
+        "code": "P 3",
+        "inf_code": "INF-MA",
+        "name": "Master Thesis and Examination",
+        "ects": 30,
+        "score": 0.014929
       }
     ],
     "hit_at_5": true
@@ -2285,27 +2285,27 @@
     "top5": [
       {
         "rank": 1,
-        "code": "WP 4",
-        "inf_code": "INF-DSI",
-        "name": "Declarative Languages I",
-        "ects": 6,
-        "score": 9.2126
-      },
-      {
-        "rank": 2,
         "code": "WP 5",
         "inf_code": "INF-ITS",
         "name": "IT-Security",
         "ects": 6,
-        "score": 8.651
+        "score": 0.016261
       },
       {
-        "rank": 3,
+        "rank": 2,
         "code": "VP 5",
         "inf_code": "INF-PITS",
         "name": "Practical Course IT-Security",
         "ects": 12,
-        "score": 8.4567
+        "score": 0.016001
+      },
+      {
+        "rank": 3,
+        "code": "VP 3",
+        "inf_code": "INF-RBP",
+        "name": "IT Operations Lab",
+        "ects": 6,
+        "score": 0.015629
       },
       {
         "rank": 4,
@@ -2313,15 +2313,15 @@
         "inf_code": "INF-PfTI",
         "name": "Practical Course in Advanced Topics in Computer Science",
         "ects": 12,
-        "score": 7.1815
+        "score": 0.015275
       },
       {
         "rank": 5,
-        "code": "VP 3",
-        "inf_code": "INF-RBP",
-        "name": "IT Operations Lab",
+        "code": "WP 18",
+        "inf_code": "INF-ITM",
+        "name": "IT-Management",
         "ects": 6,
-        "score": 7.0858
+        "score": 0.014569
       }
     ],
     "hit_at_5": true
@@ -2335,43 +2335,43 @@
     "top5": [
       {
         "rank": 1,
-        "code": "WP 4",
-        "inf_code": "INF-DSI",
-        "name": "Declarative Languages I",
-        "ects": 6,
-        "score": 4.709
-      },
-      {
-        "rank": 2,
-        "code": "VP 8",
-        "inf_code": "INF-AP",
-        "name": "Practical Course on Automotive Technologies",
-        "ects": 6,
-        "score": 4.1884
-      },
-      {
-        "rank": 3,
         "code": "WP 13",
         "inf_code": "INF-KRR",
         "name": "Knowledge Representation and Reasoning",
         "ects": 6,
-        "score": 3.9464
+        "score": 0.016133
       },
       {
-        "rank": 4,
+        "rank": 2,
         "code": "VT 9",
         "inf_code": "INF-MMOG",
         "name": "Managing Massive Multiplayer Online Games",
         "ects": 6,
-        "score": 1.4846
+        "score": 0.015059
+      },
+      {
+        "rank": 3,
+        "code": "VP 8",
+        "inf_code": "INF-AP",
+        "name": "Practical Course on Automotive Technologies",
+        "ects": 6,
+        "score": 0.015009
+      },
+      {
+        "rank": 4,
+        "code": "WP 17",
+        "inf_code": "INF-KDDI",
+        "name": "Knowledge Discovery in Databases I",
+        "ects": 6,
+        "score": 0.014693
       },
       {
         "rank": 5,
-        "code": "WP 15",
-        "inf_code": "INF-FTS",
-        "name": "Formal Techniques for Software Development",
+        "code": "WP 4",
+        "inf_code": "INF-DSI",
+        "name": "Declarative Languages I",
         "ects": 6,
-        "score": 1.4594
+        "score": 0.014149
       }
     ],
     "hit_at_5": true
@@ -2385,35 +2385,35 @@
     "top5": [
       {
         "rank": 1,
-        "code": "VP 8",
-        "inf_code": "INF-AP",
-        "name": "Practical Course on Automotive Technologies",
-        "ects": 6,
-        "score": 8.7138
-      },
-      {
-        "rank": 2,
-        "code": "WP 4",
-        "inf_code": "INF-DSI",
-        "name": "Declarative Languages I",
-        "ects": 6,
-        "score": 8.5421
-      },
-      {
-        "rank": 3,
         "code": "VP 5",
         "inf_code": "INF-PITS",
         "name": "Practical Course IT-Security",
         "ects": 12,
-        "score": 8.3469
+        "score": 0.016133
       },
       {
-        "rank": 4,
+        "rank": 2,
+        "code": "WP 5",
+        "inf_code": "INF-ITS",
+        "name": "IT-Security",
+        "ects": 6,
+        "score": 0.015512
+      },
+      {
+        "rank": 3,
         "code": "P 1",
         "inf_code": "INF-PfTI",
         "name": "Practical Course in Advanced Topics in Computer Science",
         "ects": 12,
-        "score": 7.581
+        "score": 0.015505
+      },
+      {
+        "rank": 4,
+        "code": "VP 8",
+        "inf_code": "INF-AP",
+        "name": "Practical Course on Automotive Technologies",
+        "ects": 6,
+        "score": 0.015443
       },
       {
         "rank": 5,
@@ -2421,7 +2421,7 @@
         "inf_code": "INF-MBA",
         "name": "Practical Course on Innovative Mobile Business Applications",
         "ects": 6,
-        "score": 6.9431
+        "score": 0.015268
       }
     ],
     "hit_at_5": true
@@ -2439,7 +2439,7 @@
         "inf_code": "INF-AP",
         "name": "Practical Course on Automotive Technologies",
         "ects": 6,
-        "score": 18.2235
+        "score": 0.016393
       },
       {
         "rank": 2,
@@ -2447,31 +2447,31 @@
         "inf_code": "INF-RA2",
         "name": "Computer Architecture 2",
         "ects": 6,
-        "score": 9.9059
+        "score": 0.016129
       },
       {
         "rank": 3,
-        "code": "WP 16",
-        "inf_code": "INF-MVS",
-        "name": "Mobile and Distributed Systems",
-        "ects": 6,
-        "score": 9.6822
-      },
-      {
-        "rank": 4,
         "code": "WP 6",
         "inf_code": "INF-EGC",
         "name": "Introduction to Grid-Computing",
         "ects": 6,
-        "score": 9.6042
+        "score": 0.015388
+      },
+      {
+        "rank": 4,
+        "code": "VP 6",
+        "inf_code": "INF-MBA",
+        "name": "Practical Course on Innovative Mobile Business Applications",
+        "ects": 6,
+        "score": 0.014939
       },
       {
         "rank": 5,
-        "code": "WP 4",
-        "inf_code": "INF-DSI",
-        "name": "Declarative Languages I",
+        "code": "VT 10",
+        "inf_code": "INF-HC",
+        "name": "Human Computation",
         "ects": 6,
-        "score": 9.5878
+        "score": 0.014816
       }
     ],
     "hit_at_5": true
@@ -2489,39 +2489,39 @@
         "inf_code": "INF-MA",
         "name": "Master Thesis and Examination",
         "ects": 30,
-        "score": 19.6848
+        "score": 0.016393
       },
       {
         "rank": 2,
-        "code": "VP 8",
-        "inf_code": "INF-AP",
-        "name": "Practical Course on Automotive Technologies",
-        "ects": 6,
-        "score": 15.6745
-      },
-      {
-        "rank": 3,
-        "code": "WP 4",
-        "inf_code": "INF-DSI",
-        "name": "Declarative Languages I",
-        "ects": 6,
-        "score": 13.1212
-      },
-      {
-        "rank": 4,
-        "code": "WP 9",
-        "inf_code": "INF-M-VT2",
-        "name": "Special Topics for Master II",
-        "ects": 6,
-        "score": 12.6556
-      },
-      {
-        "rank": 5,
         "code": "WP 8",
         "inf_code": "INF-M-VT1",
         "name": "Special Topics for Master I",
         "ects": 6,
-        "score": 12.4296
+        "score": 0.015757
+      },
+      {
+        "rank": 3,
+        "code": "WP 9",
+        "inf_code": "INF-M-VT2",
+        "name": "Special Topics for Master II",
+        "ects": 6,
+        "score": 0.015749
+      },
+      {
+        "rank": 4,
+        "code": "P 2",
+        "inf_code": "INF-Ma-Sem",
+        "name": "Seminar on Special Topics in Computer Science for Master",
+        "ects": 6,
+        "score": 0.015388
+      },
+      {
+        "rank": 5,
+        "code": "P 1",
+        "inf_code": "INF-PfTI",
+        "name": "Practical Course in Advanced Topics in Computer Science",
+        "ects": 12,
+        "score": 0.015155
       }
     ],
     "hit_at_5": true
@@ -2539,15 +2539,15 @@
         "inf_code": "INF-RBP",
         "name": "IT Operations Lab",
         "ects": 6,
-        "score": 15.047
+        "score": 0.016393
       },
       {
         "rank": 2,
-        "code": "WP 4",
-        "inf_code": "INF-DSI",
-        "name": "Declarative Languages I",
+        "code": "WP 18",
+        "inf_code": "INF-ITM",
+        "name": "IT-Management",
         "ects": 6,
-        "score": 8.9927
+        "score": 0.015268
       },
       {
         "rank": 3,
@@ -2555,23 +2555,23 @@
         "inf_code": "INF-PRN",
         "name": "Practical Course Computer Networks",
         "ects": 12,
-        "score": 8.7109
+        "score": 0.014693
       },
       {
         "rank": 4,
-        "code": "VT 10",
-        "inf_code": "INF-HC",
-        "name": "Human Computation",
+        "code": "VP 8",
+        "inf_code": "INF-AP",
+        "name": "Practical Course on Automotive Technologies",
         "ects": 6,
-        "score": 7.8906
+        "score": 0.014395
       },
       {
         "rank": 5,
-        "code": "VT 5",
-        "inf_code": "MINF-MMLLS",
-        "name": "Multimedia Teaching and Learning Systems",
+        "code": "VP 2",
+        "inf_code": "INF-PCGA",
+        "name": "Parallel Computing: Foundations and Applications",
         "ects": 6,
-        "score": 5.7481
+        "score": 0.014185
       }
     ],
     "hit_at_5": true
@@ -2589,39 +2589,39 @@
         "inf_code": "INF-CG",
         "name": "Computational Geometry and Locational Reasoning",
         "ects": 6,
-        "score": 26.9025
+        "score": 0.016393
       },
       {
         "rank": 2,
-        "code": "WP 10",
-        "inf_code": "INF-AlK",
-        "name": "Algorithmics and Complexity",
-        "ects": 6,
-        "score": 14.1349
-      },
-      {
-        "rank": 3,
         "code": "WP 13",
         "inf_code": "INF-KRR",
         "name": "Knowledge Representation and Reasoning",
         "ects": 6,
-        "score": 11.8112
+        "score": 0.016001
       },
       {
-        "rank": 4,
+        "rank": 3,
         "code": "WP 4",
         "inf_code": "INF-DSI",
         "name": "Declarative Languages I",
         "ects": 6,
-        "score": 10.1332
+        "score": 0.015505
+      },
+      {
+        "rank": 4,
+        "code": "WP 10",
+        "inf_code": "INF-AlK",
+        "name": "Algorithmics and Complexity",
+        "ects": 6,
+        "score": 0.015417
       },
       {
         "rank": 5,
-        "code": "VP 8",
-        "inf_code": "INF-AP",
-        "name": "Practical Course on Automotive Technologies",
+        "code": "VT 5",
+        "inf_code": "MINF-MMLLS",
+        "name": "Multimedia Teaching and Learning Systems",
         "ects": 6,
-        "score": 9.2721
+        "score": 0.014719
       }
     ],
     "hit_at_5": true
@@ -2635,19 +2635,19 @@
     "top5": [
       {
         "rank": 1,
-        "code": "VP 8",
-        "inf_code": "INF-AP",
-        "name": "Practical Course on Automotive Technologies",
-        "ects": 6,
-        "score": 14.6845
-      },
-      {
-        "rank": 2,
         "code": "WP 17",
         "inf_code": "INF-KDDI",
         "name": "Knowledge Discovery in Databases I",
         "ects": 6,
-        "score": 14.6522
+        "score": 0.016393
+      },
+      {
+        "rank": 2,
+        "code": "WP 12",
+        "inf_code": "INF-KDDII",
+        "name": "Knowledge Discovery in Databases II",
+        "ects": 6,
+        "score": 0.015877
       },
       {
         "rank": 3,
@@ -2655,23 +2655,23 @@
         "inf_code": "INF-DSI",
         "name": "Declarative Languages I",
         "ects": 6,
-        "score": 12.1595
+        "score": 0.015512
       },
       {
         "rank": 4,
-        "code": "WP 12",
-        "inf_code": "INF-KDDII",
-        "name": "Knowledge Discovery in Databases II",
-        "ects": 6,
-        "score": 10.5077
-      },
-      {
-        "rank": 5,
         "code": "WP 22",
         "inf_code": "INF-STMDB",
         "name": "Spatial, Temporal and Multimedia Databases",
         "ects": 6,
-        "score": 10.4151
+        "score": 0.015505
+      },
+      {
+        "rank": 5,
+        "code": "WP 14",
+        "inf_code": "INF-DBSII",
+        "name": "Database Systems II",
+        "ects": 6,
+        "score": 0.015289
       }
     ],
     "hit_at_5": true
@@ -2689,7 +2689,7 @@
         "inf_code": "INF-IOS",
         "name": "Practical Course on iOS Development",
         "ects": 6,
-        "score": 15.6294
+        "score": 0.016393
       },
       {
         "rank": 2,
@@ -2697,7 +2697,7 @@
         "inf_code": "INF-MBA",
         "name": "Practical Course on Innovative Mobile Business Applications",
         "ects": 6,
-        "score": 12.77
+        "score": 0.016129
       },
       {
         "rank": 3,
@@ -2705,23 +2705,23 @@
         "inf_code": "INF-AP",
         "name": "Practical Course on Automotive Technologies",
         "ects": 6,
-        "score": 10.8751
+        "score": 0.015749
       },
       {
         "rank": 4,
+        "code": "VP 5",
+        "inf_code": "INF-PITS",
+        "name": "Practical Course IT-Security",
+        "ects": 12,
+        "score": 0.015268
+      },
+      {
+        "rank": 5,
         "code": "WP 4",
         "inf_code": "INF-DSI",
         "name": "Declarative Languages I",
         "ects": 6,
-        "score": 10.0567
-      },
-      {
-        "rank": 5,
-        "code": "VP 1",
-        "inf_code": "INF-PAC",
-        "name": "Practical Course Advanced Computing",
-        "ects": 12,
-        "score": 10.0563
+        "score": 0.015045
       }
     ],
     "hit_at_5": true
@@ -2739,7 +2739,7 @@
         "inf_code": "INF-VS",
         "name": "Virtualized Systems",
         "ects": 6,
-        "score": 10.798
+        "score": 0.016393
       },
       {
         "rank": 2,
@@ -2747,31 +2747,31 @@
         "inf_code": "INF-RBP",
         "name": "IT Operations Lab",
         "ects": 6,
-        "score": 8.8617
+        "score": 0.015877
       },
       {
         "rank": 3,
-        "code": "WP 4",
-        "inf_code": "INF-DSI",
-        "name": "Declarative Languages I",
-        "ects": 6,
-        "score": 8.4048
-      },
-      {
-        "rank": 4,
         "code": "WP 22",
         "inf_code": "INF-STMDB",
         "name": "Spatial, Temporal and Multimedia Databases",
         "ects": 6,
-        "score": 7.5582
+        "score": 0.014955
+      },
+      {
+        "rank": 4,
+        "code": "VP 6",
+        "inf_code": "INF-MBA",
+        "name": "Practical Course on Innovative Mobile Business Applications",
+        "ects": 6,
+        "score": 0.014822
       },
       {
         "rank": 5,
-        "code": "VP 8",
-        "inf_code": "INF-AP",
-        "name": "Practical Course on Automotive Technologies",
+        "code": "WP 16",
+        "inf_code": "INF-MVS",
+        "name": "Mobile and Distributed Systems",
         "ects": 6,
-        "score": 7.532
+        "score": 0.014693
       }
     ],
     "hit_at_5": true
@@ -2789,39 +2789,39 @@
         "inf_code": "INF-STMDB",
         "name": "Spatial, Temporal and Multimedia Databases",
         "ects": 6,
-        "score": 24.3021
+        "score": 0.016393
       },
       {
         "rank": 2,
-        "code": "VP 8",
-        "inf_code": "INF-AP",
-        "name": "Practical Course on Automotive Technologies",
-        "ects": 6,
-        "score": 17.5201
-      },
-      {
-        "rank": 3,
-        "code": "VT 5",
-        "inf_code": "MINF-MMLLS",
-        "name": "Multimedia Teaching and Learning Systems",
-        "ects": 6,
-        "score": 13.862
-      },
-      {
-        "rank": 4,
-        "code": "VT 9",
-        "inf_code": "INF-MMOG",
-        "name": "Managing Massive Multiplayer Online Games",
-        "ects": 6,
-        "score": 12.3848
-      },
-      {
-        "rank": 5,
         "code": "WP 14",
         "inf_code": "INF-DBSII",
         "name": "Database Systems II",
         "ects": 6,
-        "score": 10.5194
+        "score": 0.015505
+      },
+      {
+        "rank": 3,
+        "code": "VT 9",
+        "inf_code": "INF-MMOG",
+        "name": "Managing Massive Multiplayer Online Games",
+        "ects": 6,
+        "score": 0.015505
+      },
+      {
+        "rank": 4,
+        "code": "WP 17",
+        "inf_code": "INF-KDDI",
+        "name": "Knowledge Discovery in Databases I",
+        "ects": 6,
+        "score": 0.015399
+      },
+      {
+        "rank": 5,
+        "code": "VP 8",
+        "inf_code": "INF-AP",
+        "name": "Practical Course on Automotive Technologies",
+        "ects": 6,
+        "score": 0.015107
       }
     ],
     "hit_at_5": true
@@ -2839,39 +2839,39 @@
         "inf_code": "MINF-MMLLS",
         "name": "Multimedia Teaching and Learning Systems",
         "ects": 6,
-        "score": 15.3143
+        "score": 0.016393
       },
       {
         "rank": 2,
-        "code": "VP 8",
-        "inf_code": "INF-AP",
-        "name": "Practical Course on Automotive Technologies",
-        "ects": 6,
-        "score": 13.1359
-      },
-      {
-        "rank": 3,
         "code": "WP 4",
         "inf_code": "INF-DSI",
         "name": "Declarative Languages I",
         "ects": 6,
-        "score": 12.2365
+        "score": 0.015873
+      },
+      {
+        "rank": 3,
+        "code": "VT 6",
+        "inf_code": "INF-VR",
+        "name": "Virtual Reality",
+        "ects": 6,
+        "score": 0.014929
       },
       {
         "rank": 4,
+        "code": "WP 9",
+        "inf_code": "INF-M-VT2",
+        "name": "Special Topics for Master II",
+        "ects": 6,
+        "score": 0.014816
+      },
+      {
+        "rank": 5,
         "code": "WP 22",
         "inf_code": "INF-STMDB",
         "name": "Spatial, Temporal and Multimedia Databases",
         "ects": 6,
-        "score": 9.7753
-      },
-      {
-        "rank": 5,
-        "code": "WP 12",
-        "inf_code": "INF-KDDII",
-        "name": "Knowledge Discovery in Databases II",
-        "ects": 6,
-        "score": 7.9222
+        "score": 0.014757
       }
     ],
     "hit_at_5": true
@@ -2885,19 +2885,19 @@
     "top5": [
       {
         "rank": 1,
-        "code": "WP 16",
-        "inf_code": "INF-MVS",
-        "name": "Mobile and Distributed Systems",
-        "ects": 6,
-        "score": 7.7545
-      },
-      {
-        "rank": 2,
         "code": "VT 1",
         "inf_code": "INF-MK",
         "name": "Mobile Communication",
         "ects": 6,
-        "score": 7.5148
+        "score": 0.016261
+      },
+      {
+        "rank": 2,
+        "code": "WP 16",
+        "inf_code": "INF-MVS",
+        "name": "Mobile and Distributed Systems",
+        "ects": 6,
+        "score": 0.016261
       },
       {
         "rank": 3,
@@ -2905,7 +2905,7 @@
         "inf_code": "INF-MBA",
         "name": "Practical Course on Innovative Mobile Business Applications",
         "ects": 6,
-        "score": 6.5107
+        "score": 0.015873
       },
       {
         "rank": 4,
@@ -2913,15 +2913,15 @@
         "inf_code": "INF-AP",
         "name": "Practical Course on Automotive Technologies",
         "ects": 6,
-        "score": 6.1749
+        "score": 0.015388
       },
       {
         "rank": 5,
-        "code": "WP 4",
-        "inf_code": "INF-DSI",
-        "name": "Declarative Languages I",
+        "code": "VT 2",
+        "inf_code": "INF-SN",
+        "name": "Sensor Networks",
         "ects": 6,
-        "score": 5.9798
+        "score": 0.014606
       }
     ],
     "hit_at_5": true
@@ -2939,39 +2939,39 @@
         "inf_code": "INF-MA",
         "name": "Master Thesis and Examination",
         "ects": 30,
-        "score": 13.5793
+        "score": 0.016393
       },
       {
         "rank": 2,
-        "code": "WP 4",
-        "inf_code": "INF-DSI",
-        "name": "Declarative Languages I",
-        "ects": 6,
-        "score": 12.8107
-      },
-      {
-        "rank": 3,
-        "code": "VP 8",
-        "inf_code": "INF-AP",
-        "name": "Practical Course on Automotive Technologies",
-        "ects": 6,
-        "score": 11.1874
-      },
-      {
-        "rank": 4,
-        "code": "WP 9",
-        "inf_code": "INF-M-VT2",
-        "name": "Special Topics for Master II",
-        "ects": 6,
-        "score": 9.6285
-      },
-      {
-        "rank": 5,
         "code": "WP 8",
         "inf_code": "INF-M-VT1",
         "name": "Special Topics for Master I",
         "ects": 6,
-        "score": 9.4039
+        "score": 0.015757
+      },
+      {
+        "rank": 3,
+        "code": "WP 9",
+        "inf_code": "INF-M-VT2",
+        "name": "Special Topics for Master II",
+        "ects": 6,
+        "score": 0.015749
+      },
+      {
+        "rank": 4,
+        "code": "P 1",
+        "inf_code": "INF-PfTI",
+        "name": "Practical Course in Advanced Topics in Computer Science",
+        "ects": 12,
+        "score": 0.015268
+      },
+      {
+        "rank": 5,
+        "code": "P 2",
+        "inf_code": "INF-Ma-Sem",
+        "name": "Seminar on Special Topics in Computer Science for Master",
+        "ects": 6,
+        "score": 0.015165
       }
     ],
     "hit_at_5": true
@@ -2989,31 +2989,31 @@
         "inf_code": "INF-STMDB",
         "name": "Spatial, Temporal and Multimedia Databases",
         "ects": 6,
-        "score": 19.9206
+        "score": 0.016393
       },
       {
         "rank": 2,
-        "code": "VP 8",
-        "inf_code": "INF-AP",
-        "name": "Practical Course on Automotive Technologies",
-        "ects": 6,
-        "score": 16.3756
-      },
-      {
-        "rank": 3,
-        "code": "WP 4",
-        "inf_code": "INF-DSI",
-        "name": "Declarative Languages I",
-        "ects": 6,
-        "score": 13.4167
-      },
-      {
-        "rank": 4,
         "code": "VT 9",
         "inf_code": "INF-MMOG",
         "name": "Managing Massive Multiplayer Online Games",
         "ects": 6,
-        "score": 12.4256
+        "score": 0.015505
+      },
+      {
+        "rank": 3,
+        "code": "WP 17",
+        "inf_code": "INF-KDDI",
+        "name": "Knowledge Discovery in Databases I",
+        "ects": 6,
+        "score": 0.015388
+      },
+      {
+        "rank": 4,
+        "code": "WP 14",
+        "inf_code": "INF-DBSII",
+        "name": "Database Systems II",
+        "ects": 6,
+        "score": 0.015107
       },
       {
         "rank": 5,
@@ -3021,7 +3021,7 @@
         "inf_code": "MINF-MMLLS",
         "name": "Multimedia Teaching and Learning Systems",
         "ects": 6,
-        "score": 11.1381
+        "score": 0.014939
       }
     ],
     "hit_at_5": true
@@ -3039,15 +3039,15 @@
         "inf_code": "INF-LoSp",
         "name": "Logic and Specification",
         "ects": 6,
-        "score": 14.8774
+        "score": 0.016393
       },
       {
         "rank": 2,
-        "code": "VP 8",
-        "inf_code": "INF-AP",
-        "name": "Practical Course on Automotive Technologies",
+        "code": "WP 13",
+        "inf_code": "INF-KRR",
+        "name": "Knowledge Representation and Reasoning",
         "ects": 6,
-        "score": 10.8212
+        "score": 0.015877
       },
       {
         "rank": 3,
@@ -3055,23 +3055,23 @@
         "inf_code": "INF-DSII",
         "name": "Declarative Languages II",
         "ects": 6,
-        "score": 10.6924
+        "score": 0.015873
       },
       {
         "rank": 4,
-        "code": "WP 13",
-        "inf_code": "INF-KRR",
-        "name": "Knowledge Representation and Reasoning",
+        "code": "WP 11",
+        "inf_code": "INF-CtTs",
+        "name": "Compiler Technique and Type Systems",
         "ects": 6,
-        "score": 10.008
+        "score": 0.015275
       },
       {
         "rank": 5,
-        "code": "WP 15",
-        "inf_code": "INF-FTS",
-        "name": "Formal Techniques for Software Development",
+        "code": "WP 4",
+        "inf_code": "INF-DSI",
+        "name": "Declarative Languages I",
         "ects": 6,
-        "score": 9.8785
+        "score": 0.015152
       }
     ],
     "hit_at_5": true
@@ -3089,39 +3089,39 @@
         "inf_code": "INF-DBSII",
         "name": "Database Systems II",
         "ects": 6,
-        "score": 11.0148
+        "score": 0.016393
       },
       {
         "rank": 2,
-        "code": "VP 8",
-        "inf_code": "INF-AP",
-        "name": "Practical Course on Automotive Technologies",
-        "ects": 6,
-        "score": 9.407
-      },
-      {
-        "rank": 3,
-        "code": "P 1",
-        "inf_code": "INF-PfTI",
-        "name": "Practical Course in Advanced Topics in Computer Science",
-        "ects": 12,
-        "score": 7.4513
-      },
-      {
-        "rank": 4,
         "code": "WP 12",
         "inf_code": "INF-KDDII",
         "name": "Knowledge Discovery in Databases II",
         "ects": 6,
-        "score": 6.3995
+        "score": 0.015877
       },
       {
-        "rank": 5,
+        "rank": 3,
         "code": "VT 3",
         "inf_code": "INF-RA2",
         "name": "Computer Architecture 2",
         "ects": 6,
-        "score": 6.3572
+        "score": 0.015385
+      },
+      {
+        "rank": 4,
+        "code": "WP 22",
+        "inf_code": "INF-STMDB",
+        "name": "Spatial, Temporal and Multimedia Databases",
+        "ects": 6,
+        "score": 0.015275
+      },
+      {
+        "rank": 5,
+        "code": "VP 3",
+        "inf_code": "INF-RBP",
+        "name": "IT Operations Lab",
+        "ects": 6,
+        "score": 0.014719
       }
     ],
     "hit_at_5": true
@@ -3139,23 +3139,23 @@
         "inf_code": "INF-KRR",
         "name": "Knowledge Representation and Reasoning",
         "ects": 6,
-        "score": 13.7493
+        "score": 0.016393
       },
       {
         "rank": 2,
-        "code": "VP 8",
-        "inf_code": "INF-AP",
-        "name": "Practical Course on Automotive Technologies",
+        "code": "WP 2",
+        "inf_code": "INF-LoSp",
+        "name": "Logic and Specification",
         "ects": 6,
-        "score": 9.3258
+        "score": 0.01564
       },
       {
         "rank": 3,
-        "code": "P 1",
-        "inf_code": "INF-PfTI",
-        "name": "Practical Course in Advanced Topics in Computer Science",
-        "ects": 12,
-        "score": 7.7726
+        "code": "WP 21",
+        "inf_code": "INF-DSII",
+        "name": "Declarative Languages II",
+        "ects": 6,
+        "score": 0.015505
       },
       {
         "rank": 4,
@@ -3163,15 +3163,15 @@
         "inf_code": "INF-CG",
         "name": "Computational Geometry and Locational Reasoning",
         "ects": 6,
-        "score": 7.581
+        "score": 0.014955
       },
       {
         "rank": 5,
-        "code": "WP 21",
-        "inf_code": "INF-DSII",
-        "name": "Declarative Languages II",
+        "code": "VT 5",
+        "inf_code": "MINF-MMLLS",
+        "name": "Multimedia Teaching and Learning Systems",
         "ects": 6,
-        "score": 6.6739
+        "score": 0.014816
       }
     ],
     "hit_at_5": true
@@ -3185,43 +3185,43 @@
     "top5": [
       {
         "rank": 1,
-        "code": "P 1",
-        "inf_code": "INF-PfTI",
-        "name": "Practical Course in Advanced Topics in Computer Science",
-        "ects": 12,
-        "score": 8.4868
-      },
-      {
-        "rank": 2,
         "code": "VT 1",
         "inf_code": "INF-MK",
         "name": "Mobile Communication",
         "ects": 6,
-        "score": 6.5868
+        "score": 0.016261
       },
       {
-        "rank": 3,
+        "rank": 2,
         "code": "WP 16",
         "inf_code": "INF-MVS",
         "name": "Mobile and Distributed Systems",
         "ects": 6,
-        "score": 6.2198
+        "score": 0.016001
       },
       {
-        "rank": 4,
+        "rank": 3,
         "code": "VP 6",
         "inf_code": "INF-MBA",
         "name": "Practical Course on Innovative Mobile Business Applications",
         "ects": 6,
-        "score": 5.6363
+        "score": 0.015749
+      },
+      {
+        "rank": 4,
+        "code": "VT 2",
+        "inf_code": "INF-SN",
+        "name": "Sensor Networks",
+        "ects": 6,
+        "score": 0.014925
       },
       {
         "rank": 5,
-        "code": "VP 8",
-        "inf_code": "INF-AP",
-        "name": "Practical Course on Automotive Technologies",
-        "ects": 6,
-        "score": 5.4423
+        "code": "VP 5",
+        "inf_code": "INF-PITS",
+        "name": "Practical Course IT-Security",
+        "ects": 12,
+        "score": 0.014835
       }
     ],
     "hit_at_5": true
@@ -3242,43 +3242,43 @@
     "top5": [
       {
         "rank": 1,
-        "code": "WP 13",
-        "inf_code": "INF-KRR",
-        "name": "Knowledge Representation and Reasoning",
+        "code": "WP 12",
+        "inf_code": "INF-KDDII",
+        "name": "Knowledge Discovery in Databases II",
         "ects": 6,
-        "score": 6.6408
+        "score": 0.015399
       },
       {
         "rank": 2,
-        "code": "WP 4",
-        "inf_code": "INF-DSI",
-        "name": "Declarative Languages I",
-        "ects": 6,
-        "score": 6.5746
-      },
-      {
-        "rank": 3,
-        "code": "P 1",
-        "inf_code": "INF-PfTI",
-        "name": "Practical Course in Advanced Topics in Computer Science",
-        "ects": 12,
-        "score": 5.9979
-      },
-      {
-        "rank": 4,
-        "code": "VT 4",
-        "inf_code": "INF-IPIT",
-        "name": "Intellectual Property and Information Technology",
-        "ects": 6,
-        "score": 5.791
-      },
-      {
-        "rank": 5,
         "code": "WP 17",
         "inf_code": "INF-KDDI",
         "name": "Knowledge Discovery in Databases I",
         "ects": 6,
-        "score": 5.5684
+        "score": 0.015268
+      },
+      {
+        "rank": 3,
+        "code": "WP 8",
+        "inf_code": "INF-M-VT1",
+        "name": "Special Topics for Master I",
+        "ects": 6,
+        "score": 0.015165
+      },
+      {
+        "rank": 4,
+        "code": "VT 9",
+        "inf_code": "INF-MMOG",
+        "name": "Managing Massive Multiplayer Online Games",
+        "ects": 6,
+        "score": 0.014822
+      },
+      {
+        "rank": 5,
+        "code": "WP 9",
+        "inf_code": "INF-M-VT2",
+        "name": "Special Topics for Master II",
+        "ects": 6,
+        "score": 0.014709
       }
     ],
     "hit_at_5": false
@@ -3299,39 +3299,39 @@
         "inf_code": "INF-PITS",
         "name": "Practical Course IT-Security",
         "ects": 12,
-        "score": 13.6802
+        "score": 0.016393
       },
       {
         "rank": 2,
-        "code": "P 1",
-        "inf_code": "INF-PfTI",
-        "name": "Practical Course in Advanced Topics in Computer Science",
-        "ects": 12,
-        "score": 13.5831
-      },
-      {
-        "rank": 3,
         "code": "WP 5",
         "inf_code": "INF-ITS",
         "name": "IT-Security",
         "ects": 6,
-        "score": 12.5485
+        "score": 0.016001
+      },
+      {
+        "rank": 3,
+        "code": "P 1",
+        "inf_code": "INF-PfTI",
+        "name": "Practical Course in Advanced Topics in Computer Science",
+        "ects": 12,
+        "score": 0.016001
       },
       {
         "rank": 4,
+        "code": "VP 3",
+        "inf_code": "INF-RBP",
+        "name": "IT Operations Lab",
+        "ects": 6,
+        "score": 0.015152
+      },
+      {
+        "rank": 5,
         "code": "VP 8",
         "inf_code": "INF-AP",
         "name": "Practical Course on Automotive Technologies",
         "ects": 6,
-        "score": 11.2335
-      },
-      {
-        "rank": 5,
-        "code": "VT 3",
-        "inf_code": "INF-RA2",
-        "name": "Computer Architecture 2",
-        "ects": 6,
-        "score": 9.5631
+        "score": 0.014855
       }
     ],
     "hit_at_5": false
@@ -3349,43 +3349,43 @@
     "top5": [
       {
         "rank": 1,
-        "code": "VP 8",
-        "inf_code": "INF-AP",
-        "name": "Practical Course on Automotive Technologies",
-        "ects": 6,
-        "score": 18.6644
-      },
-      {
-        "rank": 2,
         "code": "WP 13",
         "inf_code": "INF-KRR",
         "name": "Knowledge Representation and Reasoning",
         "ects": 6,
-        "score": 17.4668
+        "score": 0.016261
       },
       {
-        "rank": 3,
+        "rank": 2,
         "code": "WP 17",
         "inf_code": "INF-KDDI",
         "name": "Knowledge Discovery in Databases I",
         "ects": 6,
-        "score": 15.8512
+        "score": 0.016001
       },
       {
-        "rank": 4,
+        "rank": 3,
         "code": "WP 21",
         "inf_code": "INF-DSII",
         "name": "Declarative Languages II",
         "ects": 6,
-        "score": 14.6631
+        "score": 0.015749
+      },
+      {
+        "rank": 4,
+        "code": "WP 4",
+        "inf_code": "INF-DSI",
+        "name": "Declarative Languages I",
+        "ects": 6,
+        "score": 0.015275
       },
       {
         "rank": 5,
-        "code": "VT 3",
-        "inf_code": "INF-RA2",
-        "name": "Computer Architecture 2",
+        "code": "VT 8",
+        "inf_code": "INF-CG",
+        "name": "Computational Geometry and Locational Reasoning",
         "ects": 6,
-        "score": 12.234
+        "score": 0.014929
       }
     ],
     "hit_at_5": false
@@ -3402,43 +3402,43 @@
     "top5": [
       {
         "rank": 1,
-        "code": "VP 8",
-        "inf_code": "INF-AP",
-        "name": "Practical Course on Automotive Technologies",
-        "ects": 6,
-        "score": 21.0936
-      },
-      {
-        "rank": 2,
         "code": "WP 11",
         "inf_code": "INF-CtTs",
         "name": "Compiler Technique and Type Systems",
         "ects": 6,
-        "score": 19.5375
+        "score": 0.016261
       },
       {
-        "rank": 3,
+        "rank": 2,
         "code": "WP 10",
         "inf_code": "INF-AlK",
         "name": "Algorithmics and Complexity",
         "ects": 6,
-        "score": 17.2604
+        "score": 0.016001
+      },
+      {
+        "rank": 3,
+        "code": "VP 8",
+        "inf_code": "INF-AP",
+        "name": "Practical Course on Automotive Technologies",
+        "ects": 6,
+        "score": 0.015659
       },
       {
         "rank": 4,
-        "code": "VT 8",
-        "inf_code": "INF-CG",
-        "name": "Computational Geometry and Locational Reasoning",
-        "ects": 6,
-        "score": 10.2458
-      },
-      {
-        "rank": 5,
         "code": "WP 12",
         "inf_code": "INF-KDDII",
         "name": "Knowledge Discovery in Databases II",
         "ects": 6,
-        "score": 10.2043
+        "score": 0.015388
+      },
+      {
+        "rank": 5,
+        "code": "VT 3",
+        "inf_code": "INF-RA2",
+        "name": "Computer Architecture 2",
+        "ects": 6,
+        "score": 0.015289
       }
     ],
     "hit_at_5": false
@@ -3455,43 +3455,43 @@
     "top5": [
       {
         "rank": 1,
-        "code": "VP 8",
-        "inf_code": "INF-AP",
-        "name": "Practical Course on Automotive Technologies",
-        "ects": 6,
-        "score": 16.888
-      },
-      {
-        "rank": 2,
         "code": "WP 17",
         "inf_code": "INF-KDDI",
         "name": "Knowledge Discovery in Databases I",
         "ects": 6,
-        "score": 13.4011
+        "score": 0.016261
       },
       {
-        "rank": 3,
+        "rank": 2,
         "code": "WP 12",
         "inf_code": "INF-KDDII",
         "name": "Knowledge Discovery in Databases II",
         "ects": 6,
-        "score": 11.6563
+        "score": 0.016001
+      },
+      {
+        "rank": 3,
+        "code": "WP 14",
+        "inf_code": "INF-DBSII",
+        "name": "Database Systems II",
+        "ects": 6,
+        "score": 0.015512
       },
       {
         "rank": 4,
+        "code": "WP 22",
+        "inf_code": "INF-STMDB",
+        "name": "Spatial, Temporal and Multimedia Databases",
+        "ects": 6,
+        "score": 0.015165
+      },
+      {
+        "rank": 5,
         "code": "VT 3",
         "inf_code": "INF-RA2",
         "name": "Computer Architecture 2",
         "ects": 6,
-        "score": 10.06
-      },
-      {
-        "rank": 5,
-        "code": "WP 4",
-        "inf_code": "INF-DSI",
-        "name": "Declarative Languages I",
-        "ects": 6,
-        "score": 9.2175
+        "score": 0.015059
       }
     ],
     "hit_at_5": false
@@ -3512,7 +3512,7 @@
         "inf_code": "INF-SN",
         "name": "Sensor Networks",
         "ects": 6,
-        "score": 19.5577
+        "score": 0.016393
       },
       {
         "rank": 2,
@@ -3520,7 +3520,7 @@
         "inf_code": "INF-MK",
         "name": "Mobile Communication",
         "ects": 6,
-        "score": 14.0115
+        "score": 0.016129
       },
       {
         "rank": 3,
@@ -3528,23 +3528,23 @@
         "inf_code": "INF-MVS",
         "name": "Mobile and Distributed Systems",
         "ects": 6,
-        "score": 10.5405
+        "score": 0.015873
       },
       {
         "rank": 4,
-        "code": "VP 6",
-        "inf_code": "INF-MBA",
-        "name": "Practical Course on Innovative Mobile Business Applications",
-        "ects": 6,
-        "score": 9.2982
-      },
-      {
-        "rank": 5,
         "code": "VP 4",
         "inf_code": "INF-PRN",
         "name": "Practical Course Computer Networks",
         "ects": 12,
-        "score": 9.23
+        "score": 0.015505
+      },
+      {
+        "rank": 5,
+        "code": "VP 6",
+        "inf_code": "INF-MBA",
+        "name": "Practical Course on Innovative Mobile Business Applications",
+        "ects": 6,
+        "score": 0.015275
       }
     ],
     "hit_at_5": false
@@ -3565,39 +3565,39 @@
         "inf_code": "INF-M-VT2",
         "name": "Special Topics for Master II",
         "ects": 6,
-        "score": 22.4627
+        "score": 0.016261
       },
       {
         "rank": 2,
-        "code": "VP 8",
-        "inf_code": "INF-AP",
-        "name": "Practical Course on Automotive Technologies",
-        "ects": 6,
-        "score": 22.0086
-      },
-      {
-        "rank": 3,
         "code": "WP 8",
         "inf_code": "INF-M-VT1",
         "name": "Special Topics for Master I",
         "ects": 6,
-        "score": 21.1763
+        "score": 0.016133
       },
       {
-        "rank": 4,
-        "code": "VT 3",
-        "inf_code": "INF-RA2",
-        "name": "Computer Architecture 2",
-        "ects": 6,
-        "score": 17.1135
-      },
-      {
-        "rank": 5,
+        "rank": 3,
         "code": "P 2",
         "inf_code": "INF-Ma-Sem",
         "name": "Seminar on Special Topics in Computer Science for Master",
         "ects": 6,
-        "score": 16.9212
+        "score": 0.015505
+      },
+      {
+        "rank": 4,
+        "code": "P 1",
+        "inf_code": "INF-PfTI",
+        "name": "Practical Course in Advanced Topics in Computer Science",
+        "ects": 12,
+        "score": 0.015399
+      },
+      {
+        "rank": 5,
+        "code": "WP 22",
+        "inf_code": "INF-STMDB",
+        "name": "Spatial, Temporal and Multimedia Databases",
+        "ects": 6,
+        "score": 0.014939
       }
     ],
     "hit_at_5": false
@@ -3618,39 +3618,39 @@
         "inf_code": "INF-DSI",
         "name": "Declarative Languages I",
         "ects": 6,
-        "score": 17.3112
+        "score": 0.016393
       },
       {
         "rank": 2,
-        "code": "VP 8",
-        "inf_code": "INF-AP",
-        "name": "Practical Course on Automotive Technologies",
-        "ects": 6,
-        "score": 10.2933
-      },
-      {
-        "rank": 3,
         "code": "WP 21",
         "inf_code": "INF-DSII",
         "name": "Declarative Languages II",
         "ects": 6,
-        "score": 9.59
+        "score": 0.016001
+      },
+      {
+        "rank": 3,
+        "code": "WP 2",
+        "inf_code": "INF-LoSp",
+        "name": "Logic and Specification",
+        "ects": 6,
+        "score": 0.015275
       },
       {
         "rank": 4,
-        "code": "VT 3",
-        "inf_code": "INF-RA2",
-        "name": "Computer Architecture 2",
+        "code": "WP 17",
+        "inf_code": "INF-KDDI",
+        "name": "Knowledge Discovery in Databases I",
         "ects": 6,
-        "score": 5.5631
+        "score": 0.015268
       },
       {
         "rank": 5,
-        "code": "WP 10",
-        "inf_code": "INF-AlK",
-        "name": "Algorithmics and Complexity",
+        "code": "WP 13",
+        "inf_code": "INF-KRR",
+        "name": "Knowledge Representation and Reasoning",
         "ects": 6,
-        "score": 5.4121
+        "score": 0.014881
       }
     ],
     "hit_at_5": false
@@ -3674,39 +3674,39 @@
         "inf_code": "INF-AP",
         "name": "Practical Course on Automotive Technologies",
         "ects": 6,
-        "score": 30.4642
+        "score": 0.016393
       },
       {
         "rank": 2,
-        "code": "P 1",
-        "inf_code": "INF-PfTI",
-        "name": "Practical Course in Advanced Topics in Computer Science",
-        "ects": 12,
-        "score": 19.1404
-      },
-      {
-        "rank": 3,
         "code": "P 2",
         "inf_code": "INF-Ma-Sem",
         "name": "Seminar on Special Topics in Computer Science for Master",
         "ects": 6,
-        "score": 18.1988
+        "score": 0.015749
+      },
+      {
+        "rank": 3,
+        "code": "P 1",
+        "inf_code": "INF-PfTI",
+        "name": "Practical Course in Advanced Topics in Computer Science",
+        "ects": 12,
+        "score": 0.015527
       },
       {
         "rank": 4,
-        "code": "WP 9",
-        "inf_code": "INF-M-VT2",
-        "name": "Special Topics for Master II",
+        "code": "VP 6",
+        "inf_code": "INF-MBA",
+        "name": "Practical Course on Innovative Mobile Business Applications",
         "ects": 6,
-        "score": 18.0836
+        "score": 0.014939
       },
       {
         "rank": 5,
-        "code": "WP 8",
-        "inf_code": "INF-M-VT1",
-        "name": "Special Topics for Master I",
-        "ects": 6,
-        "score": 17.845
+        "code": "P 3",
+        "inf_code": "INF-MA",
+        "name": "Master Thesis and Examination",
+        "ects": 30,
+        "score": 0.014914
       }
     ],
     "hit_at_5": false
@@ -3730,11 +3730,11 @@
     "top5": [
       {
         "rank": 1,
-        "code": "VP 8",
-        "inf_code": "INF-AP",
-        "name": "Practical Course on Automotive Technologies",
+        "code": "WP 9",
+        "inf_code": "INF-M-VT2",
+        "name": "Special Topics for Master II",
         "ects": 6,
-        "score": 20.4382
+        "score": 0.016133
       },
       {
         "rank": 2,
@@ -3742,31 +3742,31 @@
         "inf_code": "INF-PfTI",
         "name": "Practical Course in Advanced Topics in Computer Science",
         "ects": 12,
-        "score": 17.6998
+        "score": 0.016001
       },
       {
         "rank": 3,
-        "code": "WP 9",
-        "inf_code": "INF-M-VT2",
-        "name": "Special Topics for Master II",
-        "ects": 6,
-        "score": 17.1967
-      },
-      {
-        "rank": 4,
-        "code": "VP 7",
-        "inf_code": "INF-IOS",
-        "name": "Practical Course on iOS Development",
-        "ects": 6,
-        "score": 15.8918
-      },
-      {
-        "rank": 5,
         "code": "VT 7",
         "inf_code": "INF-VS",
         "name": "Virtualized Systems",
         "ects": 6,
-        "score": 15.5499
+        "score": 0.015757
+      },
+      {
+        "rank": 4,
+        "code": "VP 8",
+        "inf_code": "INF-AP",
+        "name": "Practical Course on Automotive Technologies",
+        "ects": 6,
+        "score": 0.015141
+      },
+      {
+        "rank": 5,
+        "code": "WP 8",
+        "inf_code": "INF-M-VT1",
+        "name": "Special Topics for Master I",
+        "ects": 6,
+        "score": 0.015059
       }
     ],
     "hit_at_5": false
@@ -3787,7 +3787,7 @@
         "inf_code": "INF-RBP",
         "name": "IT Operations Lab",
         "ects": 6,
-        "score": 14.9067
+        "score": 0.016393
       },
       {
         "rank": 2,
@@ -3795,31 +3795,31 @@
         "inf_code": "INF-PRN",
         "name": "Practical Course Computer Networks",
         "ects": 12,
-        "score": 10.9877
+        "score": 0.016001
       },
       {
         "rank": 3,
-        "code": "VT 10",
-        "inf_code": "INF-HC",
-        "name": "Human Computation",
-        "ects": 6,
-        "score": 10.0218
-      },
-      {
-        "rank": 4,
-        "code": "VP 8",
-        "inf_code": "INF-AP",
-        "name": "Practical Course on Automotive Technologies",
-        "ects": 6,
-        "score": 9.3036
-      },
-      {
-        "rank": 5,
         "code": "VP 5",
         "inf_code": "INF-PITS",
         "name": "Practical Course IT-Security",
         "ects": 12,
-        "score": 8.6086
+        "score": 0.015757
+      },
+      {
+        "rank": 4,
+        "code": "WP 5",
+        "inf_code": "INF-ITS",
+        "name": "IT-Security",
+        "ects": 6,
+        "score": 0.015388
+      },
+      {
+        "rank": 5,
+        "code": "VP 8",
+        "inf_code": "INF-AP",
+        "name": "Practical Course on Automotive Technologies",
+        "ects": 6,
+        "score": 0.015165
       }
     ],
     "hit_at_5": false
@@ -3840,15 +3840,15 @@
         "inf_code": "INF-AP",
         "name": "Practical Course on Automotive Technologies",
         "ects": 6,
-        "score": 18.1339
+        "score": 0.016393
       },
       {
         "rank": 2,
-        "code": "VT 10",
-        "inf_code": "INF-HC",
-        "name": "Human Computation",
+        "code": "VT 7",
+        "inf_code": "INF-VS",
+        "name": "Virtualized Systems",
         "ects": 6,
-        "score": 11.741
+        "score": 0.015877
       },
       {
         "rank": 3,
@@ -3856,23 +3856,23 @@
         "inf_code": "MINF-MMLLS",
         "name": "Multimedia Teaching and Learning Systems",
         "ects": 6,
-        "score": 10.8489
+        "score": 0.015629
       },
       {
         "rank": 4,
-        "code": "VT 7",
-        "inf_code": "INF-VS",
-        "name": "Virtualized Systems",
+        "code": "VP 6",
+        "inf_code": "INF-MBA",
+        "name": "Practical Course on Innovative Mobile Business Applications",
         "ects": 6,
-        "score": 9.5633
+        "score": 0.015275
       },
       {
         "rank": 5,
-        "code": "VP 3",
-        "inf_code": "INF-RBP",
-        "name": "IT Operations Lab",
+        "code": "VT 3",
+        "inf_code": "INF-RA2",
+        "name": "Computer Architecture 2",
         "ects": 6,
-        "score": 9.1417
+        "score": 0.014618
       }
     ],
     "hit_at_5": false
@@ -3890,11 +3890,11 @@
     "top5": [
       {
         "rank": 1,
-        "code": "VP 8",
-        "inf_code": "INF-AP",
-        "name": "Practical Course on Automotive Technologies",
+        "code": "WP 11",
+        "inf_code": "INF-CtTs",
+        "name": "Compiler Technique and Type Systems",
         "ects": 6,
-        "score": 34.634
+        "score": 0.016133
       },
       {
         "rank": 2,
@@ -3902,31 +3902,31 @@
         "inf_code": "INF-LoSp",
         "name": "Logic and Specification",
         "ects": 6,
-        "score": 19.4464
+        "score": 0.016129
       },
       {
         "rank": 3,
-        "code": "WP 11",
-        "inf_code": "INF-CtTs",
-        "name": "Compiler Technique and Type Systems",
+        "code": "VP 8",
+        "inf_code": "INF-AP",
+        "name": "Practical Course on Automotive Technologies",
         "ects": 6,
-        "score": 18.88
+        "score": 0.016009
       },
       {
         "rank": 4,
-        "code": "WP 8",
-        "inf_code": "INF-M-VT1",
-        "name": "Special Topics for Master I",
-        "ects": 6,
-        "score": 17.3951
-      },
-      {
-        "rank": 5,
         "code": "WP 10",
         "inf_code": "INF-AlK",
         "name": "Algorithmics and Complexity",
         "ects": 6,
-        "score": 16.5024
+        "score": 0.015629
+      },
+      {
+        "rank": 5,
+        "code": "VT 3",
+        "inf_code": "INF-RA2",
+        "name": "Computer Architecture 2",
+        "ects": 6,
+        "score": 0.015268
       }
     ],
     "hit_at_5": false
@@ -3943,27 +3943,27 @@
     "top5": [
       {
         "rank": 1,
-        "code": "VP 8",
-        "inf_code": "INF-AP",
-        "name": "Practical Course on Automotive Technologies",
-        "ects": 6,
-        "score": 21.8057
-      },
-      {
-        "rank": 2,
-        "code": "WP 8",
-        "inf_code": "INF-M-VT1",
-        "name": "Special Topics for Master I",
-        "ects": 6,
-        "score": 19.6605
-      },
-      {
-        "rank": 3,
         "code": "P 1",
         "inf_code": "INF-PfTI",
         "name": "Practical Course in Advanced Topics in Computer Science",
         "ects": 12,
-        "score": 18.9008
+        "score": 0.016133
+      },
+      {
+        "rank": 2,
+        "code": "VP 8",
+        "inf_code": "INF-AP",
+        "name": "Practical Course on Automotive Technologies",
+        "ects": 6,
+        "score": 0.016133
+      },
+      {
+        "rank": 3,
+        "code": "WP 8",
+        "inf_code": "INF-M-VT1",
+        "name": "Special Topics for Master I",
+        "ects": 6,
+        "score": 0.015877
       },
       {
         "rank": 4,
@@ -3971,15 +3971,15 @@
         "inf_code": "INF-M-VT2",
         "name": "Special Topics for Master II",
         "ects": 6,
-        "score": 15.6423
+        "score": 0.015388
       },
       {
         "rank": 5,
-        "code": "VT 3",
-        "inf_code": "INF-RA2",
-        "name": "Computer Architecture 2",
+        "code": "P 2",
+        "inf_code": "INF-Ma-Sem",
+        "name": "Seminar on Special Topics in Computer Science for Master",
         "ects": 6,
-        "score": 14.6785
+        "score": 0.015155
       }
     ],
     "hit_at_5": false
@@ -3993,43 +3993,43 @@
     "top5": [
       {
         "rank": 1,
-        "code": "VP 8",
-        "inf_code": "INF-AP",
-        "name": "Practical Course on Automotive Technologies",
-        "ects": 6,
-        "score": 10.4481
-      },
-      {
-        "rank": 2,
         "code": "VP 2",
         "inf_code": "INF-PCGA",
         "name": "Parallel Computing: Foundations and Applications",
         "ects": 6,
-        "score": 7.403
+        "score": 0.016001
       },
       {
-        "rank": 3,
-        "code": "VT 7",
-        "inf_code": "INF-VS",
-        "name": "Virtualized Systems",
-        "ects": 6,
-        "score": 6.9583
-      },
-      {
-        "rank": 4,
+        "rank": 2,
         "code": "P 1",
         "inf_code": "INF-PfTI",
         "name": "Practical Course in Advanced Topics in Computer Science",
         "ects": 12,
-        "score": 6.6727
+        "score": 0.015889
+      },
+      {
+        "rank": 3,
+        "code": "WP 8",
+        "inf_code": "INF-M-VT1",
+        "name": "Special Topics for Master I",
+        "ects": 6,
+        "score": 0.01564
+      },
+      {
+        "rank": 4,
+        "code": "WP 9",
+        "inf_code": "INF-M-VT2",
+        "name": "Special Topics for Master II",
+        "ects": 6,
+        "score": 0.015275
       },
       {
         "rank": 5,
-        "code": "VT 4",
-        "inf_code": "INF-IPIT",
-        "name": "Intellectual Property and Information Technology",
+        "code": "VP 8",
+        "inf_code": "INF-AP",
+        "name": "Practical Course on Automotive Technologies",
         "ects": 6,
-        "score": 6.6599
+        "score": 0.015239
       }
     ]
   },
@@ -4045,43 +4045,43 @@
     "top5": [
       {
         "rank": 1,
-        "code": "WP 8",
-        "inf_code": "INF-M-VT1",
-        "name": "Special Topics for Master I",
-        "ects": 6,
-        "score": 11.0834
-      },
-      {
-        "rank": 2,
-        "code": "WP 9",
-        "inf_code": "INF-M-VT2",
-        "name": "Special Topics for Master II",
-        "ects": 6,
-        "score": 11.0663
-      },
-      {
-        "rank": 3,
-        "code": "P 2",
-        "inf_code": "INF-Ma-Sem",
-        "name": "Seminar on Special Topics in Computer Science for Master",
-        "ects": 6,
-        "score": 10.9744
-      },
-      {
-        "rank": 4,
-        "code": "WP 4",
-        "inf_code": "INF-DSI",
-        "name": "Declarative Languages I",
-        "ects": 6,
-        "score": 10.2847
-      },
-      {
-        "rank": 5,
         "code": "P 1",
         "inf_code": "INF-PfTI",
         "name": "Practical Course in Advanced Topics in Computer Science",
         "ects": 12,
-        "score": 9.9785
+        "score": 0.015772
+      },
+      {
+        "rank": 2,
+        "code": "P 2",
+        "inf_code": "INF-Ma-Sem",
+        "name": "Seminar on Special Topics in Computer Science for Master",
+        "ects": 6,
+        "score": 0.015629
+      },
+      {
+        "rank": 3,
+        "code": "VP 8",
+        "inf_code": "INF-AP",
+        "name": "Practical Course on Automotive Technologies",
+        "ects": 6,
+        "score": 0.015275
+      },
+      {
+        "rank": 4,
+        "code": "P 3",
+        "inf_code": "INF-MA",
+        "name": "Master Thesis and Examination",
+        "ects": 30,
+        "score": 0.015009
+      },
+      {
+        "rank": 5,
+        "code": "WP 4",
+        "inf_code": "INF-DSI",
+        "name": "Declarative Languages I",
+        "ects": 6,
+        "score": 0.014955
       }
     ],
     "hit_at_5": false
@@ -4102,7 +4102,7 @@
         "inf_code": "INF-DSI",
         "name": "Declarative Languages I",
         "ects": 6,
-        "score": 28.2592
+        "score": 0.016393
       },
       {
         "rank": 2,
@@ -4110,31 +4110,31 @@
         "inf_code": "INF-DSII",
         "name": "Declarative Languages II",
         "ects": 6,
-        "score": 23.5618
+        "score": 0.016129
       },
       {
         "rank": 3,
-        "code": "VP 8",
-        "inf_code": "INF-AP",
-        "name": "Practical Course on Automotive Technologies",
+        "code": "WP 13",
+        "inf_code": "INF-KRR",
+        "name": "Knowledge Representation and Reasoning",
         "ects": 6,
-        "score": 21.9168
+        "score": 0.015289
       },
       {
         "rank": 4,
-        "code": "VT 3",
-        "inf_code": "INF-RA2",
-        "name": "Computer Architecture 2",
+        "code": "WP 14",
+        "inf_code": "INF-DBSII",
+        "name": "Database Systems II",
         "ects": 6,
-        "score": 12.8347
+        "score": 0.015038
       },
       {
         "rank": 5,
-        "code": "WP 11",
-        "inf_code": "INF-CtTs",
-        "name": "Compiler Technique and Type Systems",
+        "code": "WP 9",
+        "inf_code": "INF-M-VT2",
+        "name": "Special Topics for Master II",
         "ects": 6,
-        "score": 9.2529
+        "score": 0.014939
       }
     ],
     "hit_at_5": false
@@ -4154,39 +4154,39 @@
         "inf_code": "INF-AP",
         "name": "Practical Course on Automotive Technologies",
         "ects": 6,
-        "score": 16.3752
+        "score": 0.016009
       },
       {
         "rank": 2,
-        "code": "WP 4",
-        "inf_code": "INF-DSI",
-        "name": "Declarative Languages I",
-        "ects": 6,
-        "score": 12.9341
-      },
-      {
-        "rank": 3,
         "code": "P 1",
         "inf_code": "INF-PfTI",
         "name": "Practical Course in Advanced Topics in Computer Science",
         "ects": 12,
-        "score": 12.894
+        "score": 0.015873
+      },
+      {
+        "rank": 3,
+        "code": "WP 4",
+        "inf_code": "INF-DSI",
+        "name": "Declarative Languages I",
+        "ects": 6,
+        "score": 0.01564
       },
       {
         "rank": 4,
-        "code": "VT 9",
-        "inf_code": "INF-MMOG",
-        "name": "Managing Massive Multiplayer Online Games",
-        "ects": 6,
-        "score": 11.0309
-      },
-      {
-        "rank": 5,
         "code": "VP 2",
         "inf_code": "INF-PCGA",
         "name": "Parallel Computing: Foundations and Applications",
         "ects": 6,
-        "score": 9.9377
+        "score": 0.015045
+      },
+      {
+        "rank": 5,
+        "code": "VT 5",
+        "inf_code": "MINF-MMLLS",
+        "name": "Multimedia Teaching and Learning Systems",
+        "ects": 6,
+        "score": 0.014822
       }
     ],
     "hit_at_5": false
@@ -4203,19 +4203,19 @@
     "top5": [
       {
         "rank": 1,
-        "code": "P 1",
-        "inf_code": "INF-PfTI",
-        "name": "Practical Course in Advanced Topics in Computer Science",
-        "ects": 12,
-        "score": 14.4048
-      },
-      {
-        "rank": 2,
         "code": "VP 5",
         "inf_code": "INF-PITS",
         "name": "Practical Course IT-Security",
         "ects": 12,
-        "score": 13.5052
+        "score": 0.016261
+      },
+      {
+        "rank": 2,
+        "code": "WP 5",
+        "inf_code": "INF-ITS",
+        "name": "IT-Security",
+        "ects": 6,
+        "score": 0.015877
       },
       {
         "rank": 3,
@@ -4223,23 +4223,23 @@
         "inf_code": "INF-RBP",
         "name": "IT Operations Lab",
         "ects": 6,
-        "score": 12.333
+        "score": 0.015873
       },
       {
         "rank": 4,
-        "code": "WP 5",
-        "inf_code": "INF-ITS",
-        "name": "IT-Security",
-        "ects": 6,
-        "score": 12.1175
+        "code": "P 1",
+        "inf_code": "INF-PfTI",
+        "name": "Practical Course in Advanced Topics in Computer Science",
+        "ects": 12,
+        "score": 0.015659
       },
       {
         "rank": 5,
-        "code": "VP 8",
-        "inf_code": "INF-AP",
-        "name": "Practical Course on Automotive Technologies",
+        "code": "VP 6",
+        "inf_code": "INF-MBA",
+        "name": "Practical Course on Innovative Mobile Business Applications",
         "ects": 6,
-        "score": 11.2335
+        "score": 0.014735
       }
     ],
     "hit_at_5": false
@@ -4295,43 +4295,43 @@
     "top5": [
       {
         "rank": 1,
-        "code": "VP 2",
-        "inf_code": "INF-PCGA",
-        "name": "Parallel Computing: Foundations and Applications",
-        "ects": 6,
-        "score": 7.3458
-      },
-      {
-        "rank": 2,
-        "code": "WP 3",
-        "inf_code": "INF-MSE",
-        "name": "Methods of Software Engineering",
-        "ects": 6,
-        "score": 6.9155
-      },
-      {
-        "rank": 3,
         "code": "WP 4",
         "inf_code": "INF-DSI",
         "name": "Declarative Languages I",
         "ects": 6,
-        "score": 6.7324
+        "score": 0.016133
+      },
+      {
+        "rank": 2,
+        "code": "VP 2",
+        "inf_code": "INF-PCGA",
+        "name": "Parallel Computing: Foundations and Applications",
+        "ects": 6,
+        "score": 0.015443
+      },
+      {
+        "rank": 3,
+        "code": "WP 3",
+        "inf_code": "INF-MSE",
+        "name": "Methods of Software Engineering",
+        "ects": 6,
+        "score": 0.015417
       },
       {
         "rank": 4,
-        "code": "P 1",
-        "inf_code": "INF-PfTI",
-        "name": "Practical Course in Advanced Topics in Computer Science",
-        "ects": 12,
-        "score": 6.2433
+        "code": "VT 1",
+        "inf_code": "INF-MK",
+        "name": "Mobile Communication",
+        "ects": 6,
+        "score": 0.015311
       },
       {
         "rank": 5,
-        "code": "WP 13",
-        "inf_code": "INF-KRR",
-        "name": "Knowledge Representation and Reasoning",
+        "code": "WP 10",
+        "inf_code": "INF-AlK",
+        "name": "Algorithmics and Complexity",
         "ects": 6,
-        "score": 6.1068
+        "score": 0.014719
       }
     ],
     "hit_at_5": false
@@ -4348,11 +4348,11 @@
     "top5": [
       {
         "rank": 1,
-        "code": "VP 8",
-        "inf_code": "INF-AP",
-        "name": "Practical Course on Automotive Technologies",
+        "code": "WP 12",
+        "inf_code": "INF-KDDII",
+        "name": "Knowledge Discovery in Databases II",
         "ects": 6,
-        "score": 24.0441
+        "score": 0.016001
       },
       {
         "rank": 2,
@@ -4360,31 +4360,31 @@
         "inf_code": "INF-DBSII",
         "name": "Database Systems II",
         "ects": 6,
-        "score": 18.0684
+        "score": 0.016001
       },
       {
         "rank": 3,
-        "code": "WP 12",
-        "inf_code": "INF-KDDII",
-        "name": "Knowledge Discovery in Databases II",
-        "ects": 6,
-        "score": 16.2229
-      },
-      {
-        "rank": 4,
-        "code": "VT 3",
-        "inf_code": "INF-RA2",
-        "name": "Computer Architecture 2",
-        "ects": 6,
-        "score": 14.9093
-      },
-      {
-        "rank": 5,
         "code": "WP 17",
         "inf_code": "INF-KDDI",
         "name": "Knowledge Discovery in Databases I",
         "ects": 6,
-        "score": 12.9762
+        "score": 0.015889
+      },
+      {
+        "rank": 4,
+        "code": "WP 22",
+        "inf_code": "INF-STMDB",
+        "name": "Spatial, Temporal and Multimedia Databases",
+        "ects": 6,
+        "score": 0.015388
+      },
+      {
+        "rank": 5,
+        "code": "VT 3",
+        "inf_code": "INF-RA2",
+        "name": "Computer Architecture 2",
+        "ects": 6,
+        "score": 0.015275
       }
     ],
     "hit_at_5": false
@@ -4401,43 +4401,43 @@
     "top5": [
       {
         "rank": 1,
-        "code": "VT 2",
-        "inf_code": "INF-SN",
-        "name": "Sensor Networks",
-        "ects": 6,
-        "score": 12.7804
-      },
-      {
-        "rank": 2,
         "code": "P 1",
         "inf_code": "INF-PfTI",
         "name": "Practical Course in Advanced Topics in Computer Science",
         "ects": 12,
-        "score": 12.7548
+        "score": 0.016001
       },
       {
-        "rank": 3,
-        "code": "VT 1",
-        "inf_code": "INF-MK",
-        "name": "Mobile Communication",
-        "ects": 6,
-        "score": 12.2139
-      },
-      {
-        "rank": 4,
-        "code": "VP 1",
-        "inf_code": "INF-PAC",
-        "name": "Practical Course Advanced Computing",
-        "ects": 12,
-        "score": 12.1763
-      },
-      {
-        "rank": 5,
+        "rank": 2,
         "code": "VP 4",
         "inf_code": "INF-PRN",
         "name": "Practical Course Computer Networks",
         "ects": 12,
-        "score": 10.0225
+        "score": 0.015889
+      },
+      {
+        "rank": 3,
+        "code": "VP 1",
+        "inf_code": "INF-PAC",
+        "name": "Practical Course Advanced Computing",
+        "ects": 12,
+        "score": 0.015877
+      },
+      {
+        "rank": 4,
+        "code": "VP 8",
+        "inf_code": "INF-AP",
+        "name": "Practical Course on Automotive Technologies",
+        "ects": 6,
+        "score": 0.015155
+      },
+      {
+        "rank": 5,
+        "code": "VP 2",
+        "inf_code": "INF-PCGA",
+        "name": "Parallel Computing: Foundations and Applications",
+        "ects": 6,
+        "score": 0.015059
       }
     ],
     "hit_at_5": false
@@ -4458,39 +4458,39 @@
         "inf_code": "INF-AP",
         "name": "Practical Course on Automotive Technologies",
         "ects": 6,
-        "score": 15.0902
+        "score": 0.016261
       },
       {
         "rank": 2,
-        "code": "VP 2",
-        "inf_code": "INF-PCGA",
-        "name": "Parallel Computing: Foundations and Applications",
-        "ects": 6,
-        "score": 14.5256
-      },
-      {
-        "rank": 3,
-        "code": "VT 1",
-        "inf_code": "INF-MK",
-        "name": "Mobile Communication",
-        "ects": 6,
-        "score": 10.6819
-      },
-      {
-        "rank": 4,
         "code": "VP 1",
         "inf_code": "INF-PAC",
         "name": "Practical Course Advanced Computing",
         "ects": 12,
-        "score": 10.541
+        "score": 0.016009
+      },
+      {
+        "rank": 3,
+        "code": "VP 2",
+        "inf_code": "INF-PCGA",
+        "name": "Parallel Computing: Foundations and Applications",
+        "ects": 6,
+        "score": 0.01564
+      },
+      {
+        "rank": 4,
+        "code": "P 1",
+        "inf_code": "INF-PfTI",
+        "name": "Practical Course in Advanced Topics in Computer Science",
+        "ects": 12,
+        "score": 0.015268
       },
       {
         "rank": 5,
-        "code": "VT 5",
-        "inf_code": "MINF-MMLLS",
-        "name": "Multimedia Teaching and Learning Systems",
+        "code": "VT 7",
+        "inf_code": "INF-VS",
+        "name": "Virtualized Systems",
         "ects": 6,
-        "score": 10.3141
+        "score": 0.015183
       }
     ],
     "hit_at_5": false
@@ -4507,35 +4507,35 @@
     "top5": [
       {
         "rank": 1,
-        "code": "WP 21",
-        "inf_code": "INF-DSII",
-        "name": "Declarative Languages II",
-        "ects": 6,
-        "score": 15.7963
-      },
-      {
-        "rank": 2,
         "code": "WP 4",
         "inf_code": "INF-DSI",
         "name": "Declarative Languages I",
         "ects": 6,
-        "score": 14.9385
+        "score": 0.016261
+      },
+      {
+        "rank": 2,
+        "code": "WP 21",
+        "inf_code": "INF-DSII",
+        "name": "Declarative Languages II",
+        "ects": 6,
+        "score": 0.016261
       },
       {
         "rank": 3,
-        "code": "VP 8",
-        "inf_code": "INF-AP",
-        "name": "Practical Course on Automotive Technologies",
-        "ects": 6,
-        "score": 14.8332
-      },
-      {
-        "rank": 4,
         "code": "WP 2",
         "inf_code": "INF-LoSp",
         "name": "Logic and Specification",
         "ects": 6,
-        "score": 14.2637
+        "score": 0.015749
+      },
+      {
+        "rank": 4,
+        "code": "WP 13",
+        "inf_code": "INF-KRR",
+        "name": "Knowledge Representation and Reasoning",
+        "ects": 6,
+        "score": 0.015388
       },
       {
         "rank": 5,
@@ -4543,7 +4543,7 @@
         "inf_code": "INF-FTS",
         "name": "Formal Techniques for Software Development",
         "ects": 6,
-        "score": 9.126
+        "score": 0.014835
       }
     ],
     "hit_at_5": false
@@ -4564,7 +4564,7 @@
         "inf_code": "INF-VR",
         "name": "Virtual Reality",
         "ects": 6,
-        "score": 15.4312
+        "score": 0.016393
       },
       {
         "rank": 2,
@@ -4572,7 +4572,7 @@
         "inf_code": "INF-MA",
         "name": "Master Thesis and Examination",
         "ects": 30,
-        "score": 15.306
+        "score": 0.016001
       },
       {
         "rank": 3,
@@ -4580,23 +4580,23 @@
         "inf_code": "INF-AP",
         "name": "Practical Course on Automotive Technologies",
         "ects": 6,
-        "score": 10.8953
+        "score": 0.015749
       },
       {
         "rank": 4,
-        "code": "VT 2",
-        "inf_code": "INF-SN",
-        "name": "Sensor Networks",
-        "ects": 6,
-        "score": 9.1107
-      },
-      {
-        "rank": 5,
         "code": "VT 5",
         "inf_code": "MINF-MMLLS",
         "name": "Multimedia Teaching and Learning Systems",
         "ects": 6,
-        "score": 8.5615
+        "score": 0.015385
+      },
+      {
+        "rank": 5,
+        "code": "VT 7",
+        "inf_code": "INF-VS",
+        "name": "Virtualized Systems",
+        "ects": 6,
+        "score": 0.015207
       }
     ],
     "hit_at_5": false
@@ -4617,23 +4617,23 @@
         "inf_code": "INF-MBA",
         "name": "Practical Course on Innovative Mobile Business Applications",
         "ects": 6,
-        "score": 29.4182
+        "score": 0.016393
       },
       {
         "rank": 2,
-        "code": "P 1",
-        "inf_code": "INF-PfTI",
-        "name": "Practical Course in Advanced Topics in Computer Science",
-        "ects": 12,
-        "score": 21.267
-      },
-      {
-        "rank": 3,
         "code": "WP 16",
         "inf_code": "INF-MVS",
         "name": "Mobile and Distributed Systems",
         "ects": 6,
-        "score": 19.508
+        "score": 0.016001
+      },
+      {
+        "rank": 3,
+        "code": "P 1",
+        "inf_code": "INF-PfTI",
+        "name": "Practical Course in Advanced Topics in Computer Science",
+        "ects": 12,
+        "score": 0.01564
       },
       {
         "rank": 4,
@@ -4641,7 +4641,7 @@
         "inf_code": "INF-AP",
         "name": "Practical Course on Automotive Technologies",
         "ects": 6,
-        "score": 18.2132
+        "score": 0.015625
       },
       {
         "rank": 5,
@@ -4649,7 +4649,7 @@
         "inf_code": "INF-MK",
         "name": "Mobile Communication",
         "ects": 6,
-        "score": 16.3658
+        "score": 0.015155
       }
     ],
     "hit_at_5": false
@@ -4671,39 +4671,39 @@
         "inf_code": "INF-EGC",
         "name": "Introduction to Grid-Computing",
         "ects": 6,
-        "score": 18.0125
+        "score": 0.016393
       },
       {
         "rank": 2,
-        "code": "VP 1",
-        "inf_code": "INF-PAC",
-        "name": "Practical Course Advanced Computing",
-        "ects": 12,
-        "score": 14.8681
-      },
-      {
-        "rank": 3,
-        "code": "VP 8",
-        "inf_code": "INF-AP",
-        "name": "Practical Course on Automotive Technologies",
-        "ects": 6,
-        "score": 13.6236
-      },
-      {
-        "rank": 4,
         "code": "VP 3",
         "inf_code": "INF-RBP",
         "name": "IT Operations Lab",
         "ects": 6,
-        "score": 12.368
+        "score": 0.015625
+      },
+      {
+        "rank": 3,
+        "code": "VP 1",
+        "inf_code": "INF-PAC",
+        "name": "Practical Course Advanced Computing",
+        "ects": 12,
+        "score": 0.015207
+      },
+      {
+        "rank": 4,
+        "code": "WP 5",
+        "inf_code": "INF-ITS",
+        "name": "IT-Security",
+        "ects": 6,
+        "score": 0.015183
       },
       {
         "rank": 5,
-        "code": "VP 6",
-        "inf_code": "INF-MBA",
-        "name": "Practical Course on Innovative Mobile Business Applications",
+        "code": "WP 18",
+        "inf_code": "INF-ITM",
+        "name": "IT-Management",
         "ects": 6,
-        "score": 12.0744
+        "score": 0.015107
       }
     ],
     "hit_at_5": false
@@ -4728,39 +4728,39 @@
         "inf_code": "INF-AP",
         "name": "Practical Course on Automotive Technologies",
         "ects": 6,
-        "score": 26.8015
+        "score": 0.016393
       },
       {
         "rank": 2,
-        "code": "VT 10",
-        "inf_code": "INF-HC",
-        "name": "Human Computation",
-        "ects": 6,
-        "score": 19.9329
-      },
-      {
-        "rank": 3,
-        "code": "VP 6",
-        "inf_code": "INF-MBA",
-        "name": "Practical Course on Innovative Mobile Business Applications",
-        "ects": 6,
-        "score": 19.3836
-      },
-      {
-        "rank": 4,
-        "code": "WP 22",
-        "inf_code": "INF-STMDB",
-        "name": "Spatial, Temporal and Multimedia Databases",
-        "ects": 6,
-        "score": 18.6502
-      },
-      {
-        "rank": 5,
         "code": "WP 8",
         "inf_code": "INF-M-VT1",
         "name": "Special Topics for Master I",
         "ects": 6,
-        "score": 18.3455
+        "score": 0.015505
+      },
+      {
+        "rank": 3,
+        "code": "VT 6",
+        "inf_code": "INF-VR",
+        "name": "Virtual Reality",
+        "ects": 6,
+        "score": 0.015207
+      },
+      {
+        "rank": 4,
+        "code": "P 1",
+        "inf_code": "INF-PfTI",
+        "name": "Practical Course in Advanced Topics in Computer Science",
+        "ects": 12,
+        "score": 0.015155
+      },
+      {
+        "rank": 5,
+        "code": "VP 6",
+        "inf_code": "INF-MBA",
+        "name": "Practical Course on Innovative Mobile Business Applications",
+        "ects": 6,
+        "score": 0.015079
       }
     ],
     "hit_at_5": false
@@ -4778,11 +4778,11 @@
     "top5": [
       {
         "rank": 1,
-        "code": "VP 8",
-        "inf_code": "INF-AP",
-        "name": "Practical Course on Automotive Technologies",
+        "code": "WP 14",
+        "inf_code": "INF-DBSII",
+        "name": "Database Systems II",
         "ects": 6,
-        "score": 20.5985
+        "score": 0.016009
       },
       {
         "rank": 2,
@@ -4790,31 +4790,31 @@
         "inf_code": "INF-STMDB",
         "name": "Spatial, Temporal and Multimedia Databases",
         "ects": 6,
-        "score": 14.1915
+        "score": 0.015877
       },
       {
         "rank": 3,
+        "code": "VP 8",
+        "inf_code": "INF-AP",
+        "name": "Practical Course on Automotive Technologies",
+        "ects": 6,
+        "score": 0.01534
+      },
+      {
+        "rank": 4,
+        "code": "WP 12",
+        "inf_code": "INF-KDDII",
+        "name": "Knowledge Discovery in Databases II",
+        "ects": 6,
+        "score": 0.015311
+      },
+      {
+        "rank": 5,
         "code": "WP 9",
         "inf_code": "INF-M-VT2",
         "name": "Special Topics for Master II",
         "ects": 6,
-        "score": 12.9897
-      },
-      {
-        "rank": 4,
-        "code": "WP 14",
-        "inf_code": "INF-DBSII",
-        "name": "Database Systems II",
-        "ects": 6,
-        "score": 12.8681
-      },
-      {
-        "rank": 5,
-        "code": "VP 6",
-        "inf_code": "INF-MBA",
-        "name": "Practical Course on Innovative Mobile Business Applications",
-        "ects": 6,
-        "score": 11.2501
+        "score": 0.014603
       }
     ],
     "hit_at_5": false
@@ -4836,39 +4836,39 @@
         "inf_code": "INF-DSI",
         "name": "Declarative Languages I",
         "ects": 6,
-        "score": 8.1933
+        "score": 0.016393
       },
       {
         "rank": 2,
-        "code": "WP 22",
-        "inf_code": "INF-STMDB",
-        "name": "Spatial, Temporal and Multimedia Databases",
-        "ects": 6,
-        "score": 6.1294
-      },
-      {
-        "rank": 3,
         "code": "VP 8",
         "inf_code": "INF-AP",
         "name": "Practical Course on Automotive Technologies",
         "ects": 6,
-        "score": 5.5274
+        "score": 0.015629
+      },
+      {
+        "rank": 3,
+        "code": "WP 21",
+        "inf_code": "INF-DSII",
+        "name": "Declarative Languages II",
+        "ects": 6,
+        "score": 0.015311
       },
       {
         "rank": 4,
-        "code": "WP 9",
-        "inf_code": "INF-M-VT2",
-        "name": "Special Topics for Master II",
+        "code": "WP 2",
+        "inf_code": "INF-LoSp",
+        "name": "Logic and Specification",
         "ects": 6,
-        "score": 5.0175
+        "score": 0.015275
       },
       {
         "rank": 5,
-        "code": "WP 8",
-        "inf_code": "INF-M-VT1",
-        "name": "Special Topics for Master I",
+        "code": "WP 10",
+        "inf_code": "INF-AlK",
+        "name": "Algorithmics and Complexity",
         "ects": 6,
-        "score": 5.0061
+        "score": 0.015038
       }
     ],
     "hit_at_5": false
@@ -4889,7 +4889,7 @@
         "inf_code": "INF-MMOG",
         "name": "Managing Massive Multiplayer Online Games",
         "ects": 6,
-        "score": 34.304
+        "score": 0.016393
       },
       {
         "rank": 2,
@@ -4897,7 +4897,7 @@
         "inf_code": "INF-HC",
         "name": "Human Computation",
         "ects": 6,
-        "score": 17.7891
+        "score": 0.016129
       },
       {
         "rank": 3,
@@ -4905,15 +4905,15 @@
         "inf_code": "MINF-MMLLS",
         "name": "Multimedia Teaching and Learning Systems",
         "ects": 6,
-        "score": 15.0389
+        "score": 0.015629
       },
       {
         "rank": 4,
-        "code": "VT 6",
-        "inf_code": "INF-VR",
-        "name": "Virtual Reality",
+        "code": "WP 12",
+        "inf_code": "INF-KDDII",
+        "name": "Knowledge Discovery in Databases II",
         "ects": 6,
-        "score": 12.0386
+        "score": 0.015059
       },
       {
         "rank": 5,
@@ -4921,7 +4921,7 @@
         "inf_code": "INF-ITM",
         "name": "IT-Management",
         "ects": 6,
-        "score": 11.5665
+        "score": 0.014939
       }
     ],
     "hit_at_5": false
@@ -4942,39 +4942,39 @@
         "inf_code": "INF-STMDB",
         "name": "Spatial, Temporal and Multimedia Databases",
         "ects": 6,
-        "score": 41.727
+        "score": 0.016393
       },
       {
         "rank": 2,
-        "code": "VP 8",
-        "inf_code": "INF-AP",
-        "name": "Practical Course on Automotive Technologies",
-        "ects": 6,
-        "score": 28.1174
-      },
-      {
-        "rank": 3,
         "code": "WP 14",
         "inf_code": "INF-DBSII",
         "name": "Database Systems II",
         "ects": 6,
-        "score": 24.2237
+        "score": 0.016001
       },
       {
-        "rank": 4,
+        "rank": 3,
         "code": "VT 9",
         "inf_code": "INF-MMOG",
         "name": "Managing Massive Multiplayer Online Games",
         "ects": 6,
-        "score": 18.9358
+        "score": 0.015625
+      },
+      {
+        "rank": 4,
+        "code": "WP 12",
+        "inf_code": "INF-KDDII",
+        "name": "Knowledge Discovery in Databases II",
+        "ects": 6,
+        "score": 0.015289
       },
       {
         "rank": 5,
-        "code": "VT 5",
-        "inf_code": "MINF-MMLLS",
-        "name": "Multimedia Teaching and Learning Systems",
+        "code": "WP 17",
+        "inf_code": "INF-KDDI",
+        "name": "Knowledge Discovery in Databases I",
         "ects": 6,
-        "score": 16.6943
+        "score": 0.014939
       }
     ],
     "hit_at_5": false
@@ -4991,43 +4991,43 @@
     "top5": [
       {
         "rank": 1,
-        "code": "VT 4",
-        "inf_code": "INF-IPIT",
-        "name": "Intellectual Property and Information Technology",
-        "ects": 6,
-        "score": 25.5567
-      },
-      {
-        "rank": 2,
         "code": "VT 5",
         "inf_code": "MINF-MMLLS",
         "name": "Multimedia Teaching and Learning Systems",
         "ects": 6,
-        "score": 18.5983
+        "score": 0.016261
+      },
+      {
+        "rank": 2,
+        "code": "VT 4",
+        "inf_code": "INF-IPIT",
+        "name": "Intellectual Property and Information Technology",
+        "ects": 6,
+        "score": 0.016261
       },
       {
         "rank": 3,
-        "code": "VP 3",
-        "inf_code": "INF-RBP",
-        "name": "IT Operations Lab",
-        "ects": 6,
-        "score": 10.0598
-      },
-      {
-        "rank": 4,
-        "code": "VT 10",
-        "inf_code": "INF-HC",
-        "name": "Human Computation",
-        "ects": 6,
-        "score": 9.6245
-      },
-      {
-        "rank": 5,
         "code": "WP 22",
         "inf_code": "INF-STMDB",
         "name": "Spatial, Temporal and Multimedia Databases",
         "ects": 6,
-        "score": 9.6196
+        "score": 0.015505
+      },
+      {
+        "rank": 4,
+        "code": "WP 14",
+        "inf_code": "INF-DBSII",
+        "name": "Database Systems II",
+        "ects": 6,
+        "score": 0.014822
+      },
+      {
+        "rank": 5,
+        "code": "WP 8",
+        "inf_code": "INF-M-VT1",
+        "name": "Special Topics for Master I",
+        "ects": 6,
+        "score": 0.014606
       }
     ],
     "hit_at_5": false
@@ -5041,46 +5041,46 @@
     "top5": [
       {
         "rank": 1,
+        "code": "P 3",
+        "inf_code": "INF-MA",
+        "name": "Master Thesis and Examination",
+        "ects": 30,
+        "score": 0.015659
+      },
+      {
+        "rank": 2,
         "code": "P 1",
         "inf_code": "INF-PfTI",
         "name": "Practical Course in Advanced Topics in Computer Science",
         "ects": 12,
-        "score": 12.6497
+        "score": 0.015659
       },
       {
-        "rank": 2,
+        "rank": 3,
         "code": "WP 8",
         "inf_code": "INF-M-VT1",
         "name": "Special Topics for Master I",
         "ects": 6,
-        "score": 11.3498
+        "score": 0.015417
       },
       {
-        "rank": 3,
+        "rank": 4,
         "code": "WP 9",
         "inf_code": "INF-M-VT2",
         "name": "Special Topics for Master II",
         "ects": 6,
-        "score": 11.3251
-      },
-      {
-        "rank": 4,
-        "code": "VT 6",
-        "inf_code": "INF-VR",
-        "name": "Virtual Reality",
-        "ects": 6,
-        "score": 11.3165
+        "score": 0.015388
       },
       {
         "rank": 5,
-        "code": "VT 10",
-        "inf_code": "INF-HC",
-        "name": "Human Computation",
+        "code": "VT 4",
+        "inf_code": "INF-IPIT",
+        "name": "Intellectual Property and Information Technology",
         "ects": 6,
-        "score": 8.8729
+        "score": 0.014391
       }
     ],
-    "hit_at_5": false
+    "hit_at_5": true
   },
   {
     "query_id": "q0098",
@@ -5091,43 +5091,43 @@
     "top5": [
       {
         "rank": 1,
-        "code": "VT 8",
-        "inf_code": "INF-CG",
-        "name": "Computational Geometry and Locational Reasoning",
-        "ects": 6,
-        "score": 13.6229
-      },
-      {
-        "rank": 2,
-        "code": "WP 8",
-        "inf_code": "INF-M-VT1",
-        "name": "Special Topics for Master I",
-        "ects": 6,
-        "score": 13.0525
-      },
-      {
-        "rank": 3,
-        "code": "VT 3",
-        "inf_code": "INF-RA2",
-        "name": "Computer Architecture 2",
-        "ects": 6,
-        "score": 12.5527
-      },
-      {
-        "rank": 4,
         "code": "WP 5",
         "inf_code": "INF-ITS",
         "name": "IT-Security",
         "ects": 6,
-        "score": 11.7845
+        "score": 0.016009
+      },
+      {
+        "rank": 2,
+        "code": "VT 3",
+        "inf_code": "INF-RA2",
+        "name": "Computer Architecture 2",
+        "ects": 6,
+        "score": 0.015873
+      },
+      {
+        "rank": 3,
+        "code": "VP 5",
+        "inf_code": "INF-PITS",
+        "name": "Practical Course IT-Security",
+        "ects": 12,
+        "score": 0.015207
+      },
+      {
+        "rank": 4,
+        "code": "P 1",
+        "inf_code": "INF-PfTI",
+        "name": "Practical Course in Advanced Topics in Computer Science",
+        "ects": 12,
+        "score": 0.014407
       },
       {
         "rank": 5,
-        "code": "WP 4",
-        "inf_code": "INF-DSI",
-        "name": "Declarative Languages I",
+        "code": "VT 4",
+        "inf_code": "INF-IPIT",
+        "name": "Intellectual Property and Information Technology",
         "ects": 6,
-        "score": 11.7132
+        "score": 0.014289
       }
     ],
     "hit_at_5": true
@@ -5141,19 +5141,19 @@
     "top5": [
       {
         "rank": 1,
-        "code": "VP 8",
-        "inf_code": "INF-AP",
-        "name": "Practical Course on Automotive Technologies",
-        "ects": 6,
-        "score": 17.867
-      },
-      {
-        "rank": 2,
         "code": "WP 11",
         "inf_code": "INF-CtTs",
         "name": "Compiler Technique and Type Systems",
         "ects": 6,
-        "score": 16.9772
+        "score": 0.016261
+      },
+      {
+        "rank": 2,
+        "code": "VT 3",
+        "inf_code": "INF-RA2",
+        "name": "Computer Architecture 2",
+        "ects": 6,
+        "score": 0.015385
       },
       {
         "rank": 3,
@@ -5161,23 +5161,23 @@
         "inf_code": "INF-DSI",
         "name": "Declarative Languages I",
         "ects": 6,
-        "score": 9.7922
+        "score": 0.014979
       },
       {
         "rank": 4,
+        "code": "VP 8",
+        "inf_code": "INF-AP",
+        "name": "Practical Course on Automotive Technologies",
+        "ects": 6,
+        "score": 0.014607
+      },
+      {
+        "rank": 5,
         "code": "VT 10",
         "inf_code": "INF-HC",
         "name": "Human Computation",
         "ects": 6,
-        "score": 9.5219
-      },
-      {
-        "rank": 5,
-        "code": "VT 3",
-        "inf_code": "INF-RA2",
-        "name": "Computer Architecture 2",
-        "ects": 6,
-        "score": 9.2175
+        "score": 0.014306
       }
     ],
     "hit_at_5": true
@@ -5191,11 +5191,11 @@
     "top5": [
       {
         "rank": 1,
-        "code": "VP 8",
-        "inf_code": "INF-AP",
-        "name": "Practical Course on Automotive Technologies",
+        "code": "VT 5",
+        "inf_code": "MINF-MMLLS",
+        "name": "Multimedia Teaching and Learning Systems",
         "ects": 6,
-        "score": 19.7833
+        "score": 0.015873
       },
       {
         "rank": 2,
@@ -5203,34 +5203,34 @@
         "inf_code": "INF-DSI",
         "name": "Declarative Languages I",
         "ects": 6,
-        "score": 15.2291
+        "score": 0.015757
       },
       {
         "rank": 3,
-        "code": "VT 5",
-        "inf_code": "MINF-MMLLS",
-        "name": "Multimedia Teaching and Learning Systems",
+        "code": "WP 1",
+        "inf_code": "INF-WAL",
+        "name": "Scientific Working and Teaching",
         "ects": 6,
-        "score": 14.2893
+        "score": 0.01555
       },
       {
         "rank": 4,
-        "code": "VT 3",
-        "inf_code": "INF-RA2",
-        "name": "Computer Architecture 2",
+        "code": "P 2",
+        "inf_code": "INF-Ma-Sem",
+        "name": "Seminar on Special Topics in Computer Science for Master",
         "ects": 6,
-        "score": 14.1815
+        "score": 0.015059
       },
       {
         "rank": 5,
-        "code": "VP 6",
-        "inf_code": "INF-MBA",
-        "name": "Practical Course on Innovative Mobile Business Applications",
+        "code": "VT 10",
+        "inf_code": "INF-HC",
+        "name": "Human Computation",
         "ects": 6,
-        "score": 14.1701
+        "score": 0.014925
       }
     ],
-    "hit_at_5": false
+    "hit_at_5": true
   },
   {
     "query_id": "q0101",
@@ -5241,11 +5241,11 @@
     "top5": [
       {
         "rank": 1,
-        "code": "VP 8",
-        "inf_code": "INF-AP",
-        "name": "Practical Course on Automotive Technologies",
+        "code": "VT 5",
+        "inf_code": "MINF-MMLLS",
+        "name": "Multimedia Teaching and Learning Systems",
         "ects": 6,
-        "score": 19.7833
+        "score": 0.015873
       },
       {
         "rank": 2,
@@ -5253,34 +5253,34 @@
         "inf_code": "INF-DSI",
         "name": "Declarative Languages I",
         "ects": 6,
-        "score": 15.2291
+        "score": 0.015757
       },
       {
         "rank": 3,
-        "code": "VT 5",
-        "inf_code": "MINF-MMLLS",
-        "name": "Multimedia Teaching and Learning Systems",
+        "code": "WP 1",
+        "inf_code": "INF-WAL",
+        "name": "Scientific Working and Teaching",
         "ects": 6,
-        "score": 14.2893
+        "score": 0.01555
       },
       {
         "rank": 4,
-        "code": "VT 3",
-        "inf_code": "INF-RA2",
-        "name": "Computer Architecture 2",
+        "code": "P 2",
+        "inf_code": "INF-Ma-Sem",
+        "name": "Seminar on Special Topics in Computer Science for Master",
         "ects": 6,
-        "score": 14.1815
+        "score": 0.015059
       },
       {
         "rank": 5,
-        "code": "VP 6",
-        "inf_code": "INF-MBA",
-        "name": "Practical Course on Innovative Mobile Business Applications",
+        "code": "VT 10",
+        "inf_code": "INF-HC",
+        "name": "Human Computation",
         "ects": 6,
-        "score": 14.1701
+        "score": 0.014925
       }
     ],
-    "hit_at_5": false
+    "hit_at_5": true
   },
   {
     "query_id": "q0102",
@@ -5295,23 +5295,23 @@
         "inf_code": "INF-IPIT",
         "name": "Intellectual Property and Information Technology",
         "ects": 6,
-        "score": 23.5926
+        "score": 0.016393
       },
       {
         "rank": 2,
-        "code": "WP 4",
-        "inf_code": "INF-DSI",
-        "name": "Declarative Languages I",
-        "ects": 6,
-        "score": 20.8002
-      },
-      {
-        "rank": 3,
         "code": "VP 8",
         "inf_code": "INF-AP",
         "name": "Practical Course on Automotive Technologies",
         "ects": 6,
-        "score": 20.256
+        "score": 0.015512
+      },
+      {
+        "rank": 3,
+        "code": "WP 13",
+        "inf_code": "INF-KRR",
+        "name": "Knowledge Representation and Reasoning",
+        "ects": 6,
+        "score": 0.015311
       },
       {
         "rank": 4,
@@ -5319,15 +5319,15 @@
         "inf_code": "INF-PfTI",
         "name": "Practical Course in Advanced Topics in Computer Science",
         "ects": 12,
-        "score": 17.6552
+        "score": 0.014757
       },
       {
         "rank": 5,
-        "code": "VT 5",
-        "inf_code": "MINF-MMLLS",
-        "name": "Multimedia Teaching and Learning Systems",
+        "code": "VT 10",
+        "inf_code": "INF-HC",
+        "name": "Human Computation",
         "ects": 6,
-        "score": 17.0911
+        "score": 0.014191
       }
     ],
     "hit_at_5": true
@@ -5341,35 +5341,35 @@
     "top5": [
       {
         "rank": 1,
-        "code": "WP 16",
-        "inf_code": "INF-MVS",
-        "name": "Mobile and Distributed Systems",
-        "ects": 6,
-        "score": 15.6504
-      },
-      {
-        "rank": 2,
         "code": "VP 7",
         "inf_code": "INF-IOS",
         "name": "Practical Course on iOS Development",
         "ects": 6,
-        "score": 15.3438
+        "score": 0.016261
       },
       {
-        "rank": 3,
+        "rank": 2,
         "code": "VP 6",
         "inf_code": "INF-MBA",
         "name": "Practical Course on Innovative Mobile Business Applications",
         "ects": 6,
-        "score": 13.9278
+        "score": 0.016001
+      },
+      {
+        "rank": 3,
+        "code": "WP 16",
+        "inf_code": "INF-MVS",
+        "name": "Mobile and Distributed Systems",
+        "ects": 6,
+        "score": 0.01534
       },
       {
         "rank": 4,
-        "code": "WP 4",
-        "inf_code": "INF-DSI",
-        "name": "Declarative Languages I",
+        "code": "VP 8",
+        "inf_code": "INF-AP",
+        "name": "Practical Course on Automotive Technologies",
         "ects": 6,
-        "score": 12.3812
+        "score": 0.015275
       },
       {
         "rank": 5,
@@ -5377,7 +5377,7 @@
         "inf_code": "INF-PCGA",
         "name": "Parallel Computing: Foundations and Applications",
         "ects": 6,
-        "score": 12.3328
+        "score": 0.015268
       }
     ],
     "hit_at_5": true
@@ -5395,7 +5395,7 @@
         "inf_code": "INF-KDDI",
         "name": "Knowledge Discovery in Databases I",
         "ects": 6,
-        "score": 11.7384
+        "score": 0.016393
       },
       {
         "rank": 2,
@@ -5403,31 +5403,31 @@
         "inf_code": "INF-KDDII",
         "name": "Knowledge Discovery in Databases II",
         "ects": 6,
-        "score": 10.246
+        "score": 0.016129
       },
       {
         "rank": 3,
-        "code": "WP 4",
-        "inf_code": "INF-DSI",
-        "name": "Declarative Languages I",
+        "code": "WP 13",
+        "inf_code": "INF-KRR",
+        "name": "Knowledge Representation and Reasoning",
         "ects": 6,
-        "score": 9.9198
+        "score": 0.014979
       },
       {
         "rank": 4,
-        "code": "VP 8",
-        "inf_code": "INF-AP",
-        "name": "Practical Course on Automotive Technologies",
+        "code": "WP 22",
+        "inf_code": "INF-STMDB",
+        "name": "Spatial, Temporal and Multimedia Databases",
         "ects": 6,
-        "score": 9.4011
+        "score": 0.014929
       },
       {
         "rank": 5,
-        "code": "VP 6",
-        "inf_code": "INF-MBA",
-        "name": "Practical Course on Innovative Mobile Business Applications",
+        "code": "VT 5",
+        "inf_code": "MINF-MMLLS",
+        "name": "Multimedia Teaching and Learning Systems",
         "ects": 6,
-        "score": 8.4868
+        "score": 0.014271
       }
     ],
     "hit_at_5": true
@@ -5445,39 +5445,39 @@
         "inf_code": "INF-DBSII",
         "name": "Database Systems II",
         "ects": 6,
-        "score": 30.0147
+        "score": 0.016261
       },
       {
         "rank": 2,
-        "code": "WP 4",
-        "inf_code": "INF-DSI",
-        "name": "Declarative Languages I",
-        "ects": 6,
-        "score": 17.6313
-      },
-      {
-        "rank": 3,
         "code": "VT 9",
         "inf_code": "INF-MMOG",
         "name": "Managing Massive Multiplayer Online Games",
         "ects": 6,
-        "score": 13.451
+        "score": 0.015749
+      },
+      {
+        "rank": 3,
+        "code": "VP 3",
+        "inf_code": "INF-RBP",
+        "name": "IT Operations Lab",
+        "ects": 6,
+        "score": 0.015155
       },
       {
         "rank": 4,
-        "code": "VT 3",
-        "inf_code": "INF-RA2",
-        "name": "Computer Architecture 2",
-        "ects": 6,
-        "score": 12.5487
-      },
-      {
-        "rank": 5,
         "code": "WP 22",
         "inf_code": "INF-STMDB",
         "name": "Spatial, Temporal and Multimedia Databases",
         "ects": 6,
-        "score": 10.4228
+        "score": 0.014637
+      },
+      {
+        "rank": 5,
+        "code": "VT 3",
+        "inf_code": "INF-RA2",
+        "name": "Computer Architecture 2",
+        "ects": 6,
+        "score": 0.014569
       }
     ],
     "hit_at_5": true
@@ -5495,15 +5495,15 @@
         "inf_code": "INF-IPIT",
         "name": "Intellectual Property and Information Technology",
         "ects": 6,
-        "score": 30.3365
+        "score": 0.016393
       },
       {
         "rank": 2,
-        "code": "VT 5",
-        "inf_code": "MINF-MMLLS",
-        "name": "Multimedia Teaching and Learning Systems",
+        "code": "P 2",
+        "inf_code": "INF-Ma-Sem",
+        "name": "Seminar on Special Topics in Computer Science for Master",
         "ects": 6,
-        "score": 11.5948
+        "score": 0.015757
       },
       {
         "rank": 3,
@@ -5511,23 +5511,23 @@
         "inf_code": "INF-HC",
         "name": "Human Computation",
         "ects": 6,
-        "score": 10.7509
+        "score": 0.015289
       },
       {
         "rank": 4,
-        "code": "VP 7",
-        "inf_code": "INF-IOS",
-        "name": "Practical Course on iOS Development",
+        "code": "VT 5",
+        "inf_code": "MINF-MMLLS",
+        "name": "Multimedia Teaching and Learning Systems",
         "ects": 6,
-        "score": 8.2599
+        "score": 0.015107
       },
       {
         "rank": 5,
-        "code": "P 2",
-        "inf_code": "INF-Ma-Sem",
-        "name": "Seminar on Special Topics in Computer Science for Master",
+        "code": "VP 8",
+        "inf_code": "INF-AP",
+        "name": "Practical Course on Automotive Technologies",
         "ects": 6,
-        "score": 8.1431
+        "score": 0.014822
       }
     ],
     "hit_at_5": true
@@ -5541,43 +5541,43 @@
     "top5": [
       {
         "rank": 1,
-        "code": "WP 6",
-        "inf_code": "INF-EGC",
-        "name": "Introduction to Grid-Computing",
-        "ects": 6,
-        "score": 15.0405
-      },
-      {
-        "rank": 2,
-        "code": "WP 4",
-        "inf_code": "INF-DSI",
-        "name": "Declarative Languages I",
-        "ects": 6,
-        "score": 14.0391
-      },
-      {
-        "rank": 3,
         "code": "WP 18",
         "inf_code": "INF-ITM",
         "name": "IT-Management",
         "ects": 6,
-        "score": 12.232
+        "score": 0.016133
+      },
+      {
+        "rank": 2,
+        "code": "WP 6",
+        "inf_code": "INF-EGC",
+        "name": "Introduction to Grid-Computing",
+        "ects": 6,
+        "score": 0.016009
+      },
+      {
+        "rank": 3,
+        "code": "VP 3",
+        "inf_code": "INF-RBP",
+        "name": "IT Operations Lab",
+        "ects": 6,
+        "score": 0.01564
       },
       {
         "rank": 4,
-        "code": "VP 6",
-        "inf_code": "INF-MBA",
-        "name": "Practical Course on Innovative Mobile Business Applications",
-        "ects": 6,
-        "score": 10.4807
-      },
-      {
-        "rank": 5,
         "code": "VP 8",
         "inf_code": "INF-AP",
         "name": "Practical Course on Automotive Technologies",
         "ects": 6,
-        "score": 8.9624
+        "score": 0.014835
+      },
+      {
+        "rank": 5,
+        "code": "WP 17",
+        "inf_code": "INF-KDDI",
+        "name": "Knowledge Discovery in Databases I",
+        "ects": 6,
+        "score": 0.014709
       }
     ],
     "hit_at_5": true
@@ -5595,39 +5595,39 @@
         "inf_code": "INF-HC",
         "name": "Human Computation",
         "ects": 6,
-        "score": 29.0592
+        "score": 0.016393
       },
       {
         "rank": 2,
-        "code": "P 3",
-        "inf_code": "INF-MA",
-        "name": "Master Thesis and Examination",
-        "ects": 30,
-        "score": 12.8324
-      },
-      {
-        "rank": 3,
         "code": "VP 2",
         "inf_code": "INF-PCGA",
         "name": "Parallel Computing: Foundations and Applications",
         "ects": 6,
-        "score": 9.5892
+        "score": 0.015749
+      },
+      {
+        "rank": 3,
+        "code": "WP 10",
+        "inf_code": "INF-AlK",
+        "name": "Algorithmics and Complexity",
+        "ects": 6,
+        "score": 0.015527
       },
       {
         "rank": 4,
-        "code": "P 1",
-        "inf_code": "INF-PfTI",
-        "name": "Practical Course in Advanced Topics in Computer Science",
-        "ects": 12,
-        "score": 9.4645
+        "code": "VT 8",
+        "inf_code": "INF-CG",
+        "name": "Computational Geometry and Locational Reasoning",
+        "ects": 6,
+        "score": 0.014929
       },
       {
         "rank": 5,
-        "code": "WP 4",
-        "inf_code": "INF-DSI",
-        "name": "Declarative Languages I",
+        "code": "WP 6",
+        "inf_code": "INF-EGC",
+        "name": "Introduction to Grid-Computing",
         "ects": 6,
-        "score": 8.7374
+        "score": 0.014822
       }
     ],
     "hit_at_5": true
@@ -5645,39 +5645,39 @@
         "inf_code": "INF-KRR",
         "name": "Knowledge Representation and Reasoning",
         "ects": 6,
-        "score": 26.722
+        "score": 0.016393
       },
       {
         "rank": 2,
-        "code": "P 1",
-        "inf_code": "INF-PfTI",
-        "name": "Practical Course in Advanced Topics in Computer Science",
-        "ects": 12,
-        "score": 9.436
-      },
-      {
-        "rank": 3,
         "code": "WP 2",
         "inf_code": "INF-LoSp",
         "name": "Logic and Specification",
         "ects": 6,
-        "score": 9.3788
+        "score": 0.016001
       },
       {
-        "rank": 4,
+        "rank": 3,
         "code": "VT 8",
         "inf_code": "INF-CG",
         "name": "Computational Geometry and Locational Reasoning",
         "ects": 6,
-        "score": 8.9766
+        "score": 0.014662
+      },
+      {
+        "rank": 4,
+        "code": "WP 16",
+        "inf_code": "INF-MVS",
+        "name": "Mobile and Distributed Systems",
+        "ects": 6,
+        "score": 0.014389
       },
       {
         "rank": 5,
-        "code": "VP 8",
-        "inf_code": "INF-AP",
-        "name": "Practical Course on Automotive Technologies",
+        "code": "WP 6",
+        "inf_code": "INF-EGC",
+        "name": "Introduction to Grid-Computing",
         "ects": 6,
-        "score": 8.8175
+        "score": 0.014271
       }
     ],
     "hit_at_5": true
@@ -5695,39 +5695,39 @@
         "inf_code": "INF-AP",
         "name": "Practical Course on Automotive Technologies",
         "ects": 6,
-        "score": 13.6423
+        "score": 0.016133
       },
       {
         "rank": 2,
-        "code": "VP 2",
-        "inf_code": "INF-PCGA",
-        "name": "Parallel Computing: Foundations and Applications",
-        "ects": 6,
-        "score": 12.7893
-      },
-      {
-        "rank": 3,
-        "code": "WP 9",
-        "inf_code": "INF-M-VT2",
-        "name": "Special Topics for Master II",
-        "ects": 6,
-        "score": 10.7006
-      },
-      {
-        "rank": 4,
-        "code": "VT 8",
-        "inf_code": "INF-CG",
-        "name": "Computational Geometry and Locational Reasoning",
-        "ects": 6,
-        "score": 9.1799
-      },
-      {
-        "rank": 5,
         "code": "VT 5",
         "inf_code": "MINF-MMLLS",
         "name": "Multimedia Teaching and Learning Systems",
         "ects": 6,
-        "score": 8.4174
+        "score": 0.015505
+      },
+      {
+        "rank": 3,
+        "code": "VP 2",
+        "inf_code": "INF-PCGA",
+        "name": "Parallel Computing: Foundations and Applications",
+        "ects": 6,
+        "score": 0.015417
+      },
+      {
+        "rank": 4,
+        "code": "WP 9",
+        "inf_code": "INF-M-VT2",
+        "name": "Special Topics for Master II",
+        "ects": 6,
+        "score": 0.015079
+      },
+      {
+        "rank": 5,
+        "code": "VT 8",
+        "inf_code": "INF-CG",
+        "name": "Computational Geometry and Locational Reasoning",
+        "ects": 6,
+        "score": 0.014757
       }
     ]
   },
@@ -5743,43 +5743,43 @@
     "top5": [
       {
         "rank": 1,
-        "code": "VT 3",
-        "inf_code": "INF-RA2",
-        "name": "Computer Architecture 2",
-        "ects": 6,
-        "score": 8.8922
-      },
-      {
-        "rank": 2,
-        "code": "VT 10",
-        "inf_code": "INF-HC",
-        "name": "Human Computation",
-        "ects": 6,
-        "score": 8.4575
-      },
-      {
-        "rank": 3,
         "code": "VT 5",
         "inf_code": "MINF-MMLLS",
         "name": "Multimedia Teaching and Learning Systems",
         "ects": 6,
-        "score": 8.082
+        "score": 0.015749
+      },
+      {
+        "rank": 2,
+        "code": "WP 6",
+        "inf_code": "INF-EGC",
+        "name": "Introduction to Grid-Computing",
+        "ects": 6,
+        "score": 0.015268
+      },
+      {
+        "rank": 3,
+        "code": "WP 8",
+        "inf_code": "INF-M-VT1",
+        "name": "Special Topics for Master I",
+        "ects": 6,
+        "score": 0.014929
       },
       {
         "rank": 4,
-        "code": "WP 15",
-        "inf_code": "INF-FTS",
-        "name": "Formal Techniques for Software Development",
+        "code": "WP 3",
+        "inf_code": "INF-MSE",
+        "name": "Methods of Software Engineering",
         "ects": 6,
-        "score": 7.3711
+        "score": 0.014643
       },
       {
         "rank": 5,
-        "code": "VP 8",
-        "inf_code": "INF-AP",
-        "name": "Practical Course on Automotive Technologies",
+        "code": "WP 9",
+        "inf_code": "INF-M-VT2",
+        "name": "Special Topics for Master II",
         "ects": 6,
-        "score": 7.1147
+        "score": 0.014493
       }
     ]
   },
@@ -5799,7 +5799,7 @@
         "inf_code": "INF-PfTI",
         "name": "Practical Course in Advanced Topics in Computer Science",
         "ects": 12,
-        "score": 17.4528
+        "score": 0.016393
       },
       {
         "rank": 2,
@@ -5807,31 +5807,31 @@
         "inf_code": "INF-M-VT1",
         "name": "Special Topics for Master I",
         "ects": 6,
-        "score": 15.2684
+        "score": 0.015877
       },
       {
         "rank": 3,
-        "code": "WP 4",
-        "inf_code": "INF-DSI",
-        "name": "Declarative Languages I",
-        "ects": 6,
-        "score": 14.2766
-      },
-      {
-        "rank": 4,
-        "code": "VT 3",
-        "inf_code": "INF-RA2",
-        "name": "Computer Architecture 2",
-        "ects": 6,
-        "score": 13.7225
-      },
-      {
-        "rank": 5,
         "code": "VP 8",
         "inf_code": "INF-AP",
         "name": "Practical Course on Automotive Technologies",
         "ects": 6,
-        "score": 13.0625
+        "score": 0.015629
+      },
+      {
+        "rank": 4,
+        "code": "WP 9",
+        "inf_code": "INF-M-VT2",
+        "name": "Special Topics for Master II",
+        "ects": 6,
+        "score": 0.015207
+      },
+      {
+        "rank": 5,
+        "code": "VP 2",
+        "inf_code": "INF-PCGA",
+        "name": "Parallel Computing: Foundations and Applications",
+        "ects": 6,
+        "score": 0.015155
       }
     ]
   },
@@ -5851,7 +5851,7 @@
         "inf_code": "INF-DSI",
         "name": "Declarative Languages I",
         "ects": 6,
-        "score": 12.6343
+        "score": 0.015239
       },
       {
         "rank": 2,
@@ -5859,31 +5859,31 @@
         "inf_code": "INF-M-VT1",
         "name": "Special Topics for Master I",
         "ects": 6,
-        "score": 11.3638
+        "score": 0.015207
       },
       {
         "rank": 3,
-        "code": "VT 4",
-        "inf_code": "INF-IPIT",
-        "name": "Intellectual Property and Information Technology",
+        "code": "VP 8",
+        "inf_code": "INF-AP",
+        "name": "Practical Course on Automotive Technologies",
         "ects": 6,
-        "score": 10.7153
+        "score": 0.015165
       },
       {
         "rank": 4,
-        "code": "WP 13",
-        "inf_code": "INF-KRR",
-        "name": "Knowledge Representation and Reasoning",
-        "ects": 6,
-        "score": 10.6631
+        "code": "P 1",
+        "inf_code": "INF-PfTI",
+        "name": "Practical Course in Advanced Topics in Computer Science",
+        "ects": 12,
+        "score": 0.015038
       },
       {
         "rank": 5,
-        "code": "WP 17",
-        "inf_code": "INF-KDDI",
-        "name": "Knowledge Discovery in Databases I",
+        "code": "WP 19",
+        "inf_code": "INF-SEspA",
+        "name": "Software Engineering for Special Application Areas",
         "ects": 6,
-        "score": 8.6776
+        "score": 0.014914
       }
     ]
   },
@@ -5896,43 +5896,43 @@
     "top5": [
       {
         "rank": 1,
-        "code": "WP 13",
-        "inf_code": "INF-KRR",
-        "name": "Knowledge Representation and Reasoning",
+        "code": "WP 8",
+        "inf_code": "INF-M-VT1",
+        "name": "Special Topics for Master I",
         "ects": 6,
-        "score": 5.8291
+        "score": 0.015275
       },
       {
         "rank": 2,
+        "code": "WP 9",
+        "inf_code": "INF-M-VT2",
+        "name": "Special Topics for Master II",
+        "ects": 6,
+        "score": 0.015183
+      },
+      {
+        "rank": 3,
         "code": "VT 5",
         "inf_code": "MINF-MMLLS",
         "name": "Multimedia Teaching and Learning Systems",
         "ects": 6,
-        "score": 5.8018
-      },
-      {
-        "rank": 3,
-        "code": "VT 10",
-        "inf_code": "INF-HC",
-        "name": "Human Computation",
-        "ects": 6,
-        "score": 5.5446
+        "score": 0.015009
       },
       {
         "rank": 4,
-        "code": "VT 4",
-        "inf_code": "INF-IPIT",
-        "name": "Intellectual Property and Information Technology",
+        "code": "WP 3",
+        "inf_code": "INF-MSE",
+        "name": "Methods of Software Engineering",
         "ects": 6,
-        "score": 5.4557
+        "score": 0.014816
       },
       {
         "rank": 5,
-        "code": "VP 8",
-        "inf_code": "INF-AP",
-        "name": "Practical Course on Automotive Technologies",
+        "code": "WP 13",
+        "inf_code": "INF-KRR",
+        "name": "Knowledge Representation and Reasoning",
         "ects": 6,
-        "score": 4.2568
+        "score": 0.014776
       }
     ]
   },
@@ -5945,43 +5945,43 @@
     "top5": [
       {
         "rank": 1,
-        "code": "WP 8",
-        "inf_code": "INF-M-VT1",
-        "name": "Special Topics for Master I",
-        "ects": 6,
-        "score": 14.3748
-      },
-      {
-        "rank": 2,
-        "code": "WP 9",
-        "inf_code": "INF-M-VT2",
-        "name": "Special Topics for Master II",
-        "ects": 6,
-        "score": 12.2103
-      },
-      {
-        "rank": 3,
         "code": "VP 8",
         "inf_code": "INF-AP",
         "name": "Practical Course on Automotive Technologies",
         "ects": 6,
-        "score": 10.8684
+        "score": 0.015873
       },
       {
-        "rank": 4,
-        "code": "VT 10",
-        "inf_code": "INF-HC",
-        "name": "Human Computation",
-        "ects": 6,
-        "score": 9.8727
-      },
-      {
-        "rank": 5,
+        "rank": 2,
         "code": "VT 3",
         "inf_code": "INF-RA2",
         "name": "Computer Architecture 2",
         "ects": 6,
-        "score": 9.8538
+        "score": 0.015757
+      },
+      {
+        "rank": 3,
+        "code": "P 1",
+        "inf_code": "INF-PfTI",
+        "name": "Practical Course in Advanced Topics in Computer Science",
+        "ects": 12,
+        "score": 0.015045
+      },
+      {
+        "rank": 4,
+        "code": "WP 9",
+        "inf_code": "INF-M-VT2",
+        "name": "Special Topics for Master II",
+        "ects": 6,
+        "score": 0.015009
+      },
+      {
+        "rank": 5,
+        "code": "WP 8",
+        "inf_code": "INF-M-VT1",
+        "name": "Special Topics for Master I",
+        "ects": 6,
+        "score": 0.014863
       }
     ]
   },
@@ -5994,43 +5994,43 @@
     "top5": [
       {
         "rank": 1,
-        "code": "VT 3",
-        "inf_code": "INF-RA2",
-        "name": "Computer Architecture 2",
-        "ects": 6,
-        "score": 11.2123
-      },
-      {
-        "rank": 2,
         "code": "VT 9",
         "inf_code": "INF-MMOG",
         "name": "Managing Massive Multiplayer Online Games",
         "ects": 6,
-        "score": 9.8038
+        "score": 0.016001
       },
       {
-        "rank": 3,
-        "code": "P 1",
-        "inf_code": "INF-PfTI",
-        "name": "Practical Course in Advanced Topics in Computer Science",
-        "ects": 12,
-        "score": 9.1469
-      },
-      {
-        "rank": 4,
-        "code": "VP 8",
-        "inf_code": "INF-AP",
-        "name": "Practical Course on Automotive Technologies",
-        "ects": 6,
-        "score": 7.404
-      },
-      {
-        "rank": 5,
+        "rank": 2,
         "code": "WP 5",
         "inf_code": "INF-ITS",
         "name": "IT-Security",
         "ects": 6,
-        "score": 7.1205
+        "score": 0.015889
+      },
+      {
+        "rank": 3,
+        "code": "VT 3",
+        "inf_code": "INF-RA2",
+        "name": "Computer Architecture 2",
+        "ects": 6,
+        "score": 0.015443
+      },
+      {
+        "rank": 4,
+        "code": "VP 5",
+        "inf_code": "INF-PITS",
+        "name": "Practical Course IT-Security",
+        "ects": 12,
+        "score": 0.015107
+      },
+      {
+        "rank": 5,
+        "code": "VP 3",
+        "inf_code": "INF-RBP",
+        "name": "IT Operations Lab",
+        "ects": 6,
+        "score": 0.014929
       }
     ]
   },
@@ -6047,39 +6047,39 @@
         "inf_code": "INF-DSI",
         "name": "Declarative Languages I",
         "ects": 6,
-        "score": 8.0031
+        "score": 0.016261
       },
       {
         "rank": 2,
-        "code": "WP 12",
-        "inf_code": "INF-KDDII",
-        "name": "Knowledge Discovery in Databases II",
-        "ects": 6,
-        "score": 7.169
-      },
-      {
-        "rank": 3,
-        "code": "VT 5",
-        "inf_code": "MINF-MMLLS",
-        "name": "Multimedia Teaching and Learning Systems",
-        "ects": 6,
-        "score": 5.5257
-      },
-      {
-        "rank": 4,
-        "code": "VP 7",
-        "inf_code": "INF-IOS",
-        "name": "Practical Course on iOS Development",
-        "ects": 6,
-        "score": 5.1162
-      },
-      {
-        "rank": 5,
         "code": "WP 3",
         "inf_code": "INF-MSE",
         "name": "Methods of Software Engineering",
         "ects": 6,
-        "score": 4.9596
+        "score": 0.015505
+      },
+      {
+        "rank": 3,
+        "code": "WP 12",
+        "inf_code": "INF-KDDII",
+        "name": "Knowledge Discovery in Databases II",
+        "ects": 6,
+        "score": 0.015207
+      },
+      {
+        "rank": 4,
+        "code": "WP 16",
+        "inf_code": "INF-MVS",
+        "name": "Mobile and Distributed Systems",
+        "ects": 6,
+        "score": 0.015038
+      },
+      {
+        "rank": 5,
+        "code": "VP 7",
+        "inf_code": "INF-IOS",
+        "name": "Practical Course on iOS Development",
+        "ects": 6,
+        "score": 0.014757
       }
     ]
   },
@@ -6096,39 +6096,39 @@
         "inf_code": "INF-SN",
         "name": "Sensor Networks",
         "ects": 6,
-        "score": 17.1509
+        "score": 0.016393
       },
       {
         "rank": 2,
-        "code": "P 1",
-        "inf_code": "INF-PfTI",
-        "name": "Practical Course in Advanced Topics in Computer Science",
-        "ects": 12,
-        "score": 10.2965
-      },
-      {
-        "rank": 3,
         "code": "VP 4",
         "inf_code": "INF-PRN",
         "name": "Practical Course Computer Networks",
         "ects": 12,
-        "score": 9.4816
+        "score": 0.016001
+      },
+      {
+        "rank": 3,
+        "code": "WP 13",
+        "inf_code": "INF-KRR",
+        "name": "Knowledge Representation and Reasoning",
+        "ects": 6,
+        "score": 0.014757
       },
       {
         "rank": 4,
-        "code": "VP 1",
-        "inf_code": "INF-PAC",
-        "name": "Practical Course Advanced Computing",
-        "ects": 12,
-        "score": 8.7823
-      },
-      {
-        "rank": 5,
         "code": "VT 1",
         "inf_code": "INF-MK",
         "name": "Mobile Communication",
         "ects": 6,
-        "score": 8.6058
+        "score": 0.014735
+      },
+      {
+        "rank": 5,
+        "code": "WP 6",
+        "inf_code": "INF-EGC",
+        "name": "Introduction to Grid-Computing",
+        "ects": 6,
+        "score": 0.014266
       }
     ]
   }

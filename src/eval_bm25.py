@@ -38,7 +38,7 @@ Output `bm25_results.json` shape:
   ...
 ]
 
-python src/eval_bm25.py --modules data/cunks/modules.json --queries data/gold_example.json --out bm25_results.json --top_k 5
+python src/eval_bm25.py --modules data/chunks/modules.json --queries data/gold_example.json --out bm25_results.json --top_k 5
 """
 
 from __future__ import annotations
