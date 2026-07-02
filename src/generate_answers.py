@@ -20,7 +20,7 @@ You can pass any subset of --bm25/--dense/--hybrid (e.g. just --hybrid).
 Output shape (one entry per query, one answer field per method present):
 [
   {
-    "q_id": 2,
+    "query_id": 2,
     "question": "How many credits does IT Security provide?",
     "gold_module": "INF-ITS",
     "gold_answer": null,          # not in eval_*.py output; merge separately if needed
@@ -94,16 +94,16 @@ def run(
 
     loaded = {method: load_results(path) for method, path in sources.items()}
     results_by_method_qid = {
-        method: {r.get("q_id"): r for r in results}
+        method: {r.get("query_id"): r for r in results}
         for method, results in loaded.items()
     }
 
-    # union of all q_ids across the provided methods, in first-seen order
+    # union of all query_ids across the provided methods, in first-seen order
     all_qids: list[Any] = []
     seen = set()
     for results in loaded.values():
         for r in results:
-            qid = r.get("q_id")
+            qid = r.get("query_id")
             if qid not in seen:
                 seen.add(qid)
                 all_qids.append(qid)
@@ -111,13 +111,13 @@ def run(
     output: list[dict[str, Any]] = []
 
     for qid in all_qids:
-        # pull question/gold/type from whichever method has this q_id first
+        # pull question/gold/type from whichever method has this query_id first
         base = next(
             (results_by_method_qid[m][qid] for m in sources if qid in results_by_method_qid[m]),
             {},
         )
         entry: dict[str, Any] = {
-            "q_id": qid,
+            "query_id": qid,
             "question": base.get("question"),
             "gold_module": base.get("gold_module"),
             "gold_answer": base.get("gold_answer"),  # usually not present in eval_*.py output
@@ -136,12 +136,12 @@ def run(
 
             texts, missing = get_context_texts(top5, by_inf_code, by_code)
             if missing:
-                print(f"[generate] q_id={qid} method={method}: no chunk text found for {missing}")
+                print(f"[generate] query_id={qid} method={method}: no chunk text found for {missing}")
 
             if not texts:
                 answer = "(no retrieved context — generation skipped)"
             else:
-                print(f"[generate] q_id={qid} method={method}: generating...")
+                print(f"[generate] query_id={qid} method={method}: generating...")
                 answer = generate(entry["question"], texts)
 
             entry[f"{method}_answer"] = answer
