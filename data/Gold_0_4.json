@@ -1,5 +1,4 @@
-{
-  "Queries": [
+[
     {
       "query_id": "q0001",
       "question": "How many credits does Special Topics for Master provide?",
@@ -1191,5 +1190,5 @@
       "type": "unanswerable",
       "answerable": false
     }
+  
   ]
-}

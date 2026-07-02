@@ -88,7 +88,7 @@ def run_eval(
         ]
 
         entry: dict[str, Any] = {
-            "q_id": q.get("q_id"),
+            "query_id": q.get("query_id"),
             "question": q.get("question", ""),
             "gold_module": q.get("gold_module"),
             "type": q.get("type"),
