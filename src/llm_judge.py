@@ -128,13 +128,13 @@ def run(in_path: Path, out_path: Path) -> list[dict[str, Any]]:
 
     judged: list[dict[str, Any]] = []
     for entry in entries:
-        q_id = entry.get("q_id")
+        query_id = entry.get("query_id")
         question = entry.get("question")
         gold_answer = entry.get("gold_answer")
         gold_module = entry.get("gold_module")
 
         out_entry: dict[str, Any] = {
-            "q_id": q_id,
+            "query_id": query_id,
             "question": question,
             "gold_module": gold_module,
             "gold_answer": gold_answer,
@@ -148,7 +148,7 @@ def run(in_path: Path, out_path: Path) -> list[dict[str, Any]]:
             if key not in entry:
                 continue
             generated = entry[key]
-            print(f"[judge] q_id={q_id} method={method}: judging...")
+            print(f"[judge] query_id={query_id} method={method}: judging...")
             verdict = judge_answer(question, gold_answer, gold_module, generated)
             out_entry["judgments"][method] = verdict
 

@@ -29,7 +29,8 @@ header("Part 1a | Same course INF-MSE, four phrasings (dense rank)")
 for q in ["MSE",
           "MSE winter",
           "Is MSE available during the winter?",
-          "Methods of Software Engineering"]:
+          "Methods of Software Engineering",
+          "Is Methods of Software Engineering available during the winter?"]:
     print(f"  dense rank {rank_dense(q, 'INF-MSE'):>3}  <-  {q!r}")
 print("  (read the spread: how stable is the rank across phrasings?)")
 
@@ -38,25 +39,3 @@ header("Part 1b | The literal code 'INF-MSE': dense vs bm25")
 print(f"  dense rank: {rank_dense('INF-MSE', 'INF-MSE')}")
 print(f"  bm25  rank: {rank_bm25('INF-MSE', 'INF-MSE')}")
 print("  (dense matches meaning, not strings; bm25 matches the literal token)")
-
-# ── Part 2: not a one-off -- Recall@1 over a batch ────────────────────────
-header("Part 2 | Not a one-off: Recall@1 over 10 questions")
-QA = [
-    ("How many credits does IT Security provide?", "INF-ITS"),
-    ("Is MSE available during the winter?", "INF-MSE"),
-    ("What does KRR stand for?", "INF-KRR"),
-    ("Is WP2 part of the bachelor program?", "INF-LoSp"),
-    ("How many semesters does P1 take?", "INF-PfTI"),
-    ("Are there any courses that focus on apple devices?", "INF-IOS"),
-    ("Is the IT-Management exam written or oral?", "INF-ITM"),
-    ("What specifics for Spatial, Temporal and Multimedia Databases", "INF-STMDB"),
-    ("I failed Knowledge Discovery in Databases I, can I retry?", "INF-KDDI"),
-    ("How much time for Compiler Technique and Type System in days?", "INF-CtTs"),
-]
-ranks = [rank_dense(q, g) for q, g in QA]
-for (q, g), r in zip(QA, ranks):
-    flag = "  <-- missed top-5" if r > 5 else ""
-    print(f"  rank {r:>3} | {g:12} | {q[:42]}{flag}")
-recall_at_1 = sum(1 for r in ranks if r == 1) / len(ranks)
-missed = sum(1 for r in ranks if r > 5)
-print(f"\n  Recall@1 = {recall_at_1:.2f}   ({missed} of 10 don't even make the top 5)")

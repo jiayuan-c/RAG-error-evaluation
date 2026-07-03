@@ -9,18 +9,17 @@ name, ects) to keep them small — this script looks up the full chunk
 before calling the generator, since generate() needs actual context.
 
 Usage:
-    python generate_answers.py \
-        --bm25   src/bm25_results.json \
-        --dense  src/dense_results.json \
-        --hybrid src/hybrid_results.json \
-        --out    src/generated_answers.json
+    python src/generate_answers.py \
+  --bm25 eval_results/bm25_results.json --dense eval_results/dense_results.json --hybrid eval_results/hybrid_results.json \
+  --gold data/Gold_0_4.json \
+  --out eval_results/generated_answers.json
 
 You can pass any subset of --bm25/--dense/--hybrid (e.g. just --hybrid).
 
 Output shape (one entry per query, one answer field per method present):
 [
   {
-    "q_id": 2,
+    "query_id": 2,
     "question": "How many credits does IT Security provide?",
     "gold_module": "INF-ITS",
     "gold_answer": null,          # not in eval_*.py output; merge separately if needed
@@ -85,44 +84,75 @@ def load_results(path: Path) -> list[dict[str, Any]]:
     return json.loads(path.read_text())
 
 
+def load_gold(path: Path | None) -> dict[Any, dict[str, Any]]:
+    """Load the authoritative gold dataset (e.g. Gold_0_4.json) keyed by query_id.
+
+    This file is the source of truth for gold_answer / gold_module / question /
+    type / answerable. The eval_*.py retrieval outputs often don't carry
+    gold_answer at all (and may carry a stale/partial gold_module), so this
+    should take priority whenever present.
+    """
+    if path is None:
+        return {}
+    data = json.loads(path.read_text())
+    lookup: dict[Any, dict[str, Any]] = {}
+    for q in data:
+        qid = q.get("query_id")
+        if qid is not None:
+            lookup[qid] = q
+    return lookup
+
+
 def run(
     sources: dict[str, Path],
     out_path: Path,
+    gold_path: Path | None = None,
 ) -> list[dict[str, Any]]:
     chunks = load_chunks()
     by_inf_code, by_code = build_chunk_lookup(chunks)
 
+    gold_by_qid = load_gold(gold_path)
+    if gold_path is not None:
+        print(f"[generate] Loaded {len(gold_by_qid)} gold entries from {gold_path}")
+
     loaded = {method: load_results(path) for method, path in sources.items()}
     results_by_method_qid = {
-        method: {r.get("q_id"): r for r in results}
+        method: {r.get("query_id"): r for r in results}
         for method, results in loaded.items()
     }
 
-    # union of all q_ids across the provided methods, in first-seen order
+    # union of all query_ids across the provided methods, in first-seen order
     all_qids: list[Any] = []
     seen = set()
     for results in loaded.values():
         for r in results:
-            qid = r.get("q_id")
+            qid = r.get("query_id")
             if qid not in seen:
                 seen.add(qid)
                 all_qids.append(qid)
 
     output: list[dict[str, Any]] = []
+    missing_gold: list[Any] = []
 
     for qid in all_qids:
-        # pull question/gold/type from whichever method has this q_id first
+        # pull question/gold/type from whichever method has this query_id first
         base = next(
             (results_by_method_qid[m][qid] for m in sources if qid in results_by_method_qid[m]),
             {},
         )
+        gold = gold_by_qid.get(qid)
+        if gold_path is not None and gold is None:
+            missing_gold.append(qid)
+
         entry: dict[str, Any] = {
-            "q_id": qid,
-            "question": base.get("question"),
-            "gold_module": base.get("gold_module"),
-            "gold_answer": base.get("gold_answer"),  # usually not present in eval_*.py output
-            "type": base.get("type"),
-            "answerable": base.get("answerable"),
+            "query_id": qid,
+            # prefer the authoritative gold file for these fields; fall back to
+            # whatever the retrieval-eval output happened to carry
+            "question": (gold or {}).get("question", base.get("question")),
+            "gold_module": (gold or {}).get("gold_module", base.get("gold_module")),
+            "gold_answer": (gold or {}).get("gold_answer", base.get("gold_answer")),
+            "type": (gold or {}).get("type", base.get("type")),
+            "answerable": (gold or {}).get("answerable", base.get("answerable")),
             "retrieved": {},
         }
 
@@ -136,17 +166,20 @@ def run(
 
             texts, missing = get_context_texts(top5, by_inf_code, by_code)
             if missing:
-                print(f"[generate] q_id={qid} method={method}: no chunk text found for {missing}")
+                print(f"[generate] query_id={qid} method={method}: no chunk text found for {missing}")
 
             if not texts:
                 answer = "(no retrieved context — generation skipped)"
             else:
-                print(f"[generate] q_id={qid} method={method}: generating...")
+                print(f"[generate] query_id={qid} method={method}: generating...")
                 answer = generate(entry["question"], texts)
 
             entry[f"{method}_answer"] = answer
 
         output.append(entry)
+
+    if missing_gold:
+        print(f"[generate] WARNING: {len(missing_gold)} query_ids not found in gold file: {missing_gold}")
 
     out_path.write_text(json.dumps(output, indent=2, ensure_ascii=False))
     print(f"[generate] Wrote {len(output)} queries x {len(sources)} methods -> {out_path}")
@@ -158,6 +191,13 @@ def main() -> None:
     parser.add_argument("--bm25", type=Path, default=None)
     parser.add_argument("--dense", type=Path, default=None)
     parser.add_argument("--hybrid", type=Path, default=None)
+    parser.add_argument(
+        "--gold",
+        type=Path,
+        default=None,
+        help="Path to the authoritative gold dataset (e.g. Gold_0_4.json). "
+             "If given, gold_answer/gold_module/question/type/answerable are taken from here.",
+    )
     parser.add_argument("--out", type=Path, default=Path("generated_answers.json"))
     args = parser.parse_args()
 
@@ -169,7 +209,7 @@ def main() -> None:
     if not sources:
         raise SystemExit("Provide at least one of --bm25/--dense/--hybrid.")
 
-    run(sources, args.out)
+    run(sources, args.out, gold_path=args.gold)
 
 
 if __name__ == "__main__":

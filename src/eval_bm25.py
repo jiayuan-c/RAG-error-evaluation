@@ -12,7 +12,7 @@ Usage:
 Input `queries.json` shape (list of objects, gold fields optional):
 [
   {
-    "q_id": 2,
+    "query_id": 2,
     "question": "How many credits does IT Security provide?",
     "gold_module": "INF-ITS",
     "gold_answer": "6 ECTS",
@@ -25,7 +25,7 @@ Input `queries.json` shape (list of objects, gold fields optional):
 Output `bm25_results.json` shape:
 [
   {
-    "q_id": 2,
+    "query_id": 2,
     "question": "How many credits does IT Security provide?",
     "gold_module": "INF-ITS",
     "hit_at_5": true,          # only present if gold_module was supplied
@@ -38,7 +38,7 @@ Output `bm25_results.json` shape:
   ...
 ]
 
-python src/eval_bm25.py --modules data/cunks/modules.json --queries data/gold_example.json --out bm25_results.json --top_k 5
+python src/eval_bm25.py --modules data/chunks/modules.json --queries data/gold_example.json --out bm25_results.json --top_k 5
 """
 
 from __future__ import annotations
@@ -88,7 +88,7 @@ def run_eval(
         ]
 
         entry: dict[str, Any] = {
-            "q_id": q.get("q_id"),
+            "query_id": q.get("query_id"),
             "question": question,
             "gold_module": q.get("gold_module"),
             "type": q.get("type"),
