@@ -115,3 +115,156 @@ Each class also needs a `name` attribute (e.g. `"bm25"`) and the
 - **Output** — a list of `(chunk_index, score)`, sorted best-first, at most `k` items.
 - **`chunk_index`** must index into the *same* `chunks` list returned by
   `load_chunks()` — that is how `app.py` resolves a hit back to a module (`chunks[i]`).
+
+# Retrieval Evaluation Pipeline
+
+Evaluates three retrieval methods (**BM25**, **Dense**, **Hybrid**) on the module
+handbook RAG system, then generates and LLM-judges answers produced from each
+method's retrieved chunks.
+
+## Pipeline overview
+
+```
+modules.json
+     │
+     ▼
+build_index.py ──────────► data/index/chunks.json
+                            data/index/doc_embeddings.npy
+     │
+     ├──► eval_bm25.py   ──► bm25_results.json
+     ├──► eval_dense.py  ──► dense_results.json
+     └──► eval_hybrid.py ──► hybrid_results.json
+                    │
+                    ▼
+          compare_results.py ──► comparison.json      (Recall@5 / MRR per method)
+                    │
+                    ▼
+          generate_answers.py ──► generated_answers.json   (DeepSeek answer per method)
+                    │
+                    ▼
+             llm_judge.py ──► judged_answers.json      (correctness score per method)
+```
+
+## Prerequisites
+
+```bash
+pip install rank-bm25 sentence-transformers torch openai python-dotenv
+```
+
+Create a `.env` file in the project root:
+```
+DEEPSEEK_API_KEY=your_key_here
+DEEPSEEK_MODEL=deepseek-chat        # optional
+```
+
+## Step-by-step
+
+### 1. Build the retrieval index (once, or whenever `modules.json` changes)
+
+```bash
+python src/build_index.py
+```
+Reads `data/chunks/modules.json`, encodes every chunk with `bge-m3`
+(`src/encoder.py`), and writes:
+- `data/index/chunks.json` — chunk metadata + text (row order matters, aligned with embeddings)
+- `data/index/doc_embeddings.npy` — normalized dense vectors, same row order
+
+### 2. Run each retriever against the test set
+
+```bash
+python src/eval_bm25.py   --modules data/chunks/modules.json --queries data/gold_example.json --out src/bm25_results.json   --top_k 5
+python src/eval_dense.py  --queries data/gold_example.json --out src/dense_results.json  --top_k 5
+python src/eval_hybrid.py --queries data/gold_example.json --out src/hybrid_results.json --top_k 5
+```
+
+- `eval_bm25.py` rebuilds its own BM25 index from `modules.json` directly (no prebuilt file needed).
+- `eval_dense.py` and `eval_hybrid.py` read the prebuilt `data/index/chunks.json` + `doc_embeddings.npy` from step 1 — run `build_index.py` first.
+- `eval_hybrid.py` fuses BM25 + dense via weighted reciprocal-rank fusion (RRF). Tunable:
+  ```bash
+  python src/eval_hybrid.py --queries ... --dense_weight 0.6 --bm25_weight 0.4 --rrf_k 60 --pool_size 50
+  ```
+
+All three write the same result schema per query:
+```json
+{
+  "q_id": 2,
+  "question": "How many credits does IT Security provide?",
+  "gold_module": "INF-ITS",
+  "gold_answer": "6 ECTS",
+  "type": "lookup",
+  "answerable": true,
+  "top5": [
+    {"rank": 1, "code": "P 2", "inf_code": "INF-ITS", "name": "IT Security", "ects": 6, "score": 8.42}
+  ],
+  "hit_at_5": true
+}
+```
+
+### 3. Compare retrieval quality (Recall@5, MRR)
+
+```bash
+python src/compare_results.py \
+    --bm25   src/bm25_results.json \
+    --dense  src/dense_results.json \
+    --hybrid src/hybrid_results.json \
+    --out    src/comparison.json
+```
+Prints a Recall@5 / MRR table overall and broken down by query `type`.
+
+### 4. Generate answers from each method's retrieved chunks
+
+```bash
+python src/generate_answers.py \
+    --bm25 src/bm25_results.json --dense src/dense_results.json --hybrid src/hybrid_results.json \
+    --out src/generated_answers.json
+```
+Looks up full chunk text from `data/index/chunks.json` (via `inf_code`/`code`),
+feeds each method's top-5 chunks + the question into `generator.generate()`
+(DeepSeek), and saves the three generated answers side by side per query.
+
+**Cost note:** 1 DeepSeek call per query per method (e.g. 20 queries × 3 methods = 60 calls).
+
+### 5. LLM-judge the generated answers against gold labels
+
+```bash
+python src/llm_judge.py --in src/generated_answers.json --out src/judged_answers.json
+```
+For each (query, method), asks DeepSeek to grade the generated answer against
+`gold_answer` / `gold_module` at `temperature=0`, returning:
+```json
+{"correct": true, "score": 1.0, "cites_gold_module": true, "reasoning": "..."}
+```
+Prints a summary table:
+```
+Method         N   Accuracy  Avg Score  Cites Gold
+--------------------------------------------------
+bm25          20     60.00%     0.5500         55%
+dense         20     75.00%     0.7000         70%
+hybrid        20     80.00%     0.7500         80%
+```
+
+**Cost note:** 1 more DeepSeek call per query per method (same total as step 4).
+
+## Files
+
+| File | Purpose |
+|---|---|
+| `chunk_utils.py` | `build_chunk_text()` / `build_payload()` — turns a raw module record into indexed text + metadata |
+| `index_io.py` | `Query` dataclass, `load_chunks()`, `load_doc_embeddings()` — shared I/O contract |
+| `encoder.py` | bge-m3 embedding wrapper (`sentence-transformers`) |
+| `build_index.py` | Builds `chunks.json` + `doc_embeddings.npy` from `modules.json` |
+| `retriever_bm25.py` | `BM25Index` (used by `eval_bm25.py`) + `BM25Retriever` adapter (used by hybrid/dense-style eval) |
+| `retriever_dense.py` | `DenseRetriever` — cosine similarity over normalized bge-m3 vectors |
+| `retriever_hybrid.py` | `HybridRetriever` — weighted RRF fusion of dense + BM25 |
+| `eval_bm25.py` / `eval_dense.py` / `eval_hybrid.py` | Run a queries JSON through one retriever, save top-5 + `hit_at_5` |
+| `compare_results.py` | Aggregate Recall@5 / MRR across all three result files |
+| `generator.py` | DeepSeek answer generation from question + context chunks |
+| `generate_answers.py` | Run all three methods' top-5 chunks through `generator.generate()` |
+| `llm_judge.py` | LLM-judge generated answers against `gold_answer` / `gold_module` |
+
+## Known limitations / things to watch
+
+- Gold labels are module-level (`gold_module`), not chunk-level — fine as long as each module maps to exactly one chunk in `chunk_utils.py`.
+- `chunk_utils._extract_ects` is a heuristic (max/sum across module components) — spot-check against a few known modules before trusting the numbers.
+- The LLM judge is itself a model, not ground truth — spot-check `reasoning` fields in `judged_answers.json`, especially for `lookup`-type questions where exact figures matter.
+- Nothing in this pipeline caches or batches LLM calls — reruns repeat the same API cost.

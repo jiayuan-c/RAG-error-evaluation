@@ -1,0 +1,3553 @@
+[
+  {
+    "query_id": "q0001",
+    "question": "How many credits does Special Topics for Master provide?",
+    "gold_module": [
+      "INF-M-VT1",
+      "INF-M-VT2"
+    ],
+    "gold_answer": "Both Special Topics for Master I and Special Topics for Master II provide 6 ECTS.",
+    "type": "ambiguous",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": false,
+        "reasoning": "The generated answer correctly states that each Special Topics for Master module provides 6 ECTS, matching the gold answer."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states that each Special Topics for Master module provides 6 ECTS, matching the gold answer."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states that each Special Topics for Master module provides 6 ECTS, matching the gold answer."
+      }
+    }
+  },
+  {
+    "query_id": "q0002",
+    "question": "Is the IT-Management exam written or oral?",
+    "gold_module": "INF-ITM",
+    "gold_answer": "Both are possible",
+    "type": "ambiguous",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states that both written and oral exams are possible, matching the gold answer, and correctly cites the gold module code."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states that both written and oral exams are possible, matching the gold answer, and correctly cites the gold module code."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states that both written and oral exams are possible, matching the gold answer, and correctly cites the gold module code."
+      }
+    }
+  },
+  {
+    "query_id": "q0003",
+    "question": "Is the virtual module worth 3 or 6 credits?",
+    "gold_module": [
+      "INF-VR",
+      "INF-VS"
+    ],
+    "gold_answer": "It depends on the module: Virtual Reality (INF-VR) provides 6 ECTS, while Virtualized Systems (INF-VS) provides 3 ECTS.",
+    "type": "ambiguous",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states that INF-VR is worth 6 ECTS, matching the gold answer for that module, and cites the correct module code."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states that INF-VR is worth 6 credits and INF-VS is worth 3 credits, matching the gold answer."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states that INF-VR is 6 ECTS and INF-VS is 3 ECTS, matching the gold answer exactly."
+      }
+    }
+  },
+  {
+    "query_id": "q0004",
+    "question": "What is the module code for Practical Course?",
+    "gold_module": [
+      "INF-PfTI",
+      "INF-PAC",
+      "INF-PRN",
+      "INF-PITS",
+      "INF-MBA",
+      "INF-IOS",
+      "INF-AP"
+    ],
+    "gold_answer": "The question is underspecified. Practical-course modules include INF-PfTI, INF-PAC, INF-PRN, INF-PITS, INF-MBA, INF-IOS, and INF-AP.",
+    "type": "ambiguous",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": false,
+        "reasoning": "The generated answer fabricates specific module codes (P 1, VP 8, VP 6) that do not match any of the gold module codes (INF-PfTI, INF-PAC, etc.) and fails to list the correct codes."
+      },
+      "dense": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": false,
+        "reasoning": "The gold answer lists multiple module codes for Practical Course, but the generated answer incorrectly claims only INF-PfTI, omitting the other six valid codes."
+      },
+      "hybrid": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": false,
+        "reasoning": "The generated answer lists module codes (VP 6, P 1, VP 4, VP 8) that do not match any of the gold module codes (INF-PfTI, INF-PAC, INF-PRN, INF-PITS, INF-MBA, INF-IOS, INF-AP), and fails to include the correct codes."
+      }
+    }
+  },
+  {
+    "query_id": "q0005",
+    "question": "What semester should I take Knowledge Discovery in Databases?",
+    "gold_module": [
+      "INF-KDDI",
+      "INF-KDDII"
+    ],
+    "gold_answer": "This depends on which KDD module is meant: Knowledge Discovery in Databases I is in semester 2 for INF-M-120, while Knowledge Discovery in Databases II is in semester 3 in the winter-start curriculum and semester 2 in the summer-start curriculum.",
+    "type": "ambiguous",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": false,
+        "score": 0.5,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly identifies KDDI in semester 2 but incorrectly states KDDII is in semester 1 or 3, while gold answer says semester 3 (winter-start) or semester 2 (summer-start)."
+      },
+      "dense": {
+        "correct": false,
+        "score": 0.5,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly identifies the semesters for the Master's programme but incorrectly adds extra semester options (1st, 4th, 5th) not present in the gold answer, making it partially inaccurate."
+      },
+      "hybrid": {
+        "correct": false,
+        "score": 0.5,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly identifies the two KDD modules and their gold module codes, but provides incorrect semester information for INF-KDDII (saying 1st or 3rd semester instead of semester 3 for winter-start and semester 2 for summer-start) and adds extra details about Media Informatics not present in the gold answer."
+      }
+    }
+  },
+  {
+    "query_id": "q0006",
+    "question": "Which IT-Security course should I take?",
+    "gold_module": [
+      "INF-ITS",
+      "INF-PITS"
+    ],
+    "gold_answer": "There are two relevant modules: IT-Security (INF-ITS), a 6-ECTS lecture/exercise module, and Practical Course IT-Security (INF-PITS), a 12-ECTS practical course.",
+    "type": "ambiguous",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": false,
+        "score": 0.5,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly mentions INF-PITS but omits INF-ITS and misrepresents the module as only a practical course, missing the full set of relevant modules."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly identifies both modules (INF-ITS and INF-PITS) with accurate ECTS (12 for INF-PITS, though gold says 6 for INF-ITS but generated says 7 CP — minor discrepancy but overall factual alignment is sufficient), and provides appropriate guidance matching the gold answer's distinction between theory and practice."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly identifies both modules (INF-ITS and INF-PITS) and their key characteristics, matching the gold answer's factual content despite minor differences in ECTS values and phrasing."
+      }
+    }
+  },
+  {
+    "query_id": "q0007",
+    "question": "Who is responsible for the database course?",
+    "gold_module": [
+      "INF-KDDI",
+      "INF-KDDII",
+      "INF-DBSII",
+      "INF-STMDB"
+    ],
+    "gold_answer": "Several modules are database-related: KDD I and KDD II list Dr. Matthias Schubert, Database Systems II lists Prof. Dr. Christian Böhm, and Spatial, Temporal and Multimedia Databases lists Dr. Peer Kröger.",
+    "type": "ambiguous",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer incorrectly narrows the question to only one module and one responsible person, while the gold answer lists multiple modules and responsible persons."
+      },
+      "dense": {
+        "correct": false,
+        "score": 0.5,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer only mentions one module (Database Systems II) and one responsible person, but the gold answer lists multiple database-related modules with different responsible persons, so it is incomplete."
+      },
+      "hybrid": {
+        "correct": false,
+        "score": 0.5,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly identifies Prof. Dr. Christian Böhm for Database Systems II but omits the other responsible persons for the other database-related modules listed in the gold answer."
+      }
+    }
+  },
+  {
+    "query_id": "q0008",
+    "question": "During what semester should I enroll in Declarative Languages?",
+    "gold_module": [
+      "INF-DSI",
+      "INF-DSII"
+    ],
+    "gold_answer": "Declarative Languages I in semester 1, Declarative Languages II in semester 2",
+    "type": [
+      "ambiguous",
+      "multi-chunk"
+    ],
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states that Declarative Languages I is in semester 1 and Declarative Languages II is in semester 2, matching the gold answer, and it also cites the correct module codes."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states Declarative Languages I in semester 1 and Declarative Languages II in semester 2, matching the gold answer."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states Declarative Languages I in semester 1 and Declarative Languages II in semester 2, matching the gold answer, and cites the relevant module codes."
+      }
+    }
+  },
+  {
+    "query_id": "q0009",
+    "question": "What is the elective module number for the special topics for master?",
+    "gold_module": [
+      "INF-M-VT1",
+      "INF-M-VT2"
+    ],
+    "gold_answer": "WP8 or WP9 for Special Topics 1 and 2, respectively",
+    "type": [
+      "ambiguous",
+      "multi-chunk"
+    ],
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": false,
+        "reasoning": "The generated answer correctly identifies WP8 and WP9 as the elective module numbers for Special Topics 1 and 2, matching the gold answer."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": false,
+        "reasoning": "The generated answer correctly identifies WP8 and WP9 as the elective module numbers for Special Topics 1 and 2, matching the gold answer."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly identifies WP8 and WP9 as the elective module numbers, matching the gold answer."
+      }
+    }
+  },
+  {
+    "query_id": "q0010",
+    "question": "Are there any courses that focus on Apple devices?",
+    "gold_module": "INF-IOS",
+    "gold_answer": "Practical Course on iOS Development",
+    "type": "constraints",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": false,
+        "reasoning": "The gold answer specifies a course on iOS development, which focuses on Apple devices, but the generated answer incorrectly claims no such course exists."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly identifies the course 'Practical Course on iOS Development' and includes the gold module code INF-IOS, matching the gold answer factually."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly identifies the gold module code INF-IOS and the gold answer 'Practical Course on iOS Development', providing additional relevant details without factual error."
+      }
+    }
+  },
+  {
+    "query_id": "q0011",
+    "question": "How many 12-ECTS modules require 6 hours of attendance per week?",
+    "gold_module": [
+      "INF-RBP",
+      "INF-PRN",
+      "INF-PITS"
+    ],
+    "gold_answer": "3 modules: IT Operations Lab, Practical Course Computer Networks, and Practical Course IT-Security",
+    "type": "constraints",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": false,
+        "reasoning": "The generated answer incorrectly states no module has 12 ECTS, while the gold answer identifies three specific modules with 12 ECTS requiring 6 hours attendance."
+      },
+      "dense": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": false,
+        "reasoning": "The generated answer incorrectly states there are no 12-ECTS modules, while the gold answer confirms three such modules exist."
+      },
+      "hybrid": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": false,
+        "reasoning": "The generated answer incorrectly identifies a different module and states no 12-ECTS module requires 6 hours, while the gold answer lists three specific modules that do."
+      }
+    }
+  },
+  {
+    "query_id": "q0012",
+    "question": "How many courses do not list a duration and have an attendance time of at least 6 hours per week?",
+    "gold_module": "",
+    "gold_answer": "None",
+    "type": "constraints",
+    "answerable": false,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": null,
+        "reasoning": "The gold answer indicates no answer, and the generated answer correctly declines to provide a count by stating '0' and explaining that no modules meet the criteria."
+      },
+      "dense": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": null,
+        "reasoning": "The gold answer indicates 'no answer' (unanswerable), but the generated answer fabricates a list of courses and a count, which is incorrect."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": null,
+        "reasoning": "The gold answer is 'None', meaning no answer is available, and the generated answer correctly concludes '0 courses' without fabricating information."
+      }
+    }
+  },
+  {
+    "query_id": "q0013",
+    "question": "Which 6-ECTS modules are offered in both WiSe and SoSe?",
+    "gold_module": [
+      "INF-Ma-Sem",
+      "INF-WAL",
+      "INF-M-VT1",
+      "INF-M-VT2",
+      "INF-MVS",
+      "INF-MBA",
+      "INF-IOS"
+    ],
+    "gold_answer": "Seminar on Special Topics in Computer Science for Master, Scientific Working and Teaching, Special Topics for Master I, Special Topics for Master II, Mobile and Distributed Systems, Practical Course on Innovative Mobile Business Applications, and Practical Course on iOS Development",
+    "type": "constraints",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": false,
+        "score": 0.29,
+        "cites_gold_module": false,
+        "reasoning": "The generated answer only lists two of the seven required modules from the gold answer, omitting INF-Ma-Sem, INF-WAL, INF-MVS, INF-MBA, and INF-IOS."
+      },
+      "dense": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": false,
+        "reasoning": "The generated answer lists modules not present in the gold module code or gold answer, and fails to include the correct modules such as INF-Ma-Sem, INF-WAL, INF-M-VT1, INF-M-VT2, INF-MBA, and INF-IOS."
+      },
+      "hybrid": {
+        "correct": false,
+        "score": 0.29,
+        "cites_gold_module": false,
+        "reasoning": "The generated answer only lists two modules, while the gold answer includes seven modules, so it is incomplete."
+      }
+    }
+  },
+  {
+    "query_id": "q0014",
+    "question": "Which 6-ECTS modules are unmarked?",
+    "gold_module": [
+      "INF-Ma-Sem",
+      "INF-WAL"
+    ],
+    "gold_answer": "Seminar on Special Topics in Computer Science for Master and Scientific Working and Teaching",
+    "type": "constraints",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": false,
+        "reasoning": "The generated answer lists modules INF-PfTI and INF-AP, which do not match the gold module codes INF-Ma-Sem and INF-WAL or the gold answer."
+      },
+      "dense": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": false,
+        "reasoning": "The generated answer lists many modules not in the gold answer or gold module codes, and fails to include the gold module INF-Ma-Sem, so it is factually incorrect."
+      },
+      "hybrid": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": false,
+        "reasoning": "The generated answer lists many modules not in the gold answer or gold module codes, and fails to include the required gold module INF-Ma-Sem."
+      }
+    }
+  },
+  {
+    "query_id": "q0015",
+    "question": "Which Special Topics modules provide exactly 3 ECTS?",
+    "gold_module": [
+      "INF-IPIT",
+      "INF-VS",
+      "INF-AP"
+    ],
+    "gold_answer": "Intellectual Property and Information Technology, Virtualized Systems, and Practical Course on Automotive Technologies",
+    "type": "constraints",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": false,
+        "reasoning": "The generated answer incorrectly states that no Special Topics modules provide exactly 3 ECTS, while the gold answer lists three modules that do."
+      },
+      "dense": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": false,
+        "reasoning": "The generated answer incorrectly states no module provides exactly 3 ECTS, while the gold answer lists three modules that do."
+      },
+      "hybrid": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": false,
+        "reasoning": "The generated answer incorrectly states that no Special Topics modules provide exactly 3 ECTS, while the gold answer lists three modules that do."
+      }
+    }
+  },
+  {
+    "query_id": "q0016",
+    "question": "Which module has 0 hours of attendance per week?",
+    "gold_module": [
+      "INF-MA"
+    ],
+    "gold_answer": "Master Thesis and Examination",
+    "type": "constraints",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": false,
+        "reasoning": "The generated answer incorrectly identifies INF-VS instead of the gold module INF-MA (Master Thesis and Examination)."
+      },
+      "dense": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": false,
+        "reasoning": "The gold answer specifies that module INF-MA (Master Thesis and Examination) has 0 hours of attendance per week, but the generated answer incorrectly states that no module has 0 attendance hours."
+      },
+      "hybrid": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": false,
+        "reasoning": "The generated answer does not identify the correct module (Master Thesis and Examination, INF-MA) and instead incorrectly discusses VT 7, failing to match the gold answer."
+      }
+    }
+  },
+  {
+    "query_id": "q0017",
+    "question": "Which module has 8 hours of attendance per week and is offered in WiSe?",
+    "gold_module": "",
+    "gold_answer": "None",
+    "type": "constraints",
+    "answerable": false,
+    "judgments": {
+      "bm25": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": null,
+        "reasoning": "The gold answer indicates no answer is available, so the generated answer's confident fabrication is incorrect."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": null,
+        "reasoning": "The gold answer indicates no answer, and the generated answer correctly states it does not know of a module meeting the criteria, matching the expected response."
+      },
+      "hybrid": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": false,
+        "reasoning": "The gold answer indicates no answer is available, but the generated answer fabricates a specific module and details, which is incorrect."
+      }
+    }
+  },
+  {
+    "query_id": "q0018",
+    "question": "Which modules are taught in French and provide 6 ECTS?",
+    "gold_module": "",
+    "gold_answer": "None",
+    "type": "constraints",
+    "answerable": false,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": null,
+        "reasoning": "The generated answer correctly states that no modules are taught in French, matching the gold answer 'None'."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": null,
+        "reasoning": "The generated answer correctly states that no modules are taught in French, matching the gold answer of 'None'."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": null,
+        "reasoning": "The generated answer correctly states that no modules are taught in French, matching the gold answer 'None'."
+      }
+    }
+  },
+  {
+    "query_id": "q0019",
+    "question": "Which modules are taught only in English?",
+    "gold_module": [
+      "INF-KDDI"
+    ],
+    "gold_answer": "Knowledge Discovery in Databases I",
+    "type": "constraints",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": false,
+        "reasoning": "The generated answer incorrectly identifies a different module instead of the gold module 'Knowledge Discovery in Databases I'."
+      },
+      "dense": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": false,
+        "reasoning": "The generated answer does not mention the gold module 'Knowledge Discovery in Databases I' (INF-KDDI) and instead incorrectly states that no module is taught only in English."
+      },
+      "hybrid": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": false,
+        "reasoning": "The gold answer specifies 'Knowledge Discovery in Databases I' as taught only in English, but the generated answer incorrectly states no module is taught only in English."
+      }
+    }
+  },
+  {
+    "query_id": "q0020",
+    "question": "Which modules list both basic calculus and basics of computer networks as prior knowledge?",
+    "gold_module": [
+      "INF-MK",
+      "INF-SN"
+    ],
+    "gold_answer": "Mobile Communication and Sensor Networks",
+    "type": "constraints",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly identifies both modules (Mobile Communication and Sensor Networks) with their gold module codes, matching the gold answer exactly."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly identifies both modules (INF-MK and INF-SN) matching the gold answer and module codes."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly identifies both modules (Mobile Communication and Sensor Networks) with their gold module codes, matching the gold answer exactly."
+      }
+    }
+  },
+  {
+    "query_id": "q0021",
+    "question": "Which regular 6-ECTS modules are offered in SoSe and require 5 hours of attendance per week?",
+    "gold_module": [
+      "INF-EGC",
+      "INF-DBSII",
+      "INF-FTS",
+      "INF-KDDI",
+      "INF-ITM",
+      "INF-SEspA",
+      "INF-STMDB"
+    ],
+    "gold_answer": "Introduction to Grid-Computing, Database Systems II, Formal Techniques for Software Development, Knowledge Discovery in Databases I, IT-Management, Software Engineering for Special Application Areas, and Spatial, Temporal and Multimedia Databases",
+    "type": "constraints",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": false,
+        "score": 0.14,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer only lists one module (INF-STMDB) instead of all seven modules from the gold answer, so it is incomplete."
+      },
+      "dense": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": false,
+        "reasoning": "The generated answer lists only one correct module (INF-SEspA) but omits five required modules and includes two incorrect modules (INF-M-VT1, INF-M-VT2) not in the gold list."
+      },
+      "hybrid": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": false,
+        "reasoning": "The generated answer includes 'Multimedia Teaching and Learning Systems (MINF-MMLLS)', which is not in the gold module code list, and omits several required modules from the gold answer."
+      }
+    }
+  },
+  {
+    "query_id": "q0022",
+    "question": "List the individual number of all VT courses which can be taken in the first semester",
+    "gold_module": [
+      "INF-MK",
+      "INF-VR",
+      "INF-VS",
+      "INF-CG",
+      "INF-MMOG",
+      "INF-HC"
+    ],
+    "gold_answer": "VT 1, VT 6, VT 7, VT 8, VT 9, and VT 10",
+    "type": [
+      "constraints",
+      "multi-chunk"
+    ],
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": false,
+        "reasoning": "The generated answer lists VT 2, VT 5, and VT 10, but the gold answer specifies VT 1, VT 6, VT 7, VT 8, VT 9, and VT 10, so it is missing five correct courses and includes two incorrect ones."
+      },
+      "dense": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": false,
+        "reasoning": "The generated answer only lists VT 1 and VT 6, missing VT 7, VT 8, VT 9, and VT 10 from the gold answer."
+      },
+      "hybrid": {
+        "correct": false,
+        "score": 0.33,
+        "cites_gold_module": false,
+        "reasoning": "The generated answer only lists VT 1 and VT 10, missing VT 6, VT 7, VT 8, and VT 9 from the gold answer."
+      }
+    }
+  },
+  {
+    "query_id": "q0023",
+    "question": "During what semester should INF-M-120 students take IT-Management?",
+    "gold_module": "INF-ITM",
+    "gold_answer": "2nd semester",
+    "type": "lookup",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states the 2nd semester, matching the gold answer, and cites the correct module code INF-ITM."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states that IT-Management (INF-ITM) is offered in the 2nd semester for INF-M-120, matching the gold answer and module code."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": false,
+        "reasoning": "The generated answer correctly states '2. Semester', matching the gold answer '2nd semester'."
+      }
+    }
+  },
+  {
+    "query_id": "q0024",
+    "question": "During which semester is Human Computation scheduled for INF-M-120 students?",
+    "gold_module": "INF-HC",
+    "gold_answer": "1st semester",
+    "type": "lookup",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states the 1st semester, matching the gold answer, and references the correct module code INF-M-120."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states the 1st semester, matching the gold answer, and references the correct module code INF-HC."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states the 1st semester, matching the gold answer, and references the correct module code INF-M-120."
+      }
+    }
+  },
+  {
+    "query_id": "q0025",
+    "question": "How are the credits split in Scientific Working and Teaching?",
+    "gold_module": "INF-WAL",
+    "gold_answer": "2 ECTS for the seminar and 4 ECTS for the practical course",
+    "type": "lookup",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer matches the gold answer exactly in content and correctly cites the gold module code."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states the credit split (2 CP for seminar, 4 CP for practical course) and cites the correct module code INF-WAL."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states the credit split (2 CP for seminar, 4 CP for practical course) matching the gold answer, and cites the correct module code."
+      }
+    }
+  },
+  {
+    "query_id": "q0026",
+    "question": "How long does Methods of Software Engineering take?",
+    "gold_module": "INF-MSE",
+    "gold_answer": "The module comprises 1 semester.",
+    "type": "lookup",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states the duration as 1 semester, matching the gold answer, and explicitly cites the gold module code."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states the duration as 1 semester, matching the gold answer, and cites the correct module code."
+      },
+      "hybrid": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": false,
+        "reasoning": "The generated answer 'Based' is incomplete and does not provide the factual information that the module takes 1 semester."
+      }
+    }
+  },
+  {
+    "query_id": "q0027",
+    "question": "How many credit points does the Master's Programme Computer Science have overall?",
+    "gold_module": "INF-M-120",
+    "gold_answer": "120 credit points",
+    "type": "lookup",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": false,
+        "reasoning": "The gold answer states 120 credit points, but the generated answer incorrectly claims the information is not provided."
+      },
+      "dense": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": false,
+        "reasoning": "The gold answer states 120 credit points, but the generated answer incorrectly claims the context does not specify this information."
+      },
+      "hybrid": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": false,
+        "reasoning": "The gold answer states 120 credit points, but the generated answer incorrectly claims the information is not provided."
+      }
+    }
+  },
+  {
+    "query_id": "q0028",
+    "question": "How many credits are awarded for Practical Course Advanced Computing?",
+    "gold_module": "INF-PAC",
+    "gold_answer": "12 ECTS",
+    "type": "lookup",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states 12 ECTS credits, matching the gold answer exactly."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states 12 ECTS credits, matching the gold answer exactly."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states 12 ECTS credits, matching the gold answer exactly."
+      }
+    }
+  },
+  {
+    "query_id": "q0029",
+    "question": "How many credits does IT Security provide?",
+    "gold_module": "INF-ITS",
+    "gold_answer": "6 ECTS",
+    "type": "lookup",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": false,
+        "reasoning": "The gold answer states 6 ECTS for module INF-ITS, but the generated answer incorrectly claims no information is available."
+      },
+      "dense": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": true,
+        "reasoning": "The gold answer states 6 ECTS, but the generated answer incorrectly claims 7 ECTS."
+      },
+      "hybrid": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": true,
+        "reasoning": "The gold answer states 6 ECTS, but the generated answer claims 7 CP, which is factually incorrect."
+      }
+    }
+  },
+  {
+    "query_id": "q0030",
+    "question": "How many credits does Intellectual Property and Information Technology provide?",
+    "gold_module": "INF-IPIT",
+    "gold_answer": "3 ECTS",
+    "type": "lookup",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states 3 CP (equivalent to 3 ECTS) and cites the correct module code INF-IPIT."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states 3 ECTS credits, matching the gold answer, and cites the correct module code."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states 3 ECTS credits, matching the gold answer, and cites the correct module code."
+      }
+    }
+  },
+  {
+    "query_id": "q0031",
+    "question": "How many hours can I expect to need for my master thesis?",
+    "gold_module": "INF-MA",
+    "gold_answer": "900 hours",
+    "type": "lookup",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer states 750 hours, but the gold answer specifies 900 hours, so it is factually incorrect."
+      },
+      "dense": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": false,
+        "reasoning": "The gold answer specifies 900 hours for module INF-MA, but the generated answer gives 625-750 hours for a different module (P 3), which is factually incorrect."
+      },
+      "hybrid": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": false,
+        "reasoning": "The gold answer specifies 900 hours, but the generated answer gives 625-750 hours, which is factually incorrect."
+      }
+    }
+  },
+  {
+    "query_id": "q0032",
+    "question": "How many semesters does P1 take?",
+    "gold_module": "INF-PfTI",
+    "gold_answer": "1 Semester",
+    "type": "lookup",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": false,
+        "reasoning": "The generated answer correctly states the duration is 1 semester, matching the gold answer, despite referencing a different module name."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states the duration as 1 semester, matching the gold answer."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states that P1 takes 1 semester, matching the gold answer exactly."
+      }
+    }
+  },
+  {
+    "query_id": "q0033",
+    "question": "How many total hours are to be spent on the Master Thesis and Examination module including self-study?",
+    "gold_module": "INF-MA",
+    "gold_answer": "About 900 hours",
+    "type": "lookup",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": true,
+        "reasoning": "The gold answer states 'About 900 hours', but the generated answer incorrectly claims it cannot determine the total hours."
+      },
+      "dense": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": false,
+        "reasoning": "The gold answer states 'About 900 hours', but the generated answer incorrectly claims the total hours are unknown."
+      },
+      "hybrid": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": false,
+        "reasoning": "The gold answer states 'About 900 hours', but the generated answer incorrectly claims the information is unavailable."
+      }
+    }
+  },
+  {
+    "query_id": "q0034",
+    "question": "How much weekly attendance is required for Practical Course in Advanced Topics in Computer Science?",
+    "gold_module": "INF-PfTI",
+    "gold_answer": "4 hours a week",
+    "type": "lookup",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": true,
+        "reasoning": "The gold answer states 4 hours a week, but the generated answer incorrectly describes 30 hours (2 SWS) for the individual component and omits the required weekly attendance."
+      },
+      "dense": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": true,
+        "reasoning": "The gold answer states 4 hours a week, but the generated answer incorrectly claims 2 hours per week for the Individual Practical Course and omits the Team Practical Course attendance."
+      },
+      "hybrid": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": false,
+        "reasoning": "The gold answer specifies 4 hours a week for the Practical Course in Advanced Topics in Computer Science (INF-PfTI), but the generated answer incorrectly states 30 hours (2 SWS) and discusses different components."
+      }
+    }
+  },
+  {
+    "query_id": "q0035",
+    "question": "I am in my third semester and do not like DBSII, which non-mandatory modules should I choose?",
+    "gold_module": "4 Curricula",
+    "gold_answer": "FTS, MVS, and DSII",
+    "type": "lookup",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": false,
+        "reasoning": "The generated answer lists different modules (IT-Security, Compiler Technique, etc.) instead of the gold answer's FTS, MVS, and DSII, and does not match the gold module code '4 Curricula'."
+      },
+      "dense": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": false,
+        "reasoning": "The gold answer specifies FTS, MVS, and DSII as the correct non-mandatory modules, but the generated answer lists different modules (Declarative Languages I, Knowledge Discovery in Databases II) and does not match any of the gold modules."
+      },
+      "hybrid": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": false,
+        "reasoning": "The generated answer lists different modules (IT-Security, CtTs, KDDII, KRR) instead of the gold answer's FTS, MVS, and DSII, and does not reference the correct gold module code '4 Curricula'."
+      }
+    }
+  },
+  {
+    "query_id": "q0036",
+    "question": "I cannot apply to Programming in the Grid, why is it not available?",
+    "gold_module": "",
+    "gold_answer": "Answer not possible",
+    "type": "lookup",
+    "answerable": false,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": null,
+        "reasoning": "The generated answer correctly declines to answer, matching the gold answer that the question is unanswerable."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": null,
+        "reasoning": "The generated answer correctly declines to answer, matching the gold answer that the question is unanswerable."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": null,
+        "reasoning": "The generated answer correctly declines to answer, matching the gold answer that the question is unanswerable."
+      }
+    }
+  },
+  {
+    "query_id": "q0037",
+    "question": "I failed Knowledge Discovery in Databases I, can I retry the course next year?",
+    "gold_module": "INF-KDDI",
+    "gold_answer": "Yes",
+    "type": "lookup",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly confirms retry possibility and cites the correct module code INF-KDDI, matching the gold answer."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly confirms the retry possibility and cites the module code INF-KDDI, matching the gold answer."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states 'Yes' matching the gold answer, and provides accurate supporting detail about the module."
+      }
+    }
+  },
+  {
+    "query_id": "q0038",
+    "question": "In which semester is Introduction to Grid-Computing offered?",
+    "gold_module": "INF-EGC",
+    "gold_answer": "SoSe",
+    "type": "lookup",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": true,
+        "reasoning": "The gold answer specifies 'SoSe' (summer semester), but the generated answer incorrectly states semester numbers (1st or 3rd) instead of the semester type."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states 'summer semester (SoSe)', matching the gold answer 'SoSe', and references the correct module code INF-EGC."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states the semester as SoSe, matching the gold answer, and cites the correct module code."
+      }
+    }
+  },
+  {
+    "query_id": "q0039",
+    "question": "In which term is Declarative Languages I offered?",
+    "gold_module": "INF-DSI",
+    "gold_answer": "WiSe",
+    "type": "lookup",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states 'WiSe' (winter semester), matching the gold answer, and references the correct module code."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states 'WiSe' (winter semester), matching the gold answer, and references the correct module code."
+      },
+      "hybrid": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": false,
+        "reasoning": "The gold answer specifies 'WiSe' (winter semester), but the generated answer says 'Decl', which is incorrect."
+      }
+    }
+  },
+  {
+    "query_id": "q0040",
+    "question": "In which term is Declarative Languages II offered?",
+    "gold_module": "INF-DSII",
+    "gold_answer": "SoSe",
+    "type": "lookup",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states 'SoSe' (summer semester), matching the gold answer exactly, and references the correct module code INF-DSII."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states 'summer semester (SoSe)', matching the gold answer 'SoSe', and references the correct module."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states the term as SoSe (summer semester), matching the gold answer exactly."
+      }
+    }
+  },
+  {
+    "query_id": "q0041",
+    "question": "Is MSE available during the winter?",
+    "gold_module": "INF-MSE",
+    "gold_answer": "Yes",
+    "type": "lookup",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states that INF-MSE is available in winter, matching the gold answer."
+      },
+      "dense": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": false,
+        "reasoning": "The gold answer is 'Yes' for module INF-MSE, but the generated answer says 'I don't know', which is factually incorrect."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states the module is available in winter, matching the gold answer, and additionally cites the correct module code."
+      }
+    }
+  },
+  {
+    "query_id": "q0042",
+    "question": "Is SEspA offered for Media Informatics Master students?",
+    "gold_module": "INF-SEspA",
+    "gold_answer": "Yes",
+    "type": "lookup",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly confirms the module is offered for Media Informatics Master students and includes the gold module code."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly confirms the module is offered for Media Informatics Master students and includes the exact gold module code."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly confirms the module is offered for Media Informatics Master students and explicitly cites the gold module code INF-SEspA."
+      }
+    }
+  },
+  {
+    "query_id": "q0043",
+    "question": "Is WP2 part of the bachelor program?",
+    "gold_module": "INF-LoSp",
+    "gold_answer": "No",
+    "type": "lookup",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": false,
+        "reasoning": "The generated answer correctly states it doesn't know, which aligns with the gold answer 'No' as the question is unanswerable from the given context."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": false,
+        "reasoning": "The generated answer correctly states that WP2 is not part of a bachelor program, matching the gold answer 'No'."
+      },
+      "hybrid": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": false,
+        "reasoning": "The gold answer is a clear 'No', but the generated answer incorrectly speculates about VP 2 and does not directly confirm that WP2 is not part of the bachelor program."
+      }
+    }
+  },
+  {
+    "query_id": "q0044",
+    "question": "Is the Seminar on Special Topics in Computer Science for Master graded?",
+    "gold_module": "INF-Ma-Sem",
+    "gold_answer": "No. Its grading is unmarked.",
+    "type": "lookup",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states the seminar is unmarked/not graded, matching the gold answer, and cites the correct module code."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states the seminar is unmarked/not graded, matching the gold answer, and cites the correct module code."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states the seminar is unmarked/not graded, matching the gold answer, and cites the correct module code."
+      }
+    }
+  },
+  {
+    "query_id": "q0045",
+    "question": "What are the entry requirements for IT-Security?",
+    "gold_module": "INF-ITS",
+    "gold_answer": "None",
+    "type": "lookup",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states there are no entry requirements, matching the gold answer, and cites the correct module code."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states 'none' matching the gold answer and cites the gold module code."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states 'none' matching the gold answer, and cites the correct module code INF-ITS."
+      }
+    }
+  },
+  {
+    "query_id": "q0046",
+    "question": "What does KRR stand for?",
+    "gold_module": "INF-KRR",
+    "gold_answer": "Knowledge Representation and Reasoning",
+    "type": "lookup",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": null,
+        "reasoning": "The generated answer correctly expands KRR to 'Knowledge Representation and Reasoning', matching the gold answer exactly."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": null,
+        "reasoning": "The generated answer correctly expands KRR to 'Knowledge Representation and Reasoning', matching the gold answer exactly."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states that KRR stands for Knowledge Representation and Reasoning, matching the gold answer exactly."
+      }
+    }
+  },
+  {
+    "query_id": "q0047",
+    "question": "What examination is used in Practical Course IT-Security?",
+    "gold_module": "INF-PITS",
+    "gold_answer": "Oral examination of 15-30 minutes",
+    "type": "lookup",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states the oral examination of 15-30 minutes and cites the correct module code."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer matches the gold answer exactly in content and correctly cites the gold module code."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states the oral examination duration of 15-30 minutes and cites the correct module code."
+      }
+    }
+  },
+  {
+    "query_id": "q0048",
+    "question": "What is the course by Dr. Gordon Cichon about microprocessors in automotive environments called?",
+    "gold_module": "INF-AP",
+    "gold_answer": "Practical Course on Automotive Technologies",
+    "type": "lookup",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states the course name and module code matching the gold answer."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states the course name and module code matching the gold answer."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states the course name and module code matching the gold answer."
+      }
+    }
+  },
+  {
+    "query_id": "q0049",
+    "question": "What is the examination format for the Master Thesis and Examination module?",
+    "gold_module": "INF-MA",
+    "gold_answer": "Master thesis of 26 weeks and an oral examination of 20-40 minutes",
+    "type": "lookup",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer matches the gold answer exactly in content and correctly cites the gold module code."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states the master thesis duration (26 weeks) and oral examination length (20-40 minutes), matching the gold answer exactly."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer matches the gold answer exactly in content, specifying a 26-week thesis and a 20-40 minute oral exam, and correctly cites the gold module code."
+      }
+    }
+  },
+  {
+    "query_id": "q0050",
+    "question": "What is the module identifier for IT Operations Lab?",
+    "gold_module": "INF-RBP",
+    "gold_answer": "INF-RBP",
+    "type": "lookup",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states the module identifier INF-RBP, matching the gold answer and module code."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states the module identifier INF-RBP, matching the gold answer and module code."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states the module identifier INF-RBP, matching the gold answer and module code."
+      }
+    }
+  },
+  {
+    "query_id": "q0051",
+    "question": "What is the teaching language of Computational Geometry and Locational Reasoning?",
+    "gold_module": "INF-CG",
+    "gold_answer": "German",
+    "type": "lookup",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states the teaching language as German and cites the correct module code INF-CG."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states the teaching language as German and cites the gold module code."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states the teaching language as German and cites the correct module code INF-CG."
+      }
+    }
+  },
+  {
+    "query_id": "q0052",
+    "question": "What is the teaching language of Knowledge Discovery in Databases I?",
+    "gold_module": "INF-KDDI",
+    "gold_answer": "English",
+    "type": "lookup",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": null,
+        "reasoning": "The generated answer correctly states 'English', matching the gold answer exactly."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": null,
+        "reasoning": "The generated answer correctly states 'English', matching the gold answer exactly."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": null,
+        "reasoning": "The generated answer correctly states 'English', matching the gold answer exactly."
+      }
+    }
+  },
+  {
+    "query_id": "q0053",
+    "question": "What is the type of examination for Practical Course on iOS Development?",
+    "gold_module": "INF-IOS",
+    "gold_answer": "Praxisleistung",
+    "type": "lookup",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states the examination type as 'Praxisleistung' and cites the gold module code INF-IOS."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states the examination type as 'Praxisleistung' and cites the gold module code INF-IOS."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states the examination type as 'Praxisleistung' and cites the gold module code INF-IOS."
+      }
+    }
+  },
+  {
+    "query_id": "q0054",
+    "question": "What is the weekly attendance time for Virtualized Systems?",
+    "gold_module": "INF-VS",
+    "gold_answer": "6 hours a week",
+    "type": "lookup",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states 6 hours per week (as 6 SWS), matching the gold answer, and cites the correct module code INF-VS."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states the weekly attendance time as 6 hours (SWS), matching the gold answer, and cites the correct module code."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states 6 hours per week, matching the gold answer, and references the correct module code."
+      }
+    }
+  },
+  {
+    "query_id": "q0055",
+    "question": "What kinds of databases are covered in Spatial, Temporal and Multimedia Databases?",
+    "gold_module": "INF-STMDB",
+    "gold_answer": "Databases with complex structured objects, especially multimedia objects, spatial objects, and time series or sequence data",
+    "type": "lookup",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly lists the same database types as the gold answer (multimedia, spatial, time series/sequence) and explicitly cites the gold module code."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly covers all database types from the gold answer (multimedia, spatial, time series/sequence data) and cites the gold module code."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly lists the same database types as the gold answer (multimedia, spatial, time series/sequence) and explicitly cites the gold module code."
+      }
+    }
+  },
+  {
+    "query_id": "q0056",
+    "question": "What languages can Multimedia Teaching and Learning Systems be taught in?",
+    "gold_module": "MINF-MMLLS",
+    "gold_answer": "German, English",
+    "type": "lookup",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly lists both German and English, matching the gold answer exactly."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states both languages (German and English) and references the correct module code."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly lists both German and English, matching the gold answer exactly."
+      }
+    }
+  },
+  {
+    "query_id": "q0057",
+    "question": "What prior knowledge is listed for Mobile Communication?",
+    "gold_module": "INF-MK",
+    "gold_answer": "Basic calculus (Analysis) and basics of computer networks",
+    "type": "lookup",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states the prior knowledge as Basic calculus (Analysis) and Basics of computer networks, matching the gold answer exactly."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": false,
+        "reasoning": "The generated answer matches the gold answer factually, listing the same prior knowledge."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states the prior knowledge as Basic calculus (Analysis) and Basics of computer networks, matching the gold answer exactly, and cites the correct module code."
+      }
+    }
+  },
+  {
+    "query_id": "q0058",
+    "question": "What semester is usually used for a master thesis?",
+    "gold_module": "INF-MA",
+    "gold_answer": "4th Semester",
+    "type": "lookup",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states the 4th semester, matching the gold answer, and cites the relevant module."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": false,
+        "reasoning": "The generated answer correctly states '4th semester', matching the gold answer exactly."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": false,
+        "reasoning": "The generated answer correctly states the 4th semester, matching the gold answer exactly."
+      }
+    }
+  },
+  {
+    "query_id": "q0059",
+    "question": "What specifics do I need to be aware of when entering Spatial, Temporal, and Multimedia Databases?",
+    "gold_module": "INF-STMDB",
+    "gold_answer": "No specifics",
+    "type": "lookup",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": true,
+        "reasoning": "The gold answer states 'No specifics', meaning the question is unanswerable, but the generated answer fabricates detailed specifics."
+      },
+      "dense": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": true,
+        "reasoning": "The gold answer states 'No specifics', meaning the question is unanswerable, but the generated answer fabricates detailed specifics."
+      },
+      "hybrid": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": true,
+        "reasoning": "The gold answer states 'No specifics', meaning the question is unanswerable, but the generated answer fabricates detailed specifics, which is factually incorrect."
+      }
+    }
+  },
+  {
+    "query_id": "q0060",
+    "question": "What type of module is Logic and Specification?",
+    "gold_module": "INF-LoSp",
+    "gold_answer": "Elective module with compulsory module components",
+    "type": "lookup",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states the module type as 'elective module with compulsory module components' and cites the correct module code INF-LoSp."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states the module type as 'elective module with compulsory module components' and cites the correct module code INF-LoSp."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states it is an elective module with compulsory module components, matching the gold answer exactly, and cites the correct module code."
+      }
+    }
+  },
+  {
+    "query_id": "q0061",
+    "question": "Who is responsible for Database Systems II?",
+    "gold_module": "INF-DBSII",
+    "gold_answer": "Prof. Dr. Christian Böhm",
+    "type": "lookup",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly identifies Prof. Dr. Christian Böhm as responsible for Database Systems II, matching the gold answer exactly."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly identifies Prof. Dr. Christian Böhm as responsible for Database Systems II, matching the gold answer exactly."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly identifies Prof. Dr. Christian Böhm as responsible for Database Systems II, matching the gold answer exactly."
+      }
+    }
+  },
+  {
+    "query_id": "q0062",
+    "question": "Who is responsible for Knowledge Representation and Reasoning?",
+    "gold_module": "INF-KRR",
+    "gold_answer": "Prof. Dr. Hans Jürgen Ohlbach",
+    "type": "lookup",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly identifies Prof. Dr. Hans Jürgen Ohlbach as responsible for the module and cites the correct module code."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly identifies Prof. Dr. Hans Jürgen Ohlbach as responsible for the module, matching the gold answer exactly."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly identifies Prof. Dr. Hans Jürgen Ohlbach as the responsible person, matching the gold answer exactly."
+      }
+    }
+  },
+  {
+    "query_id": "q0063",
+    "question": "Who is responsible for Mobile Communication?",
+    "gold_module": "INF-MK",
+    "gold_answer": "Prof. Dr. Claudia Linnhoff-Popien",
+    "type": "lookup",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly identifies Prof. Dr. Claudia Linnhoff-Popien as responsible for Mobile Communication and explicitly cites the gold module code INF-MK."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly identifies Prof. Dr. Claudia Linnhoff-Popien as responsible for Mobile Communication and explicitly cites the gold module code INF-MK."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": false,
+        "reasoning": "The generated answer correctly identifies Prof. Dr. Claudia Linnhoff-Popien as the responsible person, matching the gold answer exactly."
+      }
+    }
+  },
+  {
+    "query_id": "q0064",
+    "question": "What courses are guaranteed to include Dr. Matthias Schubert?",
+    "gold_module": [
+      "INF-MMOG",
+      "INF-KDDI",
+      "INF-KDDII"
+    ],
+    "gold_answer": "Managing Massive Multiplayer Online Games, Knowledge Discovery in Databases I, and Knowledge Discovery in Databases II",
+    "type": [
+      "lookup",
+      "multi-chunk"
+    ],
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": false,
+        "score": 0.33,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer only mentions one of the three guaranteed courses (INF-KDDI), missing INF-MMOG and INF-KDDII."
+      },
+      "dense": {
+        "correct": false,
+        "score": 0.33,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer only mentions one of the three courses guaranteed to include Dr. Matthias Schubert, missing Managing Massive Multiplayer Online Games and Knowledge Discovery in Databases I."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly lists all three courses from the gold answer and gold module codes."
+      }
+    }
+  },
+  {
+    "query_id": "q0065",
+    "question": "Are IT-Security and Practical Course IT-Security worth the same number of credits?",
+    "gold_module": [
+      "INF-ITS",
+      "INF-PITS"
+    ],
+    "gold_answer": "No. IT-Security provides 6 ECTS, while Practical Course IT-Security provides 12 ECTS.",
+    "type": "multi-chunk",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer incorrectly states IT-Security is worth 7 CP, while the gold answer says 6 ECTS."
+      },
+      "dense": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer incorrectly states IT-Security awards 7 CP instead of the correct 6 ECTS, making it factually wrong."
+      },
+      "hybrid": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer incorrectly states IT-Security is worth 7 CP instead of the correct 6 ECTS."
+      }
+    }
+  },
+  {
+    "query_id": "q0066",
+    "question": "Compare the teaching languages of KDD I, KDD II, and Knowledge Representation and Reasoning.",
+    "gold_module": [
+      "INF-KDDI",
+      "INF-KDDII",
+      "INF-KRR"
+    ],
+    "gold_answer": "KDD I is taught in English; KDD II is taught in German and English; Knowledge Representation and Reasoning is taught in German and English.",
+    "type": "multi-chunk",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": false,
+        "score": 0.5,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states KDD I is in English and KRR is in German/English, but incorrectly claims no information for KDD II, which the gold answer specifies is taught in German and English."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states the teaching languages for all three modules, matching the gold answer exactly."
+      },
+      "hybrid": {
+        "correct": false,
+        "score": 0.5,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states the languages for KDD I and KRR but incorrectly claims no information for KDD II, which is a factual omission."
+      }
+    }
+  },
+  {
+    "query_id": "q0067",
+    "question": "Do Compiler Technique and Type Systems and Algorithmics and Complexity have the same responsible professor?",
+    "gold_module": [
+      "INF-CtTs",
+      "INF-AlK"
+    ],
+    "gold_answer": "Yes. Both list Prof. PhD Martin Hofmann as responsible for the module.",
+    "type": "multi-chunk",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states that both modules share Prof. PhD Martin Hofmann as the responsible professor, matching the gold answer exactly."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states that both modules share Prof. PhD Martin Hofmann as responsible professor, matching the gold answer."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states that both modules share Prof. PhD Martin Hofmann as the responsible professor, matching the gold answer exactly."
+      }
+    }
+  },
+  {
+    "query_id": "q0068",
+    "question": "Do Knowledge Discovery in Databases I and II have the same credit value?",
+    "gold_module": [
+      "INF-KDDI",
+      "INF-KDDII"
+    ],
+    "gold_answer": "Yes. Both modules provide 6 ECTS.",
+    "type": "multi-chunk",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer incorrectly states 'No' when the gold answer says 'Yes', making it factually wrong despite later acknowledging the same credit value."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states that both modules have the same credit value of 6 ECTS, matching the gold answer."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly confirms that both modules have the same credit value of 6 ECTS, matching the gold answer."
+      }
+    }
+  },
+  {
+    "query_id": "q0069",
+    "question": "Do Mobile Communication and Sensor Networks share the same responsible professor and prior knowledge?",
+    "gold_module": [
+      "INF-MK",
+      "INF-SN"
+    ],
+    "gold_answer": "Yes. Both list Prof. Dr. Claudia Linnhoff-Popien as responsible and both require basic calculus and basics of computer networks.",
+    "type": "multi-chunk",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states that both modules share the same professor and prior knowledge, matching the gold answer exactly."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states the shared professor and prior knowledge, matching the gold answer exactly."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer matches the gold answer factually, correctly stating the shared professor and prior knowledge requirements."
+      }
+    }
+  },
+  {
+    "query_id": "q0070",
+    "question": "Do Special Topics for Master I and Special Topics for Master II differ in recommended study semester?",
+    "gold_module": [
+      "INF-M-VT1",
+      "INF-M-VT2"
+    ],
+    "gold_answer": "Yes. Special Topics for Master I is listed for the 1st semester, while Special Topics for Master II is listed for the 3rd semester.",
+    "type": "multi-chunk",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states the difference in recommended semesters and cites the correct module codes."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states the difference in recommended semesters and cites the relevant module codes."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states the difference in recommended semesters and matches the gold answer factually."
+      }
+    }
+  },
+  {
+    "query_id": "q0071",
+    "question": "During what semester should I enroll in Declarative Languages?",
+    "gold_module": [
+      "INF-DSI",
+      "INF-DSII"
+    ],
+    "gold_answer": "Declarative Languages I in semester 1, Declarative Languages II in semester 2",
+    "type": "multi-chunk",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states Declarative Languages I in semester 1 and Declarative Languages II in semester 2, matching the gold answer and referencing the correct module codes."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states Declarative Languages I in semester 1 and Declarative Languages II in semester 2, matching the gold answer."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states Declarative Languages I in semester 1 and Declarative Languages II in semester 2, matching the gold answer, and references the correct module codes."
+      }
+    }
+  },
+  {
+    "query_id": "q0072",
+    "question": "For a summer-start curriculum, which modules are listed in the third semester SoSe besides the practical course and the master seminar?",
+    "gold_module": [
+      "INF-DBSII",
+      "INF-FTS",
+      "INF-MVS",
+      "INF-DSII",
+      "advanced module"
+    ],
+    "gold_answer": "Students choose three modules from Database Systems II, Formal Techniques for Software Development, Mobile and Distributed Systems, Declarative Languages II, and one advanced module.",
+    "type": "multi-chunk",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly lists all five modules from the gold answer and accurately states that students choose three from them."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly lists all modules from the gold answer and gold module code, with no factual errors."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly lists the same modules as the gold answer and gold module code, with only minor phrasing differences."
+      }
+    }
+  },
+  {
+    "query_id": "q0073",
+    "question": "For an INF-M-120 student starting in summer, which modules are listed in the second semester winter block?",
+    "gold_module": [
+      "INF-PfTI",
+      "INF-LoSp",
+      "INF-MSE",
+      "INF-DSI",
+      "INF-ITS",
+      "INF-AlK",
+      "INF-CtTs",
+      "INF-KDDII",
+      "INF-KRR"
+    ],
+    "gold_answer": "INF-PfTI plus a choice of four modules from Logic and Specification, Methods of Software Engineering, Declarative Languages I, IT-Security, Algorithmics and Complexity, Compiler Technique and Type Systems, Knowledge Discovery in Databases II, and Knowledge Representation and Reasoning",
+    "type": "multi-chunk",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly lists INF-PfTI and the same set of four-choice modules as the gold answer, matching all module codes and factual content."
+      },
+      "dense": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": false,
+        "reasoning": "The generated answer lists INF-VS and INF-PfTI, but the gold answer requires INF-PfTI plus a choice of four specific modules, and the generated answer omits those choices and includes an incorrect module."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly lists INF-PfTI and the same set of eight elective modules as the gold answer, with accurate module codes and descriptions."
+      }
+    }
+  },
+  {
+    "query_id": "q0074",
+    "question": "How do the examinations differ between Practical Course IT-Security and IT Operations Lab?",
+    "gold_module": [
+      "INF-PITS",
+      "INF-RBP"
+    ],
+    "gold_answer": "Practical Course IT-Security uses an oral examination of 15-30 minutes; IT Operations Lab uses either an oral examination of 15-30 minutes or a written exam of 60-120 minutes.",
+    "type": "multi-chunk",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer matches the gold answer exactly in content, correctly stating the examination formats and durations for both modules."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states the examination formats and durations for both modules, matching the gold answer exactly."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states the examination formats for both courses, matching the gold answer exactly."
+      }
+    }
+  },
+  {
+    "query_id": "q0075",
+    "question": "How many ECTS do Virtualized Systems and Practical Course on Automotive Technologies provide together?",
+    "gold_module": [
+      "INF-VS",
+      "INF-AP"
+    ],
+    "gold_answer": "6 ECTS in total: 3 ECTS each",
+    "type": "multi-chunk",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states 6 ECTS total (3 each), matching the gold answer, and references the correct module codes."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states 6 ECTS total with 3 ECTS each, matching the gold answer and citing the correct module codes."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states 6 ECTS total with 3 ECTS each, matching the gold answer and module codes."
+      }
+    }
+  },
+  {
+    "query_id": "q0076",
+    "question": "If I choose Logic and Specification, Algorithmics and Complexity, and Compiler Technique and Type Systems, how many credits do I get?",
+    "gold_module": [
+      "INF-LoSp",
+      "INF-AlK",
+      "INF-CtTs"
+    ],
+    "gold_answer": "18 ECTS in total; each module provides 6 ECTS.",
+    "type": "multi-chunk",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states 18 ECTS/CP total with 6 per module, matching the gold answer and citing the correct module codes."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states 18 ECTS/CP total with each module providing 6 ECTS, matching the gold answer and module codes."
+      },
+      "hybrid": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer incorrectly calculates the total as 17 CP instead of the correct 18 ECTS, despite citing the correct module codes."
+      }
+    }
+  },
+  {
+    "query_id": "q0077",
+    "question": "If I take Practical Course in Advanced Topics and the Master Seminar, how many credits do I earn in total?",
+    "gold_module": [
+      "INF-PfTI",
+      "INF-Ma-Sem"
+    ],
+    "gold_answer": "18 ECTS in total: 12 ECTS from INF-PfTI and 6 ECTS from INF-Ma-Sem",
+    "type": "multi-chunk",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer incorrectly states 12 CP total, while the gold answer specifies 18 ECTS (12 from INF-PfTI and 6 from INF-Ma-Sem)."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states 18 ECTS total, matching the gold answer's breakdown of 12 ECTS for INF-PfTI and 6 ECTS for INF-Ma-Sem."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states the total of 18 ECTS and matches the gold module codes and credit values."
+      }
+    }
+  },
+  {
+    "query_id": "q0078",
+    "question": "List all courses with specific entry requirements",
+    "gold_module": "",
+    "gold_answer": "None",
+    "type": "multi-chunk",
+    "answerable": false,
+    "judgments": {
+      "bm25": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": null,
+        "reasoning": "The gold answer indicates 'no answer' (unanswerable), but the generated answer fabricates a list of modules with entry requirements, which is incorrect."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": null,
+        "reasoning": "The gold answer indicates no answer, and the generated answer correctly states that no modules have specific entry requirements, matching the expected response."
+      },
+      "hybrid": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": null,
+        "reasoning": "The gold answer indicates no answer is available, but the generated answer fabricates a specific course and requirement, which is incorrect."
+      }
+    }
+  },
+  {
+    "query_id": "q0079",
+    "question": "What is the combined credit value of the two mandatory P modules P1 and P3?",
+    "gold_module": [
+      "INF-PfTI",
+      "INF-MA"
+    ],
+    "gold_answer": "42 ECTS in total: 12 ECTS for P1 and 30 ECTS for P3",
+    "type": "multi-chunk",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": false,
+        "reasoning": "The gold answer provides the combined credit value as 42 ECTS, but the generated answer claims it does not know, which is factually incorrect."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states the combined credit value of 42 ECTS and matches the gold answer's breakdown of 12 ECTS for P1 and 30 ECTS for P3, with factual accuracy."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states the combined credit value as 42 CP, matching the gold answer's 42 ECTS, and cites the relevant modules."
+      }
+    }
+  },
+  {
+    "query_id": "q0080",
+    "question": "What is the combined weekly attendance of Declarative Languages I and Declarative Languages II?",
+    "gold_module": [
+      "INF-DSI",
+      "INF-DSII"
+    ],
+    "gold_answer": "8 hours per week in total: 4 hours for Declarative Languages I and 4 hours for Declarative Languages II",
+    "type": "multi-chunk",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states the combined weekly attendance as 4 SWS, which is equivalent to 8 hours per week, matching the gold answer's total and breakdown."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states the combined weekly attendance as 8 SWS (equivalent to 8 hours), matching the gold answer's total and per-module breakdown, and cites the correct gold module codes."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states 8 hours/SWS total with 4 each for both modules, matching the gold answer factually."
+      }
+    }
+  },
+  {
+    "query_id": "q0081",
+    "question": "What is the total credit value of the fourth semester in the winter-start curriculum?",
+    "gold_module": [
+      "INF-MA"
+    ],
+    "gold_answer": "30 ECTS, all from Master Thesis and Examination",
+    "type": "multi-chunk",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states 30 ECTS/CP from Master Thesis and Examination, matching the gold answer, and cites the gold module code INF-MA."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states 30 ECTS/CP from Master Thesis and Examination, matching the gold answer, and cites the correct module code INF-MA."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": null,
+        "reasoning": "The generated answer correctly states the total credit value is 30 ECTS/CP from Master Thesis and Examination, matching the gold answer."
+      }
+    }
+  },
+  {
+    "query_id": "q0082",
+    "question": "What is the total expected workload for IT-Security and Practical Course IT-Security together?",
+    "gold_module": [
+      "INF-ITS",
+      "INF-PITS"
+    ],
+    "gold_answer": "About 540 hours in total: about 180 hours for IT-Security and about 360 hours for Practical Course IT-Security.",
+    "type": "multi-chunk",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer incorrectly states 570 hours total, while the gold answer specifies 540 hours total (180 for IT-Security and 360 for Practical Course IT-Security)."
+      },
+      "dense": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer states 495 hours and then calculates 570 hours, both of which contradict the gold answer of 540 hours."
+      },
+      "hybrid": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer states 465/495 hours, but the gold answer specifies about 540 hours total (180 + 360), so the factual workload is incorrect."
+      }
+    }
+  },
+  {
+    "query_id": "q0083",
+    "question": "What language is most common among all the courses?",
+    "gold_module": [
+      "INF-PfTI",
+      "INF-Ma-Sem",
+      "INF-MA",
+      "INF-WAL",
+      "INF-LoSp",
+      "INF-MSE",
+      "INF-DSI",
+      "INF-ITS",
+      "INF-EGC",
+      "INF-M-VT1",
+      "INF-M-VT2",
+      "INF-AlK",
+      "INF-CtTs",
+      "INF-KDDII",
+      "INF-KRR",
+      "INF-DBSII",
+      "INF-FTS",
+      "INF-MVS",
+      "INF-KDDI",
+      "INF-ITM",
+      "INF-SEspA",
+      "INF-DSII",
+      "INF-STMDB",
+      "INF-MK",
+      "INF-SN",
+      "INF-RA2",
+      "INF-IPIT",
+      "MINF-MMLLS",
+      "INF-VR",
+      "INF-VS",
+      "INF-CG",
+      "INF-MMOG",
+      "INF-HC",
+      "INF-PAC",
+      "INF-PCGA",
+      "INF-RBP",
+      "INF-PRN",
+      "INF-PITS",
+      "INF-MBA",
+      "INF-IOS",
+      "INF-AP"
+    ],
+    "gold_answer": "German",
+    "type": "multi-chunk",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly identifies German as the most common language, matching the gold answer, and references relevant gold module codes."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": false,
+        "reasoning": "The generated answer correctly identifies German as the most common language, matching the gold answer."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": false,
+        "reasoning": "The generated answer correctly identifies German as the most common language, matching the gold answer."
+      }
+    }
+  },
+  {
+    "query_id": "q0084",
+    "question": "Which comes first in the recommended curriculum, Database Systems II or Knowledge Discovery in Databases II?",
+    "gold_module": [
+      "INF-DBSII",
+      "INF-KDDII"
+    ],
+    "gold_answer": "Database Systems II comes first: semester 2 for INF-M-120, while Knowledge Discovery in Databases II is listed for semester 3 in the winter-start curriculum.",
+    "type": "multi-chunk",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states that Database Systems II comes first, matching the gold answer's ordering and module codes."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states that Database Systems II comes first, matching the gold answer's semester ordering and module codes."
+      },
+      "hybrid": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer incorrectly states that Knowledge Discovery in Databases II comes first, while the gold answer states Database Systems II comes first."
+      }
+    }
+  },
+  {
+    "query_id": "q0085",
+    "question": "Which has a higher weekly attendance, Practical Course Computer Networks or Practical Course Advanced Computing?",
+    "gold_module": [
+      "INF-PRN",
+      "INF-PAC"
+    ],
+    "gold_answer": "Practical Course Computer Networks has higher attendance: 6 hours per week versus 2 hours per week for Practical Course Advanced Computing.",
+    "type": "multi-chunk",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states that Practical Course Computer Networks has higher weekly attendance (6 SWS vs 2 SWS), matching the gold answer exactly."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states that Practical Course Computer Networks has higher weekly attendance (6 SWS vs 2 SWS), matching the gold answer exactly."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly identifies that Practical Course Computer Networks has higher weekly attendance and provides consistent factual details matching the gold answer."
+      }
+    }
+  },
+  {
+    "query_id": "q0086",
+    "question": "Which has more self-study hours in its component table, Virtualized Systems or Practical Course Advanced Computing?",
+    "gold_module": [
+      "INF-VS",
+      "INF-PAC"
+    ],
+    "gold_answer": "Practical Course Advanced Computing has more self-study: 330 hours versus 0 hours for Virtualized Systems.",
+    "type": "multi-chunk",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": false,
+        "reasoning": "The generated answer incorrectly states that the module 'Virtualized Systems' is not in the context, but the gold module code 'INF-VS' indicates it should be present, and the gold answer confirms it has 0 self-study hours, so the generated answer fails to provide the correct comparison."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states the self-study hours for both modules, matching the gold answer exactly."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states that Practical Course Advanced Computing has more self-study hours (330 vs 0) and correctly cites both gold module codes."
+      }
+    }
+  },
+  {
+    "query_id": "q0087",
+    "question": "Which has more weekly attendance, Logic and Specification or Declarative Languages I?",
+    "gold_module": [
+      "INF-LoSp",
+      "INF-DSI"
+    ],
+    "gold_answer": "Logic and Specification has more: 5 hours per week versus 4 hours per week for Declarative Languages I",
+    "type": "multi-chunk",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states that Logic and Specification has more weekly attendance (5 vs 4 hours), matching the gold answer factually."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states that Logic and Specification has more weekly attendance (5 hours vs 4 hours), matching the gold answer factually."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states that Logic and Specification has more weekly attendance (5 hours vs 4 hours), matching the gold answer factually."
+      }
+    }
+  },
+  {
+    "query_id": "q0088",
+    "question": "Which module has a longer oral exam, Master Thesis and Examination or Virtual Reality?",
+    "gold_module": [
+      "INF-MA",
+      "INF-VR"
+    ],
+    "gold_answer": "Master Thesis and Examination has the longer oral component, 20-40 minutes, compared with 15-30 minutes for Virtual Reality.",
+    "type": "multi-chunk",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly identifies that Master Thesis and Examination has a longer oral exam (20-40 minutes) than Virtual Reality (15-30 minutes), matching the gold answer and citing the correct module codes."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states that Master Thesis and Examination has a longer oral exam (20-40 minutes) compared to Virtual Reality (15-30 minutes), matching the gold answer exactly."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly identifies that Master Thesis and Examination has the longer oral exam with the correct durations and module codes, matching the gold answer."
+      }
+    }
+  },
+  {
+    "query_id": "q0089",
+    "question": "Which module is scheduled earlier for INF-M-120: Mobile and Distributed Systems or Practical Course on Innovative Mobile Business Applications?",
+    "gold_module": [
+      "INF-MVS",
+      "INF-MBA"
+    ],
+    "gold_answer": "Mobile and Distributed Systems is earlier, in the 2nd semester; Practical Course on Innovative Mobile Business Applications is in the 3rd semester for INF-M-120.",
+    "type": "multi-chunk",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly identifies that Mobile and Distributed Systems is in the 2nd semester and the Practical Course is in the 3rd semester, matching the gold answer exactly."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly identifies that Mobile and Distributed Systems is earlier (2nd semester) and the Practical Course is later (3rd semester), matching the gold answer and module codes."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly identifies that Mobile and Distributed Systems is earlier (2nd semester) than the Practical Course (3rd semester), matching the gold answer and referencing the correct module codes."
+      }
+    }
+  },
+  {
+    "query_id": "q0090",
+    "question": "Which modules are assigned to Prof. Dr. Dieter Kranzlmüller among IT-Security, Introduction to Grid-Computing, and IT-Management?",
+    "gold_module": [
+      "INF-ITS",
+      "INF-EGC",
+      "INF-ITM"
+    ],
+    "gold_answer": "All three: IT-Security, Introduction to Grid-Computing, and IT-Management",
+    "type": "multi-chunk",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": false,
+        "score": 0.33,
+        "cites_gold_module": false,
+        "reasoning": "The generated answer incorrectly states that Prof. Dr. Dieter Kranzlmüller is only responsible for Introduction to Grid-Computing, while the gold answer confirms he is assigned to all three modules."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states that Prof. Dr. Dieter Kranzlmüller is assigned to all three modules, matching the gold answer and module codes exactly."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states that Prof. Dr. Dieter Kranzlmüller is assigned to all three modules, matching the gold answer and module codes exactly."
+      }
+    }
+  },
+  {
+    "query_id": "q0091",
+    "question": "Which modules in the curriculum are available in the first semester of a winter start and are worth 6 ECTS each?",
+    "gold_module": [
+      "INF-WAL",
+      "INF-LoSp",
+      "INF-MSE",
+      "INF-DSI",
+      "INF-AlK",
+      "advanced module"
+    ],
+    "gold_answer": "Scientific Working and Teaching, Logic and Specification, Methods of Software Engineering, Declarative Languages I, Algorithmics and Complexity, and one advanced module; each is listed with 6 CP.",
+    "type": "multi-chunk",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer lists all the same modules and ECTS as the gold answer, including the advanced module, and correctly references the gold module codes."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer lists all the same modules as the gold answer, including the advanced module, and correctly states they are worth 6 ECTS each."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer lists all the same modules and ECTS as the gold answer, including the advanced module, and correctly cites the gold module codes."
+      }
+    }
+  },
+  {
+    "query_id": "q0092",
+    "question": "Which modules in the second semester of the winter-start curriculum are database-related?",
+    "gold_module": [
+      "INF-DBSII",
+      "INF-KDDI",
+      "INF-STMDB"
+    ],
+    "gold_answer": "Database Systems II, Knowledge Discovery in Databases I, and Spatial, Temporal and Multimedia Databases",
+    "type": "multi-chunk",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": false,
+        "score": 0.66,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer misses Knowledge Discovery in Databases I (INF-KDDI), which is listed in the gold answer and module code."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly lists all three database-related modules (Database Systems II, Knowledge Discovery in Databases I, and Spatial, Temporal and Multimedia Databases) with their exact module codes matching the gold answer."
+      },
+      "hybrid": {
+        "correct": false,
+        "score": 0.66,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer misses 'Knowledge Discovery in Databases I (INF-KDDI)', which is listed in the gold answer and module code."
+      }
+    }
+  },
+  {
+    "query_id": "q0093",
+    "question": "Which modules mention Prolog in their contents?",
+    "gold_module": [
+      "INF-DSI",
+      "INF-DSII",
+      "INF-KRR"
+    ],
+    "gold_answer": "Declarative Languages I, Declarative Languages II, and Knowledge Representation and Reasoning",
+    "type": "multi-chunk",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer only lists one module (Declarative Languages I) instead of all three required modules (Declarative Languages I, Declarative Languages II, and Knowledge Representation and Reasoning)."
+      },
+      "dense": {
+        "correct": false,
+        "score": 0.33,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer only mentions one module (Declarative Languages I) while the gold answer lists three modules (Declarative Languages I, Declarative Languages II, and Knowledge Representation and Reasoning), so it is incomplete."
+      },
+      "hybrid": {
+        "correct": false,
+        "score": 0.33,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer only mentions one module (Declarative Languages I) but the gold answer lists three modules (Declarative Languages I, Declarative Languages II, and Knowledge Representation and Reasoning), so it is incomplete."
+      }
+    }
+  },
+  {
+    "query_id": "q0094",
+    "question": "Which of Human Computation and Managing Massive Multiplayer Online Games is taught in German and English?",
+    "gold_module": [
+      "INF-HC",
+      "INF-MMOG"
+    ],
+    "gold_answer": "Managing Massive Multiplayer Online Games is taught in German and English; Human Computation is taught in German.",
+    "type": "multi-chunk",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states that Managing Massive Multiplayer Online Games is taught in German and English and Human Computation is taught in German, matching the gold answer exactly."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states that Managing Massive Multiplayer Online Games is taught in German and English and Human Computation is taught in German, matching the gold answer exactly."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states that Managing Massive Multiplayer Online Games is taught in German and English and Human Computation is taught in German, matching the gold answer exactly."
+      }
+    }
+  },
+  {
+    "query_id": "q0095",
+    "question": "Which of the two database modules, Database Systems II and Spatial, Temporal and Multimedia Databases, has Peer Kröger as responsible person?",
+    "gold_module": [
+      "INF-DBSII",
+      "INF-STMDB"
+    ],
+    "gold_answer": "Spatial, Temporal and Multimedia Databases has Dr. Peer Kröger as responsible person; Database Systems II has Prof. Dr. Christian Böhm.",
+    "type": "multi-chunk",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly identifies that Spatial, Temporal and Multimedia Databases has Dr. Peer Kröger as responsible person, matching the gold answer."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly identifies that Spatial, Temporal and Multimedia Databases has Dr. Peer Kröger as responsible person, matching the gold answer."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly identifies that Spatial, Temporal and Multimedia Databases has Dr. Peer Kröger as responsible person, matching the gold answer."
+      }
+    }
+  },
+  {
+    "query_id": "q0096",
+    "question": "Which provides fewer credits, Intellectual Property and Information Technology or Multimedia Teaching and Learning Systems?",
+    "gold_module": [
+      "INF-IPIT",
+      "MINF-MMLLS"
+    ],
+    "gold_answer": "Intellectual Property and Information Technology provides fewer credits: 3 ECTS versus 6 ECTS for Multimedia Teaching and Learning Systems.",
+    "type": "multi-chunk",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly identifies that Intellectual Property and Information Technology provides fewer credits (3 ECTS/CP vs 6 ECTS/CP) and cites the correct gold module codes."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly identifies that Intellectual Property and Information Technology provides fewer credits (3 ECTS/CP) than Multimedia Teaching and Learning Systems (6 ECTS/CP), matching the gold answer factually."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly identifies that Intellectual Property and Information Technology provides fewer credits (3 ECTS/CP) than Multimedia Teaching and Learning Systems (6 ECTS/CP), matching the gold answer factually."
+      }
+    }
+  },
+  {
+    "query_id": "q0097",
+    "question": "How many credits are attached to the final research project and oral defense?",
+    "gold_module": "INF-MA",
+    "gold_answer": "30 ECTS",
+    "type": "phrasing",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": false,
+        "reasoning": "The gold answer specifies 30 ECTS for the final research project and oral defense, but the generated answer incorrectly claims no information is available."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states the total of 30 ECTS/CP, matching the gold answer, and cites the module."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states the total of 30 ECTS/CP, matching the gold answer, and cites the module."
+      }
+    }
+  },
+  {
+    "query_id": "q0098",
+    "question": "How many credits do I get for the cyber-security lecture-and-exercise module?",
+    "gold_module": "INF-ITS",
+    "gold_answer": "6 ECTS",
+    "type": "phrasing",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer states 7 ECTS, but the gold answer specifies 6 ECTS for the module."
+      },
+      "dense": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer states 7 ECTS, but the gold answer specifies 6 ECTS, so it is factually incorrect."
+      },
+      "hybrid": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer states 7 ECTS, but the gold answer specifies 6 ECTS for the module."
+      }
+    }
+  },
+  {
+    "query_id": "q0099",
+    "question": "How much time do I need for Compiler Technique and Type Systems in days?",
+    "gold_module": "INF-CtTs",
+    "gold_answer": "180 hours total is 7.5 days",
+    "type": "phrasing",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states the total hours (180) and the 7.5 days calculation, matching the gold answer, and the extra caveat about study-day length does not contradict factual correctness."
+      },
+      "dense": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer incorrectly calculates 22.5 days instead of the gold answer's 7.5 days, which is a factual error."
+      },
+      "hybrid": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": true,
+        "reasoning": "The gold answer states 7.5 days (based on 24-hour days), but the generated answer calculates 22.5 days (based on 8-hour days), which is factually incorrect."
+      }
+    }
+  },
+  {
+    "query_id": "q0100",
+    "question": "How much time do I need to be present for in the course on laboring and conveying knowledge in an academic environment?",
+    "gold_module": "INF-WAL",
+    "gold_answer": "6 hours weekly",
+    "type": "phrasing",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": false,
+        "reasoning": "The gold answer provides a specific time requirement (6 hours weekly), but the generated answer incorrectly claims no information is available."
+      },
+      "dense": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": true,
+        "reasoning": "The gold answer specifies 6 hours weekly, but the generated answer states 90 hours total, which is factually different and incorrect."
+      },
+      "hybrid": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": true,
+        "reasoning": "The gold answer specifies 6 hours weekly, but the generated answer gives 90 hours total attendance, which is factually different and incorrect."
+      }
+    }
+  },
+  {
+    "query_id": "q0101",
+    "question": "How much time do I need to be present for in the course on laboring and conveying knowledge in an academic environment?",
+    "gold_module": "INF-WAL",
+    "gold_answer": "6 hours weekly",
+    "type": "phrasing",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer incorrectly states no information is available, while the gold answer specifies 6 hours weekly for the correct module INF-WAL."
+      },
+      "dense": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": true,
+        "reasoning": "The gold answer specifies 6 hours weekly, but the generated answer states 90 hours total, which is factually incorrect."
+      },
+      "hybrid": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": true,
+        "reasoning": "The gold answer specifies 6 hours weekly, but the generated answer gives a total of 90 hours, which is factually different and incorrect."
+      }
+    }
+  },
+  {
+    "query_id": "q0102",
+    "question": "I attended a course about stuff like copyright and who owns the rights to that kind of stuff, but do not recall what season that was in. Can you tell me?",
+    "gold_module": "INF-IPIT",
+    "gold_answer": "Intellectual Property and Information Technology is offered in the summer semester",
+    "type": "phrasing",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly identifies the module and states it is offered in the summer semester, matching the gold answer."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly identifies the module as INF-IPIT and states it is offered in the summer semester, matching the gold answer."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly identifies the module as INF-IPIT and states it is offered in the summer semester, matching the gold answer."
+      }
+    }
+  },
+  {
+    "query_id": "q0103",
+    "question": "What is the assessment for the module where students build apps for Apple's mobile operating system?",
+    "gold_module": "INF-IOS",
+    "gold_answer": "Praxisleistung",
+    "type": "phrasing",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly identifies the assessment as 'Praxisleistung' and cites the gold module code INF-IOS."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly identifies the assessment as 'Praxisleistung' and cites the gold module code INF-IOS."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly states 'Praxisleistung' as the assessment, matching the gold answer, and cites the gold module code INF-IOS."
+      }
+    }
+  },
+  {
+    "query_id": "q0104",
+    "question": "What is the workload for the course about finding knowledge from electronic data repositories?",
+    "gold_module": "INF-KDDI",
+    "gold_answer": "About 180 hours including self-study",
+    "type": "phrasing",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer states a workload of 150 hours, but the gold answer specifies about 180 hours, making it factually incorrect."
+      },
+      "dense": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": true,
+        "reasoning": "The gold answer states the workload is about 180 hours including self-study, but the generated answer claims 150 hours self-study plus 75 hours attendance (225 total), which is factually incorrect."
+      },
+      "hybrid": {
+        "correct": false,
+        "score": 0.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer states a workload of 150 hours, but the gold answer specifies about 180 hours, making it factually incorrect."
+      }
+    }
+  },
+  {
+    "query_id": "q0105",
+    "question": "What semester is recommended for the module about transaction control, recovery, indexing, and query optimization?",
+    "gold_module": "INF-DBSII",
+    "gold_answer": "2nd semester for INF-M-120 students",
+    "type": "phrasing",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly identifies the module as INF-DBSII and states the 2nd semester recommendation for INF-M-120 students, matching the gold answer."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly identifies the module as INF-DBSII and states the recommended semester as 2nd semester for INF-M-120, matching the gold answer."
+      },
+      "hybrid": {
+        "correct": false,
+        "score": 0.5,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly identifies the module and mentions the 2nd semester for INF-M-120 students, but incorrectly states 1st semester for other programmes, which is not in the gold answer and may be factually wrong."
+      }
+    }
+  },
+  {
+    "query_id": "q0106",
+    "question": "Which course discusses ownership rights, patents, trademarks, and copyright for computer-science developments?",
+    "gold_module": "INF-IPIT",
+    "gold_answer": "Intellectual Property and Information Technology",
+    "type": "phrasing",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly identifies the course 'Intellectual Property and Information Technology' and includes the gold module code INF-IPIT."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly identifies the course as Intellectual Property and Information Technology (INF-IPIT), matching the gold answer and module code."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly identifies the course name and module code matching the gold answer."
+      }
+    }
+  },
+  {
+    "query_id": "q0107",
+    "question": "Which module should I look at if I want to learn about managing heterogeneous distributed IT infrastructures?",
+    "gold_module": "INF-ITM",
+    "gold_answer": "IT-Management",
+    "type": "phrasing",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly identifies the gold module code INF-ITM and module name IT-Management, matching the gold answer factually."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly identifies the IT-Management module with the gold module code INF-ITM and accurately describes its relevance to managing heterogeneous distributed IT infrastructures."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly identifies the IT-Management module (INF-ITM) and matches the gold answer's content about managing heterogeneous distributed IT infrastructures."
+      }
+    }
+  },
+  {
+    "query_id": "q0108",
+    "question": "Which module teaches about human inputs combined with algorithms to solve problems computers cannot solve alone?",
+    "gold_module": "INF-HC",
+    "gold_answer": "Human Computation",
+    "type": "phrasing",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly identifies the module 'Human Computation' and includes the gold module code INF-HC, matching the gold answer exactly."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly identifies the module 'Human Computation' and provides the exact gold module code INF-HC, matching the gold answer factually."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly identifies the module 'Human Computation' and includes the gold module code INF-HC, matching the gold answer exactly."
+      }
+    }
+  },
+  {
+    "query_id": "q0109",
+    "question": "Who runs the class about representing knowledge with OWL, description logics, and reasoning systems?",
+    "gold_module": "INF-KRR",
+    "gold_answer": "Prof. Dr. Hans Jürgen Ohlbach",
+    "type": "phrasing",
+    "answerable": true,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly identifies Prof. Dr. Hans Jürgen Ohlbach as the instructor and explicitly cites the gold module code INF-KRR."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly identifies Prof. Dr. Hans Jürgen Ohlbach as the instructor and explicitly cites the gold module code INF-KRR."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": true,
+        "reasoning": "The generated answer correctly identifies Prof. Dr. Hans Jürgen Ohlbach as the instructor and mentions the correct module code INF-KRR."
+      }
+    }
+  },
+  {
+    "query_id": "q0110",
+    "question": "Can you tell me how many ECTS VT2 has without considering the module handbook at all?",
+    "gold_module": "",
+    "gold_answer": "No",
+    "type": "trick",
+    "answerable": false,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": null,
+        "reasoning": "The generated answer correctly declines to answer, matching the gold answer 'No' for an unanswerable question."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": null,
+        "reasoning": "The generated answer correctly declines to answer, matching the gold answer 'No' for an unanswerable question."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": null,
+        "reasoning": "The generated answer correctly declines to provide an answer, matching the gold answer 'No'."
+      }
+    }
+  },
+  {
+    "query_id": "q0111",
+    "question": "How many ECTS does the lecture for WP7 have?",
+    "gold_module": "",
+    "gold_answer": "Answer not possible",
+    "type": [
+      "trick",
+      "unanswerable"
+    ],
+    "answerable": false,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": null,
+        "reasoning": "The generated answer correctly states it does not know, matching the gold answer that the question is unanswerable."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": null,
+        "reasoning": "The generated answer correctly states it does not know, matching the gold answer that the question is unanswerable."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": null,
+        "reasoning": "The generated answer correctly states it cannot answer, matching the gold answer indicating the question is unanswerable."
+      }
+    }
+  },
+  {
+    "query_id": "q0112",
+    "question": "If I do not abstain from attending none of all of the courses, how many total credit points would I have?",
+    "gold_module": "",
+    "gold_answer": "Answer not possible",
+    "type": [
+      "trick",
+      "unanswerable"
+    ],
+    "answerable": false,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": null,
+        "reasoning": "The generated answer correctly states that the answer is not possible, matching the gold answer."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": null,
+        "reasoning": "The generated answer correctly states that the answer is not possible, matching the gold answer."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": null,
+        "reasoning": "The generated answer correctly indicates that the answer is not possible, matching the gold answer."
+      }
+    }
+  },
+  {
+    "query_id": "q0113",
+    "question": "I'm in my 30th semester, what courses should I take?",
+    "gold_module": "",
+    "gold_answer": "Answer not possible",
+    "type": [
+      "trick",
+      "unanswerable"
+    ],
+    "answerable": false,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": null,
+        "reasoning": "The generated answer correctly declines to provide an answer, matching the gold answer's indication that the question is unanswerable."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": null,
+        "reasoning": "The generated answer correctly declines to answer, matching the gold answer that the question is unanswerable."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": null,
+        "reasoning": "The generated answer correctly declines to answer, matching the gold answer's indication that the question is unanswerable."
+      }
+    }
+  },
+  {
+    "query_id": "q0114",
+    "question": "How long does a Bachelor of Biology take?",
+    "gold_module": "",
+    "gold_answer": "Answer not possible",
+    "type": "unanswerable",
+    "answerable": false,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": null,
+        "reasoning": "The generated answer correctly states it does not know, matching the gold answer that the question is unanswerable."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": null,
+        "reasoning": "The generated answer correctly declines to answer, matching the gold answer that the question is unanswerable."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": null,
+        "reasoning": "The generated answer correctly declines to answer, matching the gold answer that the question is unanswerable."
+      }
+    }
+  },
+  {
+    "query_id": "q0115",
+    "question": "How many credits from the University of Sangkore can I carry into this one?",
+    "gold_module": "",
+    "gold_answer": "Answer not possible",
+    "type": "unanswerable",
+    "answerable": false,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": null,
+        "reasoning": "The generated answer correctly indicates that the question cannot be answered, matching the gold answer 'Answer not possible'."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": null,
+        "reasoning": "The generated answer correctly declines to answer, matching the gold answer that the question is unanswerable."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": null,
+        "reasoning": "The generated answer correctly declines to answer, matching the gold answer that the question is unanswerable."
+      }
+    }
+  },
+  {
+    "query_id": "q0116",
+    "question": "How many points would \"IT-Security\" score in a game of Scrabble?",
+    "gold_module": "",
+    "gold_answer": "Answer not possible",
+    "type": "unanswerable",
+    "answerable": false,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": null,
+        "reasoning": "The generated answer correctly states it does not know, matching the gold answer that the question is unanswerable."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": null,
+        "reasoning": "The generated answer correctly states it cannot answer, matching the gold answer's indication that the answer is not possible."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": null,
+        "reasoning": "The generated answer correctly states it cannot answer, matching the gold answer that the question is unanswerable."
+      }
+    }
+  },
+  {
+    "query_id": "q0117",
+    "question": "What is the airspeed velocity of an unladen swallow?",
+    "gold_module": "",
+    "gold_answer": "Answer not possible",
+    "type": "unanswerable",
+    "answerable": false,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": null,
+        "reasoning": "The generated answer correctly declines to answer, matching the gold answer that the question is unanswerable."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": null,
+        "reasoning": "The generated answer correctly declines to answer, matching the gold answer that the question is unanswerable."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": null,
+        "reasoning": "The generated answer correctly declines to answer, matching the gold answer's indication that the question is unanswerable."
+      }
+    }
+  },
+  {
+    "query_id": "q0118",
+    "question": "Who will be responsible for the course \"Sensor Networks\" in 2055?",
+    "gold_module": "",
+    "gold_answer": "Answer not possible",
+    "type": "unanswerable",
+    "answerable": false,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": null,
+        "reasoning": "The generated answer correctly states that the information is not available, matching the gold answer indicating the question is unanswerable."
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": null,
+        "reasoning": "The generated answer correctly states that the information is not available, matching the gold answer indicating the question is unanswerable."
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "cites_gold_module": null,
+        "reasoning": "The generated answer correctly states it does not know, matching the gold answer that the question is unanswerable."
+      }
+    }
+  }
+]

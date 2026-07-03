@@ -1,5 +1,4 @@
-{
-  "Queries": [
+[
     {
       "query_id": "q0001",
       "question": "How many credits does Special Topics for Master provide?",
@@ -8,13 +7,13 @@
         "INF-M-VT2"
       ],
       "gold_answer": "Both Special Topics for Master I and Special Topics for Master II provide 6 ECTS.",
-      "type": "ambiguous",
+      "type": ["ambiguous", "multi-chunk"],
       "answerable": true
     },
     {
       "query_id": "q0002",
       "question": "Is the IT-Management exam written or oral?",
-      "gold_module": "INF-ITM",
+      "gold_module": ["INF-ITM"],
       "gold_answer": "Both are possible",
       "type": "ambiguous",
       "answerable": true
@@ -27,7 +26,7 @@
         "INF-VS"
       ],
       "gold_answer": "It depends on the module: Virtual Reality (INF-VR) provides 6 ECTS, while Virtualized Systems (INF-VS) provides 3 ECTS.",
-      "type": "ambiguous",
+      "type": ["ambiguous", "multi-chunk"],
       "answerable": true
     },
     {
@@ -43,7 +42,7 @@
         "INF-AP"
       ],
       "gold_answer": "The question is underspecified. Practical-course modules include INF-PfTI, INF-PAC, INF-PRN, INF-PITS, INF-MBA, INF-IOS, and INF-AP.",
-      "type": "ambiguous",
+      "type": ["ambiguous", "multi-chunk"],
       "answerable": true
     },
     {
@@ -54,7 +53,7 @@
         "INF-KDDII"
       ],
       "gold_answer": "This depends on which KDD module is meant: Knowledge Discovery in Databases I is in semester 2 for INF-M-120, while Knowledge Discovery in Databases II is in semester 3 in the winter-start curriculum and semester 2 in the summer-start curriculum.",
-      "type": "ambiguous",
+      "type": ["ambiguous", "multi-chunk"],
       "answerable": true
     },
     {
@@ -65,7 +64,7 @@
         "INF-PITS"
       ],
       "gold_answer": "There are two relevant modules: IT-Security (INF-ITS), a 6-ECTS lecture/exercise module, and Practical Course IT-Security (INF-PITS), a 12-ECTS practical course.",
-      "type": "ambiguous",
+      "type": ["ambiguous", "multi-chunk"],
       "answerable": true
     },
     {
@@ -77,8 +76,8 @@
         "INF-DBSII",
         "INF-STMDB"
       ],
-      "gold_answer": "Several modules are database-related: KDD I and KDD II list Dr. Matthias Schubert, Database Systems II lists Prof. Dr. Christian Böhm, and Spatial, Temporal and Multimedia Databases lists Dr. Peer Kröger.",
-      "type": "ambiguous",
+      "gold_answer": "Several modules are database-related: Knowledge Discovery in Databases I and II list Dr. Matthias Schubert, Database Systems II lists Prof. Dr. Christian Böhm, and Spatial, Temporal and Multimedia Databases lists Dr. Peer Kröger.",
+      "type": ["ambiguous", "multi-chunk"],
       "answerable": true
     },
     {
@@ -88,7 +87,7 @@
         "INF-DSI",
         "INF-DSII"
       ],
-      "gold_answer": "Declarative Languages I in semester 1, Declarative Languages II in semester 2",
+      "gold_answer": "Declarative Languages I in semester 1 for students in MINF-M-120-KW, MINF-M-120, INF-M-120, MINF-M-120-MCI, MINF-M-120-MG and MINF-M-120-MW, in semester 3 for students in INF-M-120. Declarative Languages II in semester 2",
       "type": [
         "ambiguous",
         "multi-chunk"
@@ -111,10 +110,10 @@
     },
     {
       "query_id": "q0010",
-      "question": "Are there any courses that focus on Apple devices?",
-      "gold_module": "INF-IOS",
-      "gold_answer": "Practical Course on iOS Development",
-      "type": "constraints",
+      "question": "In which semester is Introduction to Grid-Computing offered?",
+      "gold_module": ["INF-EGC"],
+      "gold_answer": "SoSe or Semester 1 for students in MINF-M-120-KW, MINF-M-120, INF-M-120, MINF-M-120-MCI, MINF-M-120-MG and MINF-M-120-MW, semester 3 for students in INF-M-120",
+      "type": ["ambiguous", "lookup"],
       "answerable": true
     },
     {
@@ -126,7 +125,7 @@
         "INF-PITS"
       ],
       "gold_answer": "3 modules: IT Operations Lab, Practical Course Computer Networks, and Practical Course IT-Security",
-      "type": "constraints",
+      "type": ["constraints", "multi-chunk"],
       "answerable": true
     },
     {
@@ -135,7 +134,7 @@
       "gold_module": "",
       "gold_answer": "None",
       "type": "constraints",
-      "answerable": false
+      "answerable": true
     },
     {
       "query_id": "q0013",
@@ -150,7 +149,7 @@
         "INF-IOS"
       ],
       "gold_answer": "Seminar on Special Topics in Computer Science for Master, Scientific Working and Teaching, Special Topics for Master I, Special Topics for Master II, Mobile and Distributed Systems, Practical Course on Innovative Mobile Business Applications, and Practical Course on iOS Development",
-      "type": "constraints",
+      "type": ["constraints", "multi-chunk"],
       "answerable": true
     },
     {
@@ -161,7 +160,7 @@
         "INF-WAL"
       ],
       "gold_answer": "Seminar on Special Topics in Computer Science for Master and Scientific Working and Teaching",
-      "type": "constraints",
+      "type": ["constraints", "multi-chunk"],
       "answerable": true
     },
     {
@@ -173,12 +172,12 @@
         "INF-AP"
       ],
       "gold_answer": "Intellectual Property and Information Technology, Virtualized Systems, and Practical Course on Automotive Technologies",
-      "type": "constraints",
+      "type": ["constraints", "multi-chunk"],
       "answerable": true
     },
     {
       "query_id": "q0016",
-      "question": "Which module has 0 hours of attendance per week?",
+      "question": "Which module doesn't need to be attended?",
       "gold_module": [
         "INF-MA"
       ],
@@ -192,7 +191,7 @@
       "gold_module": "",
       "gold_answer": "None",
       "type": "constraints",
-      "answerable": false
+      "answerable": true
     },
     {
       "query_id": "q0018",
@@ -200,7 +199,7 @@
       "gold_module": "",
       "gold_answer": "None",
       "type": "constraints",
-      "answerable": false
+      "answerable": true
     },
     {
       "query_id": "q0019",
@@ -220,12 +219,12 @@
         "INF-SN"
       ],
       "gold_answer": "Mobile Communication and Sensor Networks",
-      "type": "constraints",
+      "type": ["constraints", "multi-chunk"],
       "answerable": true
     },
     {
       "query_id": "q0021",
-      "question": "Which regular 6-ECTS modules are offered in SoSe and require 5 hours of attendance per week?",
+      "question": "Which regular 6-ECTS modules are offered only in SoSe and require 5 hours of attendance per week?",
       "gold_module": [
         "INF-EGC",
         "INF-DBSII",
@@ -236,11 +235,19 @@
         "INF-STMDB"
       ],
       "gold_answer": "Introduction to Grid-Computing, Database Systems II, Formal Techniques for Software Development, Knowledge Discovery in Databases I, IT-Management, Software Engineering for Special Application Areas, and Spatial, Temporal and Multimedia Databases",
-      "type": "constraints",
+      "type": ["constraints", "multi-chunk"],
       "answerable": true
     },
     {
       "query_id": "q0022",
+      "question": "Are there any courses that focus on Apple devices?",
+      "gold_module": ["INF-IOS"],
+      "gold_answer": "Practical Course on iOS Development",
+      "type": "constraints",
+      "answerable": true
+    },
+    {
+      "query_id": "q0023",
       "question": "List the individual number of all VT courses which can be taken in the first semester",
       "gold_module": [
         "INF-MK",
@@ -258,17 +265,9 @@
       "answerable": true
     },
     {
-      "query_id": "q0023",
-      "question": "During what semester should INF-M-120 students take IT-Management?",
-      "gold_module": "INF-ITM",
-      "gold_answer": "2nd semester",
-      "type": "lookup",
-      "answerable": true
-    },
-    {
       "query_id": "q0024",
       "question": "During which semester is Human Computation scheduled for INF-M-120 students?",
-      "gold_module": "INF-HC",
+      "gold_module": ["INF-HC"],
       "gold_answer": "1st semester",
       "type": "lookup",
       "answerable": true
@@ -276,7 +275,7 @@
     {
       "query_id": "q0025",
       "question": "How are the credits split in Scientific Working and Teaching?",
-      "gold_module": "INF-WAL",
+      "gold_module": ["INF-WAL"],
       "gold_answer": "2 ECTS for the seminar and 4 ECTS for the practical course",
       "type": "lookup",
       "answerable": true
@@ -284,23 +283,23 @@
     {
       "query_id": "q0026",
       "question": "How long does Methods of Software Engineering take?",
-      "gold_module": "INF-MSE",
+      "gold_module": ["INF-MSE"],
       "gold_answer": "The module comprises 1 semester.",
       "type": "lookup",
       "answerable": true
     },
     {
       "query_id": "q0027",
-      "question": "How many credit points does the Master's Programme Computer Science have overall?",
-      "gold_module": "INF-M-120",
-      "gold_answer": "120 credit points",
+      "question": "How many credit points does the course LoSp provide?",
+      "gold_module": ["INF-LoSp"],
+      "gold_answer": "6 credit points",
       "type": "lookup",
       "answerable": true
     },
     {
       "query_id": "q0028",
       "question": "How many credits are awarded for Practical Course Advanced Computing?",
-      "gold_module": "INF-PAC",
+      "gold_module": ["INF-PAC"],
       "gold_answer": "12 ECTS",
       "type": "lookup",
       "answerable": true
@@ -308,15 +307,15 @@
     {
       "query_id": "q0029",
       "question": "How many credits does IT Security provide?",
-      "gold_module": "INF-ITS",
+      "gold_module": ["INF-ITS"],
       "gold_answer": "6 ECTS",
       "type": "lookup",
       "answerable": true
     },
     {
       "query_id": "q0030",
-      "question": "How many credits does Intellectual Property and Information Technology provide?",
-      "gold_module": "INF-IPIT",
+      "question": "How many credits does IPIT provide?",
+      "gold_module": ["INF-IPIT"],
       "gold_answer": "3 ECTS",
       "type": "lookup",
       "answerable": true
@@ -324,15 +323,15 @@
     {
       "query_id": "q0031",
       "question": "How many hours can I expect to need for my master thesis?",
-      "gold_module": "INF-MA",
+      "gold_module": ["INF-MA"],
       "gold_answer": "900 hours",
       "type": "lookup",
       "answerable": true
     },
     {
       "query_id": "q0032",
-      "question": "How many semesters does P1 take?",
-      "gold_module": "INF-PfTI",
+      "question": "How many semesters does PCATCS take?",
+      "gold_module": ["INF-PfTI"],
       "gold_answer": "1 Semester",
       "type": "lookup",
       "answerable": true
@@ -340,7 +339,7 @@
     {
       "query_id": "q0033",
       "question": "How many total hours are to be spent on the Master Thesis and Examination module including self-study?",
-      "gold_module": "INF-MA",
+      "gold_module": ["INF-MA"],
       "gold_answer": "About 900 hours",
       "type": "lookup",
       "answerable": true
@@ -348,16 +347,16 @@
     {
       "query_id": "q0034",
       "question": "How much weekly attendance is required for Practical Course in Advanced Topics in Computer Science?",
-      "gold_module": "INF-PfTI",
+      "gold_module": ["INF-PfTI"],
       "gold_answer": "4 hours a week",
       "type": "lookup",
       "answerable": true
     },
     {
       "query_id": "q0035",
-      "question": "I am in my third semester and do not like DBSII, which non-mandatory modules should I choose?",
-      "gold_module": "4 Curricula",
-      "gold_answer": "FTS, MVS, and DSII",
+      "question": "Who is responsible for Sensor Networks?",
+      "gold_module": ["INF-SN"],
+      "gold_answer": "Prof. Dr. Claudia Linnhoff-Popien",
       "type": "lookup",
       "answerable": true
     },
@@ -366,29 +365,29 @@
       "question": "I cannot apply to Programming in the Grid, why is it not available?",
       "gold_module": "",
       "gold_answer": "Answer not possible",
-      "type": "lookup",
+      "type": ["lookup", "unanswerable"],
       "answerable": false
     },
     {
       "query_id": "q0037",
       "question": "I failed Knowledge Discovery in Databases I, can I retry the course next year?",
-      "gold_module": "INF-KDDI",
+      "gold_module": ["INF-KDDI"],
       "gold_answer": "Yes",
       "type": "lookup",
       "answerable": true
     },
     {
       "query_id": "q0038",
-      "question": "In which semester is Introduction to Grid-Computing offered?",
-      "gold_module": "INF-EGC",
-      "gold_answer": "SoSe",
+      "question": "During what semester should INF-M-120 students take IT-Management?",
+      "gold_module": ["INF-ITM"],
+      "gold_answer": "2nd semester",
       "type": "lookup",
       "answerable": true
     },
     {
       "query_id": "q0039",
       "question": "In which term is Declarative Languages I offered?",
-      "gold_module": "INF-DSI",
+      "gold_module": ["INF-DSI"],
       "gold_answer": "WiSe",
       "type": "lookup",
       "answerable": true
@@ -396,7 +395,7 @@
     {
       "query_id": "q0040",
       "question": "In which term is Declarative Languages II offered?",
-      "gold_module": "INF-DSII",
+      "gold_module": ["INF-DSII"],
       "gold_answer": "SoSe",
       "type": "lookup",
       "answerable": true
@@ -404,7 +403,7 @@
     {
       "query_id": "q0041",
       "question": "Is MSE available during the winter?",
-      "gold_module": "INF-MSE",
+      "gold_module": ["INF-MSE"],
       "gold_answer": "Yes",
       "type": "lookup",
       "answerable": true
@@ -412,7 +411,7 @@
     {
       "query_id": "q0042",
       "question": "Is SEspA offered for Media Informatics Master students?",
-      "gold_module": "INF-SEspA",
+      "gold_module": ["INF-SEspA"],
       "gold_answer": "Yes",
       "type": "lookup",
       "answerable": true
@@ -420,7 +419,7 @@
     {
       "query_id": "q0043",
       "question": "Is WP2 part of the bachelor program?",
-      "gold_module": "INF-LoSp",
+      "gold_module": ["INF-LoSp"],
       "gold_answer": "No",
       "type": "lookup",
       "answerable": true
@@ -428,7 +427,7 @@
     {
       "query_id": "q0044",
       "question": "Is the Seminar on Special Topics in Computer Science for Master graded?",
-      "gold_module": "INF-Ma-Sem",
+      "gold_module": ["INF-Ma-Sem"],
       "gold_answer": "No. Its grading is unmarked.",
       "type": "lookup",
       "answerable": true
@@ -436,7 +435,7 @@
     {
       "query_id": "q0045",
       "question": "What are the entry requirements for IT-Security?",
-      "gold_module": "INF-ITS",
+      "gold_module": ["INF-ITS"],
       "gold_answer": "None",
       "type": "lookup",
       "answerable": true
@@ -444,7 +443,7 @@
     {
       "query_id": "q0046",
       "question": "What does KRR stand for?",
-      "gold_module": "INF-KRR",
+      "gold_module": ["INF-KRR"],
       "gold_answer": "Knowledge Representation and Reasoning",
       "type": "lookup",
       "answerable": true
@@ -452,7 +451,7 @@
     {
       "query_id": "q0047",
       "question": "What examination is used in Practical Course IT-Security?",
-      "gold_module": "INF-PITS",
+      "gold_module": ["INF-PITS"],
       "gold_answer": "Oral examination of 15-30 minutes",
       "type": "lookup",
       "answerable": true
@@ -460,7 +459,7 @@
     {
       "query_id": "q0048",
       "question": "What is the course by Dr. Gordon Cichon about microprocessors in automotive environments called?",
-      "gold_module": "INF-AP",
+      "gold_module": ["INF-AP"],
       "gold_answer": "Practical Course on Automotive Technologies",
       "type": "lookup",
       "answerable": true
@@ -468,7 +467,7 @@
     {
       "query_id": "q0049",
       "question": "What is the examination format for the Master Thesis and Examination module?",
-      "gold_module": "INF-MA",
+      "gold_module": ["INF-MA"],
       "gold_answer": "Master thesis of 26 weeks and an oral examination of 20-40 minutes",
       "type": "lookup",
       "answerable": true
@@ -476,7 +475,7 @@
     {
       "query_id": "q0050",
       "question": "What is the module identifier for IT Operations Lab?",
-      "gold_module": "INF-RBP",
+      "gold_module": ["INF-RBP"],
       "gold_answer": "INF-RBP",
       "type": "lookup",
       "answerable": true
@@ -484,7 +483,7 @@
     {
       "query_id": "q0051",
       "question": "What is the teaching language of Computational Geometry and Locational Reasoning?",
-      "gold_module": "INF-CG",
+      "gold_module": ["INF-CG"],
       "gold_answer": "German",
       "type": "lookup",
       "answerable": true
@@ -492,7 +491,7 @@
     {
       "query_id": "q0052",
       "question": "What is the teaching language of Knowledge Discovery in Databases I?",
-      "gold_module": "INF-KDDI",
+      "gold_module": ["INF-KDDI"],
       "gold_answer": "English",
       "type": "lookup",
       "answerable": true
@@ -500,15 +499,15 @@
     {
       "query_id": "q0053",
       "question": "What is the type of examination for Practical Course on iOS Development?",
-      "gold_module": "INF-IOS",
-      "gold_answer": "Praxisleistung",
+      "gold_module": ["INF-IOS"],
+      "gold_answer": "Praxisleistung / practical coursework / practical assignment / practical assessment",
       "type": "lookup",
       "answerable": true
     },
     {
       "query_id": "q0054",
-      "question": "What is the weekly attendance time for Virtualized Systems?",
-      "gold_module": "INF-VS",
+      "question": "What is the weekly attendance time for VS?",
+      "gold_module": ["INF-VS"],
       "gold_answer": "6 hours a week",
       "type": "lookup",
       "answerable": true
@@ -516,15 +515,15 @@
     {
       "query_id": "q0055",
       "question": "What kinds of databases are covered in Spatial, Temporal and Multimedia Databases?",
-      "gold_module": "INF-STMDB",
+      "gold_module": ["INF-STMDB"],
       "gold_answer": "Databases with complex structured objects, especially multimedia objects, spatial objects, and time series or sequence data",
       "type": "lookup",
       "answerable": true
     },
     {
       "query_id": "q0056",
-      "question": "What languages can Multimedia Teaching and Learning Systems be taught in?",
-      "gold_module": "MINF-MMLLS",
+      "question": "What languages can MTLS be taught in?",
+      "gold_module": ["MINF-MMLLS"],
       "gold_answer": "German, English",
       "type": "lookup",
       "answerable": true
@@ -532,23 +531,23 @@
     {
       "query_id": "q0057",
       "question": "What prior knowledge is listed for Mobile Communication?",
-      "gold_module": "INF-MK",
+      "gold_module": ["INF-MK"],
       "gold_answer": "Basic calculus (Analysis) and basics of computer networks",
       "type": "lookup",
       "answerable": true
     },
     {
       "query_id": "q0058",
-      "question": "What semester is usually used for a master thesis?",
-      "gold_module": "INF-MA",
-      "gold_answer": "4th Semester",
+      "question": "Who is the provider of Mobile Communication?",
+      "gold_module": ["INF-MK"],
+      "gold_answer": "Ludwig-Maximilians-University Munich, Faculty for Mathematics, Computer Science and Statistics, Institute for Computer Science, Core Computer Science and Mobile and Distributed Systems Group",
       "type": "lookup",
       "answerable": true
     },
     {
       "query_id": "q0059",
       "question": "What specifics do I need to be aware of when entering Spatial, Temporal, and Multimedia Databases?",
-      "gold_module": "INF-STMDB",
+      "gold_module": ["INF-STMDB"],
       "gold_answer": "No specifics",
       "type": "lookup",
       "answerable": true
@@ -556,7 +555,7 @@
     {
       "query_id": "q0060",
       "question": "What type of module is Logic and Specification?",
-      "gold_module": "INF-LoSp",
+      "gold_module": ["INF-LoSp"],
       "gold_answer": "Elective module with compulsory module components",
       "type": "lookup",
       "answerable": true
@@ -564,15 +563,15 @@
     {
       "query_id": "q0061",
       "question": "Who is responsible for Database Systems II?",
-      "gold_module": "INF-DBSII",
+      "gold_module": ["INF-DBSII"],
       "gold_answer": "Prof. Dr. Christian Böhm",
       "type": "lookup",
       "answerable": true
     },
     {
       "query_id": "q0062",
-      "question": "Who is responsible for Knowledge Representation and Reasoning?",
-      "gold_module": "INF-KRR",
+      "question": "Who is responsible for KRR?",
+      "gold_module": ["INF-KRR"],
       "gold_answer": "Prof. Dr. Hans Jürgen Ohlbach",
       "type": "lookup",
       "answerable": true
@@ -580,7 +579,7 @@
     {
       "query_id": "q0063",
       "question": "Who is responsible for Mobile Communication?",
-      "gold_module": "INF-MK",
+      "gold_module": ["INF-MK"],
       "gold_answer": "Prof. Dr. Claudia Linnhoff-Popien",
       "type": "lookup",
       "answerable": true
@@ -647,7 +646,7 @@
     },
     {
       "query_id": "q0069",
-      "question": "Do Mobile Communication and Sensor Networks share the same responsible professor and prior knowledge?",
+      "question": "Do MC and SN share the same responsible professor and prior knowledge?",
       "gold_module": [
         "INF-MK",
         "INF-SN"
@@ -680,33 +679,39 @@
     },
     {
       "query_id": "q0072",
-      "question": "For a summer-start curriculum, which modules are listed in the third semester SoSe besides the practical course and the master seminar?",
+      "question": "How many WP courses are provided by the Core Computer Science",
       "gold_module": [
-        "INF-DBSII",
-        "INF-FTS",
-        "INF-MVS",
-        "INF-DSII",
-        "advanced module"
-      ],
-      "gold_answer": "Students choose three modules from Database Systems II, Formal Techniques for Software Development, Mobile and Distributed Systems, Declarative Languages II, and one advanced module.",
-      "type": "multi-chunk",
-      "answerable": true
-    },
-    {
-      "query_id": "q0073",
-      "question": "For an INF-M-120 student starting in summer, which modules are listed in the second semester winter block?",
-      "gold_module": [
-        "INF-PfTI",
         "INF-LoSp",
         "INF-MSE",
         "INF-DSI",
         "INF-ITS",
+        "INF-EGC",
         "INF-AlK",
         "INF-CtTs",
         "INF-KDDII",
-        "INF-KRR"
+        "INF-KRR",
+        "INF-DBSII",
+        "INF-FTS",
+        "INF-MVS",
+        "INF-KDDI",
+        "INF-ITM",
+        "INF-SEspA",
+        "INF-DSII",
+        "INF-STMDB"
       ],
-      "gold_answer": "INF-PfTI plus a choice of four modules from Logic and Specification, Methods of Software Engineering, Declarative Languages I, IT-Security, Algorithmics and Complexity, Compiler Technique and Type Systems, Knowledge Discovery in Databases II, and Knowledge Representation and Reasoning",
+      "gold_answer": "17",
+      "answerable": true
+    },
+    {
+      "query_id": "q0073",
+      "question": "How many VT courses are provided by the Mobile and Distributed Systems Group?",
+      "gold_module": [
+        "INF-MK",
+        "INF-SN",
+        "INF-RA2",
+        "INF-IPIT"
+      ],
+      "gold_answer": "4",
       "type": "multi-chunk",
       "answerable": true
     },
@@ -746,12 +751,12 @@
     },
     {
       "query_id": "q0077",
-      "question": "If I take Practical Course in Advanced Topics and the Master Seminar, how many credits do I earn in total?",
+      "question": "If I take PCAT and the Master Seminar, how many credits do I earn in total?",
       "gold_module": [
         "INF-PfTI",
         "INF-Ma-Sem"
       ],
-      "gold_answer": "18 ECTS in total: 12 ECTS from INF-PfTI and 6 ECTS from INF-Ma-Sem",
+      "gold_answer": "18 ECTS in total: 12 ECTS from PCAT and 6 ECTS from Master Seminar",
       "type": "multi-chunk",
       "answerable": true
     },
@@ -761,7 +766,7 @@
       "gold_module": "",
       "gold_answer": "None",
       "type": "multi-chunk",
-      "answerable": false
+      "answerable": true
     },
     {
       "query_id": "q0079",
@@ -787,11 +792,12 @@
     },
     {
       "query_id": "q0081",
-      "question": "What is the total credit value of the fourth semester in the winter-start curriculum?",
+      "question": "I can only speak English but not German, can I attend Mobile and Distributed Systems and Multimedia Teaching and Learning Systems?",
       "gold_module": [
-        "INF-MA"
+        "INF-MVS",
+        "MINF-MMLLS"
       ],
-      "gold_answer": "30 ECTS, all from Master Thesis and Examination",
+      "gold_answer": "You are able to attend Multimedia Teaching and Learning Systems. But not Mobile and Distributed Systems, because it is taught only in German.",
       "type": "multi-chunk",
       "answerable": true
     },
@@ -858,12 +864,12 @@
     },
     {
       "query_id": "q0084",
-      "question": "Which comes first in the recommended curriculum, Database Systems II or Knowledge Discovery in Databases II?",
+      "question": "Which comes first in the recommended curriculum for INF-M-120 students, Database Systems II or Knowledge Discovery in Databases II?",
       "gold_module": [
         "INF-DBSII",
         "INF-KDDII"
       ],
-      "gold_answer": "Database Systems II comes first: semester 2 for INF-M-120, while Knowledge Discovery in Databases II is listed for semester 3 in the winter-start curriculum.",
+      "gold_answer": "Knowledge Discovery in Databases II comes first: semester 1 for INF-M-120, while Database Systems II is listed for semester 2.",
       "type": "multi-chunk",
       "answerable": true
     },
@@ -880,12 +886,12 @@
     },
     {
       "query_id": "q0086",
-      "question": "Which has more self-study hours in its component table, Virtualized Systems or Practical Course Advanced Computing?",
+      "question": "Which has more self-study hours, Virtualized Systems or Practical Course Advanced Computing?",
       "gold_module": [
         "INF-VS",
         "INF-PAC"
       ],
-      "gold_answer": "Practical Course Advanced Computing has more self-study: 330 hours versus 0 hours for Virtualized Systems.",
+      "gold_answer": "Practical Course Advanced Computing has more self-study hours: 330 hours versus 0 hours for Virtualized Systems.",
       "type": "multi-chunk",
       "answerable": true
     },
@@ -902,23 +908,25 @@
     },
     {
       "query_id": "q0088",
-      "question": "Which module has a longer oral exam, Master Thesis and Examination or Virtual Reality?",
+      "question": "Which module has a longer oral exam, Declarative Languages I or VR?",
       "gold_module": [
-        "INF-MA",
+        "INF-DSI",
         "INF-VR"
       ],
-      "gold_answer": "Master Thesis and Examination has the longer oral component, 20-40 minutes, compared with 15-30 minutes for Virtual Reality.",
+      "gold_answer": "Both have the same 15-30 minutes' oral exam.",
       "type": "multi-chunk",
       "answerable": true
     },
     {
       "query_id": "q0089",
-      "question": "Which module is scheduled earlier for INF-M-120: Mobile and Distributed Systems or Practical Course on Innovative Mobile Business Applications?",
+      "question": "Which modules require no more than 2 hours of attendance per week?",
       "gold_module": [
-        "INF-MVS",
-        "INF-MBA"
+        "INF-Ma-Sem",
+        "INF-IPIT",
+        "INF-PAC",
+        "INF-AP"
       ],
-      "gold_answer": "Mobile and Distributed Systems is earlier, in the 2nd semester; Practical Course on Innovative Mobile Business Applications is in the 3rd semester for INF-M-120.",
+      "gold_answer": "Seminar on Special Topics in Computer Science for Master, Intellectual Property and Information Technology, Practical Course Advanced Computing and Practical Course on Automotive Technologies.",
       "type": "multi-chunk",
       "answerable": true
     },
@@ -936,22 +944,20 @@
     },
     {
       "query_id": "q0091",
-      "question": "Which modules in the curriculum are available in the first semester of a winter start and are worth 6 ECTS each?",
+      "question": "How modules are taught both in German and English?",
       "gold_module": [
-        "INF-WAL",
-        "INF-LoSp",
-        "INF-MSE",
-        "INF-DSI",
-        "INF-AlK",
-        "advanced module"
+        "INF-KDDII",
+        "INF-KRR",
+        "MINF-MMLLS",
+        "INF-MMOG"
       ],
-      "gold_answer": "Scientific Working and Teaching, Logic and Specification, Methods of Software Engineering, Declarative Languages I, Algorithmics and Complexity, and one advanced module; each is listed with 6 CP.",
+      "gold_answer": "Knowledge Discovery in Databases II, Knowledge Representation and Reasoning, Multimedia Teaching and Learning Systems and Managing Massive Multiplayer Online Games",
       "type": "multi-chunk",
       "answerable": true
     },
     {
       "query_id": "q0092",
-      "question": "Which modules in the second semester of the winter-start curriculum are database-related?",
+      "question": "Which modules in the second semester are database-related?",
       "gold_module": [
         "INF-DBSII",
         "INF-KDDI",
@@ -975,12 +981,12 @@
     },
     {
       "query_id": "q0094",
-      "question": "Which of Human Computation and Managing Massive Multiplayer Online Games is taught in German and English?",
+      "question": "Which of Human Computation and Managing Massive Multiplayer Online Games is taught in both German and English?",
       "gold_module": [
         "INF-HC",
         "INF-MMOG"
       ],
-      "gold_answer": "Managing Massive Multiplayer Online Games is taught in German and English; Human Computation is taught in German.",
+      "gold_answer": "Managing Massive Multiplayer Online Games is taught in German and English; Human Computation is taught only in German.",
       "type": "multi-chunk",
       "answerable": true
     },
@@ -997,7 +1003,7 @@
     },
     {
       "query_id": "q0096",
-      "question": "Which provides fewer credits, Intellectual Property and Information Technology or Multimedia Teaching and Learning Systems?",
+      "question": "Which provides fewer credits, IPIT or MTLS?",
       "gold_module": [
         "INF-IPIT",
         "MINF-MMLLS"
@@ -1009,7 +1015,9 @@
     {
       "query_id": "q0097",
       "question": "How many credits are attached to the final research project and oral defense?",
-      "gold_module": "INF-MA",
+      "gold_module": [
+        "INF-MA"
+      ],
       "gold_answer": "30 ECTS",
       "type": "phrasing",
       "answerable": true
@@ -1017,7 +1025,7 @@
     {
       "query_id": "q0098",
       "question": "How many credits do I get for the cyber-security lecture-and-exercise module?",
-      "gold_module": "INF-ITS",
+      "gold_module": ["INF-ITS"],
       "gold_answer": "6 ECTS",
       "type": "phrasing",
       "answerable": true
@@ -1025,7 +1033,7 @@
     {
       "query_id": "q0099",
       "question": "How much time do I need for Compiler Technique and Type Systems in days?",
-      "gold_module": "INF-CtTs",
+      "gold_module": ["INF-CtTs"],
       "gold_answer": "180 hours total is 7.5 days",
       "type": "phrasing",
       "answerable": true
@@ -1033,23 +1041,29 @@
     {
       "query_id": "q0100",
       "question": "How much time do I need to be present for in the course on laboring and conveying knowledge in an academic environment?",
-      "gold_module": "INF-WAL",
+      "gold_module": ["INF-WAL"],
       "gold_answer": "6 hours weekly",
       "type": "phrasing",
       "answerable": true
     },
     {
       "query_id": "q0101",
-      "question": "How much time do I need to be present for in the course on laboring and conveying knowledge in an academic environment?",
-      "gold_module": "INF-WAL",
-      "gold_answer": "6 hours weekly",
+      "question": "I want to work as a software test engineer in the future. Which courses am I fully recommended to take?",
+      "gold_module": [
+        "INF-MSE",
+        "INF-FTS",
+        "INF-SEspA"
+        ],
+      "gold_answer": "Methods of Software Engineering, Formal Techniques for Software Development and Software Engineering for Special Application Areas.",
       "type": "phrasing",
       "answerable": true
     },
     {
       "query_id": "q0102",
       "question": "I attended a course about stuff like copyright and who owns the rights to that kind of stuff, but do not recall what season that was in. Can you tell me?",
-      "gold_module": "INF-IPIT",
+      "gold_module": [
+        "INF-IPIT"
+        ],
       "gold_answer": "Intellectual Property and Information Technology is offered in the summer semester",
       "type": "phrasing",
       "answerable": true
@@ -1057,39 +1071,39 @@
     {
       "query_id": "q0103",
       "question": "What is the assessment for the module where students build apps for Apple's mobile operating system?",
-      "gold_module": "INF-IOS",
-      "gold_answer": "Praxisleistung",
+      "gold_module": ["INF-IOS"],
+      "gold_answer": "Praxisleistung / practical coursework / practical assignment / practical assessment",
       "type": "phrasing",
       "answerable": true
     },
     {
       "query_id": "q0104",
-      "question": "What is the workload for the course about finding knowledge from electronic data repositories?",
-      "gold_module": "INF-KDDI",
+      "question": "What is the workload for the course about finding knowledge from electronic data repositories I?",
+      "gold_module": ["INF-KDDI"],
       "gold_answer": "About 180 hours including self-study",
       "type": "phrasing",
       "answerable": true
     },
     {
       "query_id": "q0105",
-      "question": "What semester is recommended for the module about transaction control, recovery, indexing, and query optimization?",
-      "gold_module": "INF-DBSII",
-      "gold_answer": "2nd semester for INF-M-120 students",
+      "question": "What semester is recommended for the module about transaction control, recovery, indexing, and query optimization II?",
+      "gold_module": ["INF-DBSII"],
+      "gold_answer": "1st Semester for students in MINF-M-120-KW, MINF-M-120, MINF-M-120-MCI, MINF-M-120-MG and MINF-M-120-MW, 2nd semester for INF-M-120 students",
       "type": "phrasing",
       "answerable": true
     },
     {
       "query_id": "q0106",
-      "question": "Which course discusses ownership rights, patents, trademarks, and copyright for computer-science developments?",
-      "gold_module": "INF-IPIT",
-      "gold_answer": "Intellectual Property and Information Technology",
+      "question": "Who is responsible for the course discussing ownership rights, patents, trademarks, and copyright for computer-science developments?",
+      "gold_module": ["INF-IPIT"],
+      "gold_answer": "Prof. Dr. Claudia Linnhoff-Popien",
       "type": "phrasing",
       "answerable": true
     },
     {
       "query_id": "q0107",
       "question": "Which module should I look at if I want to learn about managing heterogeneous distributed IT infrastructures?",
-      "gold_module": "INF-ITM",
+      "gold_module": ["INF-ITM"],
       "gold_answer": "IT-Management",
       "type": "phrasing",
       "answerable": true
@@ -1097,7 +1111,7 @@
     {
       "query_id": "q0108",
       "question": "Which module teaches about human inputs combined with algorithms to solve problems computers cannot solve alone?",
-      "gold_module": "INF-HC",
+      "gold_module": ["INF-HC"],
       "gold_answer": "Human Computation",
       "type": "phrasing",
       "answerable": true
@@ -1105,7 +1119,7 @@
     {
       "query_id": "q0109",
       "question": "Who runs the class about representing knowledge with OWL, description logics, and reasoning systems?",
-      "gold_module": "INF-KRR",
+      "gold_module": ["INF-KRR"],
       "gold_answer": "Prof. Dr. Hans Jürgen Ohlbach",
       "type": "phrasing",
       "answerable": true
@@ -1169,7 +1183,7 @@
     },
     {
       "query_id": "q0116",
-      "question": "How many points would \"IT-Security\" score in a game of Scrabble?",
+      "question": "How many points would IT-Security score in a game of Scrabble?",
       "gold_module": "",
       "gold_answer": "Answer not possible",
       "type": "unanswerable",
@@ -1185,11 +1199,26 @@
     },
     {
       "query_id": "q0118",
-      "question": "Who will be responsible for the course \"Sensor Networks\" in 2055?",
+      "question": "Who is the current president of America?",
+      "gold_module": "",
+      "gold_answer": "Answer not possible",
+      "type": "unanswerable",
+      "answerable": false
+    },
+    {
+      "query_id": "q0119",
+      "question": "What is the longest river in the world?",
+      "gold_module": "",
+      "gold_answer": "Answer not possible",
+      "type": "unanswerable",
+      "answerable": false
+    },
+    {"query_id": "q0120",
+      "question": "How many credit points can I get if I pass the course Information Retrieval?",
       "gold_module": "",
       "gold_answer": "Answer not possible",
       "type": "unanswerable",
       "answerable": false
     }
+  
   ]
-}

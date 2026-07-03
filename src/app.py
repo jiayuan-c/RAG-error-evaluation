@@ -2,7 +2,7 @@ import streamlit as st
 from index_io import Query, load_chunks, load_doc_embeddings
 from encoder import encode
 from retriever_dense import DenseRetriever
-from generator import generate
+from generator_ds import generate
 
 @st.cache_resource
 def load_system():

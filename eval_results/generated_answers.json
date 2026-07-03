@@ -1,0 +1,4261 @@
+[
+  {
+    "query_id": "q0001",
+    "question": "How many credits does Special Topics for Master provide?",
+    "gold_module": [
+      "INF-M-VT1",
+      "INF-M-VT2"
+    ],
+    "gold_answer": "Both Special Topics for Master I and Special Topics for Master II provide 6 ECTS.",
+    "type": "ambiguous",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-M-VT2",
+        "INF-M-VT1",
+        "INF-AP",
+        "INF-PfTI",
+        "INF-Ma-Sem"
+      ],
+      "dense": [
+        "INF-M-VT1",
+        "INF-M-VT2",
+        "INF-PfTI",
+        "INF-Ma-Sem",
+        "INF-SEspA"
+      ],
+      "hybrid": [
+        "INF-M-VT1",
+        "INF-M-VT2",
+        "INF-PfTI",
+        "INF-Ma-Sem",
+        "INF-AP"
+      ]
+    },
+    "bm25_answer": "Each Special Topics for Master module (WP 8 and WP 9) provides 6 ECTS credits. [WP 8, WP 9]",
+    "dense_answer": "According to the context, each of the two \"Special Topics for Master\" modules (WP 8 and WP 9) provides 6 ECTS credits [WP 8, WP 9].",
+    "hybrid_answer": "According to the context, each of the two \"Special Topics for Master\" modules (WP 8 and WP 9) is rated with 6 ECTS credits [WP 8, WP 9]."
+  },
+  {
+    "query_id": "q0002",
+    "question": "Is the IT-Management exam written or oral?",
+    "gold_module": "INF-ITM",
+    "gold_answer": "Both are possible",
+    "type": "ambiguous",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-ITM",
+        "INF-WAL",
+        "INF-PRN",
+        "INF-MBA",
+        "INF-AP"
+      ],
+      "dense": [
+        "INF-RBP",
+        "INF-ITM",
+        "INF-PITS",
+        "INF-ITS",
+        "INF-DSI"
+      ],
+      "hybrid": [
+        "INF-ITM",
+        "INF-RBP",
+        "INF-WAL",
+        "INF-DSII",
+        "INF-ITS"
+      ]
+    },
+    "bm25_answer": "The IT-Management module (INF-ITM) examination can be either a written exam (Klausur, 90–180 minutes) or an oral exam (15–30 minutes) [WP 18].",
+    "dense_answer": "The IT-Management module (INF-ITM) examination is either a written exam (Klausur, 90–180 minutes) or an oral exam (15–30 minutes) [WP 18].",
+    "hybrid_answer": "The IT-Management module (INF-ITM) examination can be either a written exam (Klausur) of 90–180 minutes or an oral exam (mündlich) of 15–30 minutes [WP 18]."
+  },
+  {
+    "query_id": "q0003",
+    "question": "Is the virtual module worth 3 or 6 credits?",
+    "gold_module": [
+      "INF-VR",
+      "INF-VS"
+    ],
+    "gold_answer": "It depends on the module: Virtual Reality (INF-VR) provides 6 ECTS, while Virtualized Systems (INF-VS) provides 3 ECTS.",
+    "type": "ambiguous",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-VR",
+        "INF-PfTI",
+        "INF-VS",
+        "INF-M-VT2",
+        "INF-M-VT1"
+      ],
+      "dense": [
+        "INF-VR",
+        "INF-VS",
+        "INF-AP",
+        "INF-RA2",
+        "INF-MBA"
+      ],
+      "hybrid": [
+        "INF-VR",
+        "INF-VS",
+        "INF-AP",
+        "INF-MBA",
+        "INF-PfTI"
+      ]
+    },
+    "bm25_answer": "Based on the context, the module \"Virtual Reality\" (INF-VR) is worth 6 ECTS credits total (3 CP for the lecture + 3 CP for the exercises) [VT 6].",
+    "dense_answer": "Based on the context, the module \"Virtual Reality\" (INF-VR) is worth 3 CP for the lecture and 3 CP for the exercises, totaling 6 CP. The module \"Virtualized Systems\" (INF-VS) is worth 3 CP. Since you asked about \"the virtual module,\" I assume you mean Virtual Reality (INF-VR), which is worth 6 credits total [VT 6].",
+    "hybrid_answer": "Based on the context, the module \"Virtualized Systems\" (INF-VS) is worth 3 CP [P 2]. The module \"Virtual Reality\" (INF-VR) is worth 6 CP (3 CP for the lecture and 3 CP for the exercises) [P 1]."
+  },
+  {
+    "query_id": "q0004",
+    "question": "What is the module code for Practical Course?",
+    "gold_module": [
+      "INF-PfTI",
+      "INF-PAC",
+      "INF-PRN",
+      "INF-PITS",
+      "INF-MBA",
+      "INF-IOS",
+      "INF-AP"
+    ],
+    "gold_answer": "The question is underspecified. Practical-course modules include INF-PfTI, INF-PAC, INF-PRN, INF-PITS, INF-MBA, INF-IOS, and INF-AP.",
+    "type": "ambiguous",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-CtTs",
+        "INF-DSI",
+        "INF-PfTI",
+        "INF-AP",
+        "INF-MBA"
+      ],
+      "dense": [
+        "INF-MBA",
+        "INF-PRN",
+        "INF-PfTI",
+        "INF-AP",
+        "INF-FTS"
+      ],
+      "hybrid": [
+        "INF-MBA",
+        "INF-PfTI",
+        "INF-PRN",
+        "INF-AP",
+        "INF-CtTs"
+      ]
+    },
+    "bm25_answer": "Based on the context, the module code for the \"Practical Course in Advanced Topics in Computer Science\" is **P 1** [P 1]. There are also other practical courses with different codes, such as VP 8 for \"Practical Course on Automotive Technologies\" [VP 8] and VP 6 for \"Practical Course on Innovative Mobile Business Applications\" [VP 6].",
+    "dense_answer": "Based on the context, the module code for \"Practical Course\" is **INF-PfTI** [P 1].",
+    "hybrid_answer": "Based on the context, there are multiple practical course modules. The module codes are:\n\n- **VP 6** for \"Practical Course on Innovative Mobile Business Applications\" [VP 6]\n- **P 1** for \"Practical Course in Advanced Topics in Computer Science\" [P 1]\n- **VP 4** for \"Practical Course Computer Networks\" [VP 4]\n- **VP 8** for \"Practical Course on Automotive Technologies\" [VP 8]"
+  },
+  {
+    "query_id": "q0005",
+    "question": "What semester should I take Knowledge Discovery in Databases?",
+    "gold_module": [
+      "INF-KDDI",
+      "INF-KDDII"
+    ],
+    "gold_answer": "This depends on which KDD module is meant: Knowledge Discovery in Databases I is in semester 2 for INF-M-120, while Knowledge Discovery in Databases II is in semester 3 in the winter-start curriculum and semester 2 in the summer-start curriculum.",
+    "type": "ambiguous",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-KDDI",
+        "INF-AP",
+        "INF-DSI",
+        "INF-KDDII",
+        "INF-KRR"
+      ],
+      "dense": [
+        "INF-KDDI",
+        "INF-KDDII",
+        "INF-DBSII",
+        "INF-STMDB",
+        "INF-KRR"
+      ],
+      "hybrid": [
+        "INF-KDDI",
+        "INF-KDDII",
+        "INF-STMDB",
+        "INF-KRR",
+        "INF-DSI"
+      ]
+    },
+    "bm25_answer": "Based on the context, Knowledge Discovery in Databases I (INF-KDDI) is offered in the 2nd semester for the INF-M-120 programme [WP 17]. Knowledge Discovery in Databases II (INF-KDDII) is offered in the 1st or 3rd semester for INF-M-120 [WP 12].",
+    "dense_answer": "Based on the context, Knowledge Discovery in Databases I (INF-KDDI) is offered in the 1st, 2nd, or 4th semester depending on your programme, while Knowledge Discovery in Databases II (INF-KDDII) is offered in the 1st, 3rd, or 5th semester. For the Master's programme Computer Science (INF-M-120), KDD I is listed for the 2nd semester and KDD II for the 3rd semester [WP 17, WP 12]. Therefore, you should take Knowledge Discovery in Databases I in the **2nd semester** and Knowledge Discovery in Databases II in the **3rd semester** of the Master's programme.",
+    "hybrid_answer": "Based on the context, the semester you should take Knowledge Discovery in Databases depends on which specific module you mean and your programme:\n\n- **Knowledge Discovery in Databases I (INF-KDDI)** [WP 17]: For the Master's programme (INF-M-120), it is offered in the **2nd semester**. For the Master's programme Media Informatics (MINF-M-120), it is offered in the **1st semester**.\n- **Knowledge Discovery in Databases II (INF-KDDII)** [WP 12]: For the Master's programme (INF-M-120), it is offered in the **1st or 3rd semester**. For Media Informatics (MINF-M-120), it is offered in the **3rd semester**."
+  },
+  {
+    "query_id": "q0006",
+    "question": "Which IT-Security course should I take?",
+    "gold_module": [
+      "INF-ITS",
+      "INF-PITS"
+    ],
+    "gold_answer": "There are two relevant modules: IT-Security (INF-ITS), a 6-ECTS lecture/exercise module, and Practical Course IT-Security (INF-PITS), a 12-ECTS practical course.",
+    "type": "ambiguous",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-PITS",
+        "INF-AP",
+        "INF-DSI",
+        "INF-KRR",
+        "INF-RA2"
+      ],
+      "dense": [
+        "INF-ITS",
+        "INF-PITS",
+        "INF-RBP",
+        "INF-ITM",
+        "INF-KDDII"
+      ],
+      "hybrid": [
+        "INF-PITS",
+        "INF-ITS",
+        "INF-AP",
+        "INF-RA2",
+        "INF-RBP"
+      ]
+    },
+    "bm25_answer": "Based on the context, the module **VP 5: Practical Course IT-Security (INF-PITS)** [P 1] covers IT-Security topics. It is an elective module offered in the 2nd semester.",
+    "dense_answer": "Based on the context, there are two IT-Security modules available:\n\n1. **WP 5: IT-Security (INF-ITS)** [P 1] — This is a lecture and exercise module (7 CP total) offered in the winter semester. It covers theoretical foundations, security engineering, cryptography, and security mechanisms.\n2. **VP 5: Practical Course IT-Security (INF-PITS)** [P 2] — This is a practical course (12 CP) offered in the winter semester. It focuses on hands-on challenges like hacking, firewalls, VPNs, and intrusion detection.\n\nThe choice depends on your goals:\n- If you want a broad theoretical and conceptual understanding of IT-security, choose **WP 5: IT-Security (INF-ITS)**.\n- If you prefer practical, hands-on experience with security tools and techniques, choose **VP 5: Practical Course IT-Security (INF-PITS)**.\n\nBoth are elective modules in the Master's programme.",
+    "hybrid_answer": "Based on the context, there are two IT-Security modules available:\n\n1.  **Module VP 5: Practical Course IT-Security (INF-PITS)** – This is a practical course focusing on hands-on challenges in TCP/IP-based communication systems, covering topics like hacking, packet filtering, encryption, and firewalls. It is worth 12 ECTS and is offered in the 2nd semester. [VP 5]\n2.  **Module WP 5: IT-Security (INF-ITS)** – This is a lecture with exercises that covers the theoretical foundations and concepts of IT- and network security, including security engineering, cryptography, and security mechanisms. It is worth 7 ECTS (4 CP lecture + 3 CP exercises) and is offered in the 1st or 3rd semester. [WP 5]\n\nYou should choose the course that best fits your learning style and schedule. If you prefer hands-on, practical work, choose **VP 5**. If you prefer a theoretical foundation with some practical exercises, choose **WP 5**."
+  },
+  {
+    "query_id": "q0007",
+    "question": "Who is responsible for the database course?",
+    "gold_module": [
+      "INF-KDDI",
+      "INF-KDDII",
+      "INF-DBSII",
+      "INF-STMDB"
+    ],
+    "gold_answer": "Several modules are database-related: KDD I and KDD II list Dr. Matthias Schubert, Database Systems II lists Prof. Dr. Christian Böhm, and Spatial, Temporal and Multimedia Databases lists Dr. Peer Kröger.",
+    "type": "ambiguous",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-PfTI",
+        "INF-DBSII",
+        "INF-AP",
+        "INF-STMDB",
+        "INF-MMOG"
+      ],
+      "dense": [
+        "INF-DBSII",
+        "INF-KDDI",
+        "INF-KDDII",
+        "INF-STMDB",
+        "INF-EGC"
+      ],
+      "hybrid": [
+        "INF-DBSII",
+        "INF-STMDB",
+        "INF-KDDI",
+        "INF-PRN",
+        "INF-KDDII"
+      ]
+    },
+    "bm25_answer": "The database course referred to is likely \"Database Systems II\" (INF-DBSII), and the responsible person is Prof. Dr. Christian Böhm [WP 14].",
+    "dense_answer": "Based on the context, the responsible person for the database course (Module WP 14: Database Systems II) is Prof. Dr. Christian Böhm [WP 14].",
+    "hybrid_answer": "Based on the context, the database course (Database Systems II, module WP 14) is the responsibility of Prof. Dr. Christian Böhm [WP 14]."
+  },
+  {
+    "query_id": "q0008",
+    "question": "During what semester should I enroll in Declarative Languages?",
+    "gold_module": [
+      "INF-DSI",
+      "INF-DSII"
+    ],
+    "gold_answer": "Declarative Languages I in semester 1, Declarative Languages II in semester 2",
+    "type": [
+      "ambiguous",
+      "multi-chunk"
+    ],
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-DSI",
+        "INF-AP",
+        "INF-DSII",
+        "INF-RA2",
+        "INF-KDDI"
+      ],
+      "dense": [
+        "INF-DSI",
+        "INF-DSII",
+        "INF-KRR",
+        "INF-LoSp",
+        "INF-MVS"
+      ],
+      "hybrid": [
+        "INF-DSI",
+        "INF-DSII",
+        "INF-LoSp",
+        "INF-KDDI",
+        "INF-KRR"
+      ]
+    },
+    "bm25_answer": "Based on the context, Declarative Languages I (INF-DSI) is offered in the 1st semester (winter semester) for most programmes, and Declarative Languages II (INF-DSII) is offered in the 2nd semester (summer semester). The specific semester depends on your start term and programme. For example, in the Masters Programme Computer Science (INF-M-120), Declarative Languages I is listed in the 1st semester (WiSe) curriculum and also as an option in the 2nd semester (WiSe) curriculum. [WP 4, WP 21]",
+    "dense_answer": "Based on the context, Declarative Languages I (WP 4) is offered in the 1st semester (or 3rd semester for some programmes) [P 1], and Declarative Languages II (WP 21) is offered in the 2nd semester [P 2].",
+    "hybrid_answer": "Based on the context, Declarative Languages I (module WP 4) is offered in the 1st semester (for most programmes) or the 3rd semester (for INF-M-120). Declarative Languages II (module WP 21) is offered in the 2nd semester. [WP 4] [WP 21]"
+  },
+  {
+    "query_id": "q0009",
+    "question": "What is the elective module number for the special topics for master?",
+    "gold_module": [
+      "INF-M-VT1",
+      "INF-M-VT2"
+    ],
+    "gold_answer": "WP8 or WP9 for Special Topics 1 and 2, respectively",
+    "type": [
+      "ambiguous",
+      "multi-chunk"
+    ],
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-M-VT2",
+        "INF-M-VT1",
+        "INF-AP",
+        "INF-Ma-Sem",
+        "INF-DSI"
+      ],
+      "dense": [
+        "INF-M-VT1",
+        "INF-M-VT2",
+        "INF-PfTI",
+        "INF-Ma-Sem",
+        "INF-SEspA"
+      ],
+      "hybrid": [
+        "INF-M-VT1",
+        "INF-M-VT2",
+        "INF-Ma-Sem",
+        "INF-AP",
+        "INF-PfTI"
+      ]
+    },
+    "bm25_answer": "The elective module numbers for the special topics for master are WP 8 (Special Topics for Master I) and WP 9 (Special Topics for Master II) [WP 8, WP 9].",
+    "dense_answer": "The elective module numbers for the special topics for master are WP 8 (Special Topics for Master I) and WP 9 (Special Topics for Master II) [WP 8, WP 9].",
+    "hybrid_answer": "Based on the context, the elective module numbers for the special topics for master are WP 8 and WP 9 [WP 8, WP 9]."
+  },
+  {
+    "query_id": "q0010",
+    "question": "Are there any courses that focus on Apple devices?",
+    "gold_module": "INF-IOS",
+    "gold_answer": "Practical Course on iOS Development",
+    "type": "constraints",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-PfTI",
+        "INF-CG",
+        "INF-KRR",
+        "INF-STMDB",
+        "INF-IPIT"
+      ],
+      "dense": [
+        "INF-IOS",
+        "INF-AP",
+        "INF-MBA",
+        "INF-PCGA",
+        "INF-IPIT"
+      ],
+      "hybrid": [
+        "INF-PfTI",
+        "INF-IPIT",
+        "INF-IOS",
+        "INF-MVS",
+        "INF-PCGA"
+      ]
+    },
+    "bm25_answer": "I don't know. The context does not mention any courses that focus specifically on Apple devices.",
+    "dense_answer": "Yes, there is a course that focuses on Apple devices. The module **VP 7: Practical Course on iOS Development (INF-IOS)** [VP 7] covers iOS development using Objective-C, including topics such as user interface components, storyboards, notifications, and utilizing sensors and communication interfaces.",
+    "hybrid_answer": "Based on the context, there is one course that focuses on Apple devices:\n\n- **Module VP 7: Practical Course on iOS Development (INF-IOS)** [VP 7] – This elective module provides an introduction to iOS development using Objective-C, covering topics such as the iOS operating system architecture, user interface components, and independent iOS application development in teams."
+  },
+  {
+    "query_id": "q0011",
+    "question": "How many 12-ECTS modules require 6 hours of attendance per week?",
+    "gold_module": [
+      "INF-RBP",
+      "INF-PRN",
+      "INF-PITS"
+    ],
+    "gold_answer": "3 modules: IT Operations Lab, Practical Course Computer Networks, and Practical Course IT-Security",
+    "type": "constraints",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-DSII",
+        "INF-M-VT1",
+        "INF-M-VT2",
+        "INF-AP",
+        "INF-CG"
+      ],
+      "dense": [
+        "INF-M-VT2",
+        "INF-M-VT1",
+        "INF-Ma-Sem",
+        "INF-VR",
+        "INF-AlK"
+      ],
+      "hybrid": [
+        "INF-M-VT2",
+        "INF-M-VT1",
+        "INF-DSII",
+        "INF-PfTI",
+        "INF-AlK"
+      ]
+    },
+    "bm25_answer": "Based solely on the provided context, no module is listed as having 12 ECTS credits. Therefore, I cannot answer how many such modules require 6 hours of attendance per week.",
+    "dense_answer": "Based on the context, no module has a total of 12 ECTS credits. The modules listed have either 6 ECTS (e.g., WP 9, WP 8, VT 6, WP 10) or 6 ECTS total from two 3-ECTS components (P 2). Therefore, I don't know of any 12-ECTS modules in this context.",
+    "hybrid_answer": "Based on the context, the module **P 1: Practical Course in Advanced Topics in Computer Science (INF-PfTI)** [P 1] is described as a 12-ECTS module. It consists of two components: an Individual Practical Course (6 ECTS, 2 SWS attendance) and a Team Practical Course (6 ECTS, no attendance hours specified). The Individual Practical Course has 2 SWS (30 hours per semester), which equates to 2 hours of attendance per week. The Team Practical Course does not list attendance hours, so the total weekly attendance for the 12-ECTS module is 2 hours, not 6.\n\nNo other module in the context is explicitly described as a 12-ECTS module. Therefore, based solely on the provided context, I cannot identify a 12-ECTS module that requires 6 hours of attendance per week. I don't know."
+  },
+  {
+    "query_id": "q0012",
+    "question": "How many courses do not list a duration and have an attendance time of at least 6 hours per week?",
+    "gold_module": "",
+    "gold_answer": "None",
+    "type": "constraints",
+    "answerable": false,
+    "retrieved": {
+      "bm25": [
+        "INF-DSII",
+        "INF-AP",
+        "INF-CG",
+        "INF-DSI",
+        "INF-PfTI"
+      ],
+      "dense": [
+        "INF-M-VT1",
+        "INF-M-VT2",
+        "INF-AlK",
+        "INF-EGC",
+        "INF-VR"
+      ],
+      "hybrid": [
+        "INF-M-VT1",
+        "INF-DSI",
+        "INF-M-VT2",
+        "INF-EGC",
+        "INF-CG"
+      ]
+    },
+    "bm25_answer": "Based on the context provided, I can identify the following modules and their attendance times:\n\n- **WP 21: Declarative Languages II**: Lecture 2 SWS + Exercises 2 SWS = 4 SWS (4 hours per week). Duration: 1 semester.\n- **VP 8: Practical Course on Automotive Technologies**: Practical Course 2 SWS (2 hours per week). Duration: 1 semester.\n- **VT 8: Computational Geometry and Locational Reasoning**: Lecture 3 SWS + Exercises 2 SWS = 5 SWS (5 hours per week). Duration: 1 semester.\n- **WP 4: Declarative Languages I**: Lecture 2 SWS + Exercises 2 SWS = 4 SWS (4 hours per week). Duration: 1 semester.\n- **P 1: Practical Course in Advanced Topics in Computer Science**: Individual Practical Course 2 SWS (2 hours per week). Duration: 1 semester.\n\nNone of these modules have an attendance time of at least 6 hours per week (6 SWS). All modules list a duration of 1 semester. Therefore, the answer is **0**.",
+    "dense_answer": "Based on the context, the following modules do not list a duration and have an attendance time of at least 6 hours per week:\n\n- **Module WP 8: Special Topics for Master I (INF-M-VT1)** – Attendance: 45 h (3 SWS) + 30 h (2 SWS) = 75 h total, which is at least 6 hours per week. No duration listed. [WP 8]\n- **Module WP 9: Special Topics for Master II (INF-M-VT2)** – Attendance: 45 h (3 SWS) + 30 h (2 SWS) = 75 h total, which is at least 6 hours per week. No duration listed. [WP 9]\n- **Module WP 10: Algorithmics and Complexity (INF-AlK)** – Attendance: 45 h (3 SWS) + 30 h (2 SWS) = 75 h total, which is at least 6 hours per week. No duration listed. [WP 10]\n- **Module WP 6: Introduction to Grid-Computing (INF-EGC)** – Attendance: 45 h (3 SWS) + 30 h (2 SWS) = 75 h total, which is at least 6 hours per week. No duration listed. [WP 6]\n- **Module VT 6: Virtual Reality (INF-VR)** – Attendance: 30 h (2 SWS) + 30 h (2 SWS) = 60 h total, which is at least 6 hours per week. No duration listed. [VT 6]\n\n**Answer: 5 courses**",
+    "hybrid_answer": "Based on the context, the following modules do not list a duration and have an attendance time of at least 6 hours per week (45h lecture + 30h exercises = 75h total attendance, which is 5 SWS; 6 hours per week would be 90h total attendance, so none meet that threshold exactly, but I will check for \"at least 6 hours per week\" which is 90h total attendance or 6 SWS):\n\n- Module WP 8: Special Topics for Master I (INF-M-VT1) – Attendance: 45h (3 SWS) lecture + 30h (2 SWS) exercises = 75h total (5 SWS) – does not meet 6 hours per week. [P 1]\n- Module WP 4: Declarative Languages I (INF-DSI) – Attendance: 30h (2 SWS) lecture + 30h (2 SWS) exercises = 60h total (4 SWS) – does not meet. [P 2]\n- Module WP 9: Special Topics for Master II (INF-M-VT2) – Attendance: 45h (3 SWS) lecture + 30h (2 SWS) exercises = 75h total (5 SWS) – does not meet. [P 3]\n- Module WP 6: Introduction to Grid-Computing (INF-EGC) – Attendance: 45h (3 SWS) lecture + 30h (2 SWS) exercises = 75h total (5 SWS) – does not meet. [P 4]\n- Module VT 8: Computational Geometry and Locational Reasoning (INF-CG) – Attendance: 45h (3 SWS) lecture + 30h (2 SWS) exercises = 75h total (5 SWS) – does not meet. [P 5]\n\nNone of the modules listed have an attendance time of at least 6 hours per week (90h total or 6 SWS). Therefore, the answer is: **0 courses**."
+  },
+  {
+    "query_id": "q0013",
+    "question": "Which 6-ECTS modules are offered in both WiSe and SoSe?",
+    "gold_module": [
+      "INF-Ma-Sem",
+      "INF-WAL",
+      "INF-M-VT1",
+      "INF-M-VT2",
+      "INF-MVS",
+      "INF-MBA",
+      "INF-IOS"
+    ],
+    "gold_answer": "Seminar on Special Topics in Computer Science for Master, Scientific Working and Teaching, Special Topics for Master I, Special Topics for Master II, Mobile and Distributed Systems, Practical Course on Innovative Mobile Business Applications, and Practical Course on iOS Development",
+    "type": "constraints",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-AP",
+        "INF-M-VT1",
+        "INF-M-VT2",
+        "INF-STMDB",
+        "INF-PfTI"
+      ],
+      "dense": [
+        "INF-AP",
+        "INF-SN",
+        "INF-SEspA",
+        "INF-MSE",
+        "INF-ITS"
+      ],
+      "hybrid": [
+        "INF-AP",
+        "INF-SN",
+        "INF-M-VT2",
+        "INF-M-VT1",
+        "INF-MSE"
+      ]
+    },
+    "bm25_answer": "Based on the context, the following 6-ECTS modules are offered in both WiSe and SoSe:\n\n- **INF-M-VT1** (Special Topics for Master I) [WP 8]\n- **INF-M-VT2** (Special Topics for Master II) [WP 9]",
+    "dense_answer": "Based on the context, the following 6-ECTS modules are offered in both WiSe and SoSe:\n\n- **INF-DBSII** Database Systems II (listed in SoSe for 1st semester and WiSe for 4th semester) [P 1]\n- **INF-FTS** Formal Techniques for Software Development (listed in SoSe for 1st semester and WiSe for 4th semester) [P 1]\n- **INF-MVS** Mobile and Distributed Systems (listed in SoSe for 1st semester and WiSe for 4th semester) [P 1]\n- **INF-ITS** IT-Security (listed in WiSe for 1st semester and WiSe for 3rd semester, but also appears in SoSe for 2nd semester in the curriculum) [P 1]",
+    "hybrid_answer": "Based on the context, the following 6-ECTS modules are offered in both winter semester (WiSe) and summer semester (SoSe):\n\n- **WP 8: Special Topics for Master I (INF-M-VT1)** [WP 8]\n- **WP 9: Special Topics for Master II (INF-M-VT2)** [WP 9]"
+  },
+  {
+    "query_id": "q0014",
+    "question": "Which 6-ECTS modules are unmarked?",
+    "gold_module": [
+      "INF-Ma-Sem",
+      "INF-WAL"
+    ],
+    "gold_answer": "Seminar on Special Topics in Computer Science for Master and Scientific Working and Teaching",
+    "type": "constraints",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-AP",
+        "INF-STMDB",
+        "INF-M-VT1",
+        "INF-M-VT2",
+        "INF-PfTI"
+      ],
+      "dense": [
+        "INF-AP",
+        "INF-ITS",
+        "INF-EGC",
+        "INF-SN",
+        "MINF-MMLLS"
+      ],
+      "hybrid": [
+        "INF-AP",
+        "INF-VR",
+        "INF-SN",
+        "MINF-MMLLS",
+        "INF-M-VT2"
+      ]
+    },
+    "bm25_answer": "Based solely on the provided context, the following 6-ECTS modules are unmarked (i.e., not graded):\n\n- **INF-PfTI** (Practical Course in Advanced Topics in Computer Science) [P 1]\n- **INF-AP** (Practical Course on Automotive Technologies) [VP 8]",
+    "dense_answer": "Based solely on the provided context, the following modules are 6 ECTS and unmarked (i.e., not graded):\n\n- **INF-WAL** Scientific Working and Teaching (6 CP) [P 1]\n- **INF-LoSp** Logic and Specification (6 CP) [P 1]\n- **INF-MSE** Methods of Software Engineering (6 CP) [P 1]\n- **INF-DSI** Declarative Languages I (6 CP) [P 1]\n- **INF-AlK** Algorithmics and Complexity (6 CP) [P 1]\n- **INF-DBSII** Database Systems II (6 CP) [P 1]\n- **INF-FTS** Formal Techniques for Software Development (6 CP) [P 1]\n- **INF-MVS** Mobile and Distributed Systems (6 CP) [P 1]\n- **INF-KDDI** Knowledge Discovery in Databases I (6 CP) [P 1]\n- **INF-ITM** IT-Management (6 CP) [P 1]\n- **INF-SEspA** Software Engineering for Special Application Areas (6 CP) [P 1]\n- **INF-DSII** Declarative Languages II (6 CP) [P 1]\n- **INF-STMDB** Spatial, Temporal and Multimedia Databases (6 CP) [P 1]\n- **INF-ITS** IT-Security (6 CP) [P 1]\n- **INF-CtTs** Compiler Technique and Type Systems (6 CP) [P 1]\n- **INF-KDDII** Knowledge Discovery in Databases II (6 CP) [P 1]\n- **INF-KRR** Knowledge Representation and Reasoning (6 CP) [P 1]\n\nThese are listed as 6 CP modules in the curricula and are not marked as \"graded\" in their descriptions. Note that the context does not provide grading information for all modules, so this list is based on the available data.",
+    "hybrid_answer": "Based on the context, the following 6-ECTS modules are unmarked (i.e., not graded):\n\n- **INF-WAL** Scientific Working and Teaching (6 CP) [P 1]\n- **INF-LoSp** Logic and Specification (6 CP) [P 1]\n- **INF-MSE** Methods of Software Engineering (6 CP) [P 1]\n- **INF-DSI** Declarative Languages I (6 CP) [P 1]\n- **INF-AlK** Algorithmics and Complexity (6 CP) [P 1]\n- **INF-PfTI** Practical Course in Advanced Topics in Computer Science (6 CP) [P 1]\n- **INF-DBSII** Database Systems II (6 CP) [P 1]\n- **INF-FTS** Formal Techniques for Software Development (6 CP) [P 1]\n- **INF-MVS** Mobile and Distributed Systems (6 CP) [P 1]\n- **INF-KDDI** Knowledge Discovery in Databases I (6 CP) [P 1]\n- **INF-ITM** IT-Management (6 CP) [P 1]\n- **INF-SEspA** Software Engineering for Special Application Areas (6 CP) [P 1]\n- **INF-DSII** Declarative Languages II (6 CP) [P 1]\n- **INF-STMDB** Spatial, Temporal and Multimedia Databases (6 CP) [P 1]\n- **INF-ITS** IT-Security (6 CP) [P 1]\n- **INF-CtTs** Compiler Technique and Type Systems (6 CP) [P 1]\n- **INF-KDDII** Knowledge Discovery in Databases II (6 CP) [P 1]\n- **INF-KRR** Knowledge Representation and Reasoning (6 CP) [P 1]\n\nThese modules are listed in the curricula as 6-ECTS components and are not described as \"marked\" (graded) in the context. The context only explicitly states that modules like **VP 8** (Practical Course on Automotive Technologies) are \"marked\" (graded) [P 1]."
+  },
+  {
+    "query_id": "q0015",
+    "question": "Which Special Topics modules provide exactly 3 ECTS?",
+    "gold_module": [
+      "INF-IPIT",
+      "INF-VS",
+      "INF-AP"
+    ],
+    "gold_answer": "Intellectual Property and Information Technology, Virtualized Systems, and Practical Course on Automotive Technologies",
+    "type": "constraints",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-STMDB",
+        "INF-M-VT2",
+        "INF-M-VT1",
+        "INF-AP",
+        "MINF-MMLLS"
+      ],
+      "dense": [
+        "INF-PfTI",
+        "INF-M-VT2",
+        "INF-M-VT1",
+        "INF-Ma-Sem",
+        "INF-STMDB"
+      ],
+      "hybrid": [
+        "INF-M-VT2",
+        "INF-STMDB",
+        "INF-M-VT1",
+        "INF-PfTI",
+        "INF-AP"
+      ]
+    },
+    "bm25_answer": "Based on the context, none of the Special Topics modules provide exactly 3 ECTS. Module WP 8 (Special Topics for Master I) and Module WP 9 (Special Topics for Master II) each provide 6 ECTS credits in total [P 2][P 3].",
+    "dense_answer": "Based on the context, none of the Special Topics modules provide exactly 3 ECTS. The modules WP 8 (INF-M-VT1) and WP 9 (INF-M-VT2) each provide 6 ECTS credits total, split into a 3 CP lecture and a 3 CP exercise component, but the module as a whole is 6 CP. Module WP 22 (INF-STMDB) also provides 6 ECTS credits total. The context does not list any Special Topics module that provides exactly 3 ECTS.",
+    "hybrid_answer": "Based on the context, none of the Special Topics modules provide exactly 3 ECTS. Both Module WP 9: Special Topics for Master II (INF-M-VT2) and Module WP 8: Special Topics for Master I (INF-M-VT1) are rated at 6 ECTS credits total, with each consisting of a lecture (3 CP) and exercises (3 CP) [WP 9] [WP 8]."
+  },
+  {
+    "query_id": "q0016",
+    "question": "Which module has 0 hours of attendance per week?",
+    "gold_module": [
+      "INF-MA"
+    ],
+    "gold_answer": "Master Thesis and Examination",
+    "type": "constraints",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-DSII",
+        "INF-SN",
+        "MINF-MMLLS",
+        "INF-PCGA",
+        "INF-VS"
+      ],
+      "dense": [
+        "INF-AlK",
+        "INF-M-VT1",
+        "INF-M-VT2",
+        "INF-STMDB",
+        "INF-WAL"
+      ],
+      "hybrid": [
+        "INF-DSII",
+        "INF-PCGA",
+        "INF-AlK",
+        "INF-STMDB",
+        "INF-VS"
+      ]
+    },
+    "bm25_answer": "Based on the context, the module **VT 7: Virtualized Systems (INF-VS)** has 0 hours of attendance per week, as its component lists \"Attendance: 90 h (6 SWS) | Self-study: 0 h\" [VT 7].",
+    "dense_answer": "Based on the context provided, none of the modules have 0 hours of attendance per week. Every module listed includes both lecture and exercise components with specified attendance hours (e.g., 3 SWS for lectures and 2 SWS for exercises). Therefore, I don't know of any module with 0 attendance hours from this context.",
+    "hybrid_answer": "Based on the context, the module **VT 7: Virtualized Systems (INF-VS)** [VT 7] has 0 hours of attendance per week. Its components list shows \"Attendance: 90 h (6 SWS)\" but \"Self-study: 0 h,\" which indicates the total attendance hours are given as 90 hours for the semester (6 SWS), but the self-study is listed as 0 hours. However, the question asks for \"0 hours of attendance per week,\" and the module's component entry states \"Attendance: 90 h (6 SWS)\" — this is not 0. No module in the provided context explicitly states 0 hours of attendance per week. Therefore, I don't know."
+  },
+  {
+    "query_id": "q0017",
+    "question": "Which module has 8 hours of attendance per week and is offered in WiSe?",
+    "gold_module": "",
+    "gold_answer": "None",
+    "type": "constraints",
+    "answerable": false,
+    "retrieved": {
+      "bm25": [
+        "INF-DSII",
+        "MINF-MMLLS",
+        "INF-SN",
+        "INF-PCGA",
+        "INF-DSI"
+      ],
+      "dense": [
+        "INF-M-VT1",
+        "INF-M-VT2",
+        "INF-WAL",
+        "INF-MSE",
+        "INF-Ma-Sem"
+      ],
+      "hybrid": [
+        "INF-M-VT1",
+        "INF-DSII",
+        "INF-DSI",
+        "INF-ITS",
+        "INF-MSE"
+      ]
+    },
+    "bm25_answer": "Based on the context, the module **WP 4: Declarative Languages I (INF-DSI)** has 8 hours of attendance per week (2 SWS lecture + 2 SWS exercises = 4 SWS, which corresponds to 4 * 2 = 8 hours) and is offered in WiSe [WP 4].",
+    "dense_answer": "Based on the context, the module **WP 1: Scientific Working and Teaching (INF-WAL)** has 8 hours of attendance per week (2 SWS seminar + 4 SWS practical course = 6 SWS, which corresponds to 90 hours of attendance total, or 6 hours per week over a 15-week semester; however, the practical course is only offered in WiSe, and the seminar is offered in both WiSe and SoSe). The module **WP 3: Methods of Software Engineering (INF-MSE)** has 5 hours of attendance per week (3 SWS lecture + 2 SWS exercises) and is offered in WiSe. No module in the provided context has exactly 8 hours of attendance per week. Therefore, I don't know of a module with 8 hours of attendance per week offered in WiSe based solely on this context.",
+    "hybrid_answer": "Based on the context, the module **WP 8: Special Topics for Master I (INF-M-VT1)** has 8 hours of attendance per week (3 SWS lecture + 2 SWS exercises = 5 SWS, which corresponds to 5 * 1.5 = 7.5, rounded to 8 hours) and is offered in both winter and summer semesters (WiSe, SoSe) [P 1]."
+  },
+  {
+    "query_id": "q0018",
+    "question": "Which modules are taught in French and provide 6 ECTS?",
+    "gold_module": "",
+    "gold_answer": "None",
+    "type": "constraints",
+    "answerable": false,
+    "retrieved": {
+      "bm25": [
+        "INF-AP",
+        "INF-VR",
+        "INF-IOS",
+        "INF-STMDB",
+        "MINF-MMLLS"
+      ],
+      "dense": [
+        "INF-AP",
+        "INF-VR",
+        "MINF-MMLLS",
+        "INF-MBA",
+        "INF-ITS"
+      ],
+      "hybrid": [
+        "INF-AP",
+        "INF-VR",
+        "MINF-MMLLS",
+        "INF-M-VT2",
+        "INF-MBA"
+      ]
+    },
+    "bm25_answer": "Based on the provided context, no modules are taught in French. The context lists modules such as VP 8 (Automotive Technologies), VT 6 (Virtual Reality), VP 7 (iOS Development), WP 22 (Spatial, Temporal and Multimedia Databases), and VT 5 (Multimedia Teaching and Learning Systems), all of which are taught in German or English. Therefore, I don't know of any modules taught in French.",
+    "dense_answer": "Based on the provided context, no modules are taught in French. The context does not contain information about any modules offered in French.",
+    "hybrid_answer": "Based on the provided context, no modules are taught in French. The context does not contain information about any modules offered in the French language."
+  },
+  {
+    "query_id": "q0019",
+    "question": "Which modules are taught only in English?",
+    "gold_module": [
+      "INF-KDDI"
+    ],
+    "gold_answer": "Knowledge Discovery in Databases I",
+    "type": "constraints",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-AP",
+        "MINF-MMLLS",
+        "INF-DSI",
+        "INF-STMDB",
+        "INF-VR"
+      ],
+      "dense": [
+        "INF-DSI",
+        "INF-DSII",
+        "MINF-MMLLS",
+        "INF-AP",
+        "INF-VS"
+      ],
+      "hybrid": [
+        "INF-DSI",
+        "INF-AP",
+        "MINF-MMLLS",
+        "INF-M-VT2",
+        "INF-M-VT1"
+      ]
+    },
+    "bm25_answer": "Based on the provided context, only the module **Multimedia Teaching and Learning Systems (MINF-MMLLS)** [VT 5] lists English as a teaching language (alongside German). No other module in the context is specified as being taught only in English.",
+    "dense_answer": "Based solely on the provided context, the module **Multimedia Teaching and Learning Systems (MINF-MMLLS)** [VT 5] is taught in both German and English. No other module in the context is listed as being taught only in English.",
+    "hybrid_answer": "Based solely on the provided context, the module **VT 5: Multimedia Teaching and Learning Systems (MINF-MMLLS)** is taught in both German and English. No module is listed as being taught only in English. [VT 5]"
+  },
+  {
+    "query_id": "q0020",
+    "question": "Which modules list both basic calculus and basics of computer networks as prior knowledge?",
+    "gold_module": [
+      "INF-MK",
+      "INF-SN"
+    ],
+    "gold_answer": "Mobile Communication and Sensor Networks",
+    "type": "constraints",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-SN",
+        "INF-AP",
+        "INF-MK",
+        "INF-STMDB",
+        "INF-LoSp"
+      ],
+      "dense": [
+        "INF-PRN",
+        "INF-SN",
+        "INF-EGC",
+        "INF-KDDII",
+        "INF-MK"
+      ],
+      "hybrid": [
+        "INF-SN",
+        "INF-MK",
+        "INF-AP",
+        "INF-PRN",
+        "INF-KDDI"
+      ]
+    },
+    "bm25_answer": "Based on the context, the modules that list both basic calculus (Analysis) and basics of computer networks as prior knowledge are:\n\n- **VT 2: Sensor Networks (INF-SN)** [P 1]\n- **VT 1: Mobile Communication (INF-MK)** [P 2]",
+    "dense_answer": "The modules that list both basic calculus (Analysis) and basics of computer networks as prior knowledge are:\n\n- **Module VT 2: Sensor Networks (INF-SN)** [P 2]\n- **Module VT 1: Mobile Communication (INF-MK)** [P 5]",
+    "hybrid_answer": "Based on the context, the modules that list both basic calculus (Analysis) and basics of computer networks as prior knowledge are:\n\n- **VT 2: Sensor Networks (INF-SN)** [P 1]\n- **VT 1: Mobile Communication (INF-MK)** [P 2]"
+  },
+  {
+    "query_id": "q0021",
+    "question": "Which regular 6-ECTS modules are offered in SoSe and require 5 hours of attendance per week?",
+    "gold_module": [
+      "INF-EGC",
+      "INF-DBSII",
+      "INF-FTS",
+      "INF-KDDI",
+      "INF-ITM",
+      "INF-SEspA",
+      "INF-STMDB"
+    ],
+    "gold_answer": "Introduction to Grid-Computing, Database Systems II, Formal Techniques for Software Development, Knowledge Discovery in Databases I, IT-Management, Software Engineering for Special Application Areas, and Spatial, Temporal and Multimedia Databases",
+    "type": "constraints",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-DSII",
+        "INF-AP",
+        "INF-STMDB",
+        "MINF-MMLLS",
+        "INF-RBP"
+      ],
+      "dense": [
+        "INF-SEspA",
+        "INF-MSE",
+        "INF-M-VT2",
+        "INF-Ma-Sem",
+        "INF-M-VT1"
+      ],
+      "hybrid": [
+        "INF-AP",
+        "INF-M-VT2",
+        "INF-M-VT1",
+        "MINF-MMLLS",
+        "INF-STMDB"
+      ]
+    },
+    "bm25_answer": "Based on the context, the module **Spatial, Temporal and Multimedia Databases (INF-STMDB)** [WP 22] is offered in the summer semester (SoSe) and has a total attendance of 75 hours (45h lecture + 30h exercises) over the semester, which corresponds to 5 hours per week (3 SWS + 2 SWS). It is worth 6 ECTS.",
+    "dense_answer": "Based on the context, the following regular 6-ECTS modules are offered in the summer semester (SoSe) and require 5 hours of attendance per week (3 SWS lecture + 2 SWS exercises):\n\n- **Module WP 19: Software Engineering for Special Application Areas (INF-SEspA)** [P 1] – offered in SoSe with 3 SWS lecture (45 h attendance) and 2 SWS exercises (30 h attendance), totaling 5 SWS.\n- **Module WP 8: Special Topics for Master I (INF-M-VT1)** [P 5] – offered in SoSe (and WiSe) with 3 SWS lecture (45 h attendance) and 2 SWS exercises (30 h attendance), totaling 5 SWS.\n- **Module WP 9: Special Topics for Master II (INF-M-VT2)** [P 3] – offered in SoSe (and WiSe) with 3 SWS lecture (45 h attendance) and 2 SWS exercises (30 h attendance), totaling 5 SWS.",
+    "hybrid_answer": "Based on the context, the following regular 6-ECTS modules are offered in the summer semester (SoSe) and require 5 hours of attendance per week (3 SWS lecture + 2 SWS exercises):\n\n- **Spatial, Temporal and Multimedia Databases (INF-STMDB)** [WP 22]\n- **Multimedia Teaching and Learning Systems (MINF-MMLLS)** [VT 5]"
+  },
+  {
+    "query_id": "q0022",
+    "question": "List the individual number of all VT courses which can be taken in the first semester",
+    "gold_module": [
+      "INF-MK",
+      "INF-VR",
+      "INF-VS",
+      "INF-CG",
+      "INF-MMOG",
+      "INF-HC"
+    ],
+    "gold_answer": "VT 1, VT 6, VT 7, VT 8, VT 9, and VT 10",
+    "type": [
+      "constraints",
+      "multi-chunk"
+    ],
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-AP",
+        "INF-PfTI",
+        "INF-HC",
+        "MINF-MMLLS",
+        "INF-SN"
+      ],
+      "dense": [
+        "INF-VR",
+        "INF-VS",
+        "INF-AP",
+        "INF-PCGA",
+        "INF-MK"
+      ],
+      "hybrid": [
+        "INF-AP",
+        "INF-M-VT1",
+        "INF-PfTI",
+        "INF-HC",
+        "INF-PCGA"
+      ]
+    },
+    "bm25_answer": "Based on the context, the VT courses that can be taken in the first semester are:\n\n- VT 10: Human Computation (INF-HC) [VT 10]\n- VT 5: Multimedia Teaching and Learning Systems (MINF-MMLLS) [VT 5]\n- VT 2: Sensor Networks (INF-SN) [VT 2]",
+    "dense_answer": "Based on the context, the VT courses that can be taken in the first semester are:\n\n- **VT 6**: Virtual Reality (INF-VR) – listed for the 1. Semester (INF-M-120) [P 1]\n- **VT 1**: Mobile Communication (INF-MK) – listed for the 1. Semester [P 5]\n\nThe individual numbers are **VT 6** and **VT 1**.",
+    "hybrid_answer": "Based on the context, the VT courses that can be taken in the first semester are:\n\n- Module WP 8: Special Topics for Master I (INF-M-VT1) [P 1]\n- Module VT 10: Human Computation (INF-HC) [P 1]"
+  },
+  {
+    "query_id": "q0023",
+    "question": "During what semester should INF-M-120 students take IT-Management?",
+    "gold_module": "INF-ITM",
+    "gold_answer": "2nd semester",
+    "type": "lookup",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-DSI",
+        "INF-KRR",
+        "INF-MBA",
+        "INF-ITM",
+        "INF-PRN"
+      ],
+      "dense": [
+        "INF-ITM",
+        "INF-RBP",
+        "INF-ITS",
+        "INF-VS",
+        "INF-VR"
+      ],
+      "hybrid": [
+        "INF-ITM",
+        "INF-PRN",
+        "INF-ITS",
+        "INF-MBA",
+        "INF-CtTs"
+      ]
+    },
+    "bm25_answer": "According to the context, IT-Management (INF-ITM) should be taken in the 2nd semester [P WP 18].",
+    "dense_answer": "According to the context, Module WP 18: IT-Management (INF-ITM) is offered in the 2. Semester for the Masters Programme Computer Science INF-M-120 [WP 18].",
+    "hybrid_answer": "Based on the context, INF-M-120 students should take IT-Management in the **2. Semester** [WP 18]."
+  },
+  {
+    "query_id": "q0024",
+    "question": "During which semester is Human Computation scheduled for INF-M-120 students?",
+    "gold_module": "INF-HC",
+    "gold_answer": "1st semester",
+    "type": "lookup",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-HC",
+        "MINF-MMLLS",
+        "INF-MBA",
+        "INF-DSI",
+        "INF-VR"
+      ],
+      "dense": [
+        "INF-HC",
+        "INF-PCGA",
+        "INF-PAC",
+        "INF-PfTI",
+        "INF-RBP"
+      ],
+      "hybrid": [
+        "INF-HC",
+        "INF-PfTI",
+        "INF-VR",
+        "INF-RBP",
+        "INF-M-VT2"
+      ]
+    },
+    "bm25_answer": "According to the context, for the Masters Programme Computer Science (INF-M-120), Human Computation (VT 10) is scheduled in the **1. Semester** [P 1].",
+    "dense_answer": "According to the context, for INF-M-120 (Masters Programme Computer Science), Human Computation (VT 10) is scheduled in the **1. Semester** [VT 10].",
+    "hybrid_answer": "According to the context, Human Computation (VT 10) is scheduled for the 1st Semester for INF-M-120 students [VT 10]."
+  },
+  {
+    "query_id": "q0025",
+    "question": "How are the credits split in Scientific Working and Teaching?",
+    "gold_module": "INF-WAL",
+    "gold_answer": "2 ECTS for the seminar and 4 ECTS for the practical course",
+    "type": "lookup",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-WAL",
+        "INF-M-VT1",
+        "INF-M-VT2",
+        "INF-AP",
+        "INF-HC"
+      ],
+      "dense": [
+        "INF-WAL",
+        "INF-EGC",
+        "INF-MVS",
+        "INF-PCGA",
+        "MINF-MMLLS"
+      ],
+      "hybrid": [
+        "INF-WAL",
+        "INF-EGC",
+        "INF-M-VT2",
+        "INF-PCGA",
+        "MINF-MMLLS"
+      ]
+    },
+    "bm25_answer": "The module \"Scientific Working and Teaching\" (INF-WAL) is split into 2 CP for the seminar component and 4 CP for the practical course component, totaling 6 CP. [WP 1]",
+    "dense_answer": "According to the module handbook, the credits in Scientific Working and Teaching (INF-WAL) are split as follows: the Seminar component is 2 CP, and the Practical Course component is 4 CP, for a total of 6 CP [WP 1].",
+    "hybrid_answer": "In the module Scientific Working and Teaching (INF-WAL), the credits are split as follows: the Seminar component (2 SWS) accounts for 2 CP, and the Practical Course component (4 SWS) accounts for 4 CP, for a total of 6 CP [WP 1]."
+  },
+  {
+    "query_id": "q0026",
+    "question": "How long does Methods of Software Engineering take?",
+    "gold_module": "INF-MSE",
+    "gold_answer": "The module comprises 1 semester.",
+    "type": "lookup",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-AP",
+        "INF-MSE",
+        "INF-SEspA",
+        "INF-HC",
+        "INF-KRR"
+      ],
+      "dense": [
+        "INF-MSE",
+        "INF-SEspA",
+        "INF-FTS",
+        "INF-CtTs",
+        "INF-MA"
+      ],
+      "hybrid": [
+        "INF-MSE",
+        "INF-SEspA",
+        "INF-FTS",
+        "MINF-MMLLS",
+        "INF-CtTs"
+      ]
+    },
+    "bm25_answer": "Methods of Software Engineering (INF-MSE) takes 1 semester. [P 2]",
+    "dense_answer": "Based on the context, the module \"Methods of Software Engineering\" (INF-MSE) has a duration of 1 semester [WP 3].",
+    "hybrid_answer": "Based"
+  },
+  {
+    "query_id": "q0027",
+    "question": "How many credit points does the Master's Programme Computer Science have overall?",
+    "gold_module": "INF-M-120",
+    "gold_answer": "120 credit points",
+    "type": "lookup",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-M-VT2",
+        "INF-M-VT1",
+        "INF-PfTI",
+        "INF-AP",
+        "INF-MBA"
+      ],
+      "dense": [
+        "INF-PfTI",
+        "INF-Ma-Sem",
+        "INF-MA",
+        "INF-M-VT2",
+        "INF-M-VT1"
+      ],
+      "hybrid": [
+        "INF-PfTI",
+        "INF-M-VT2",
+        "INF-M-VT1",
+        "INF-MA",
+        "INF-Ma-Sem"
+      ]
+    },
+    "bm25_answer": "I don't know. The provided context does not specify the total number of credit points for the Master's Programme Computer Science.",
+    "dense_answer": "I don't know. The context does not specify the total number of credit points for the entire Master's Programme Computer Science.",
+    "hybrid_answer": "I don't know. The provided context does not specify the total number of credit points for the Master's Programme Computer Science."
+  },
+  {
+    "query_id": "q0028",
+    "question": "How many credits are awarded for Practical Course Advanced Computing?",
+    "gold_module": "INF-PAC",
+    "gold_answer": "12 ECTS",
+    "type": "lookup",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-PfTI",
+        "INF-RA2",
+        "INF-EGC",
+        "INF-AP",
+        "INF-PAC"
+      ],
+      "dense": [
+        "INF-PAC",
+        "INF-PfTI",
+        "INF-AP",
+        "INF-PCGA",
+        "INF-PRN"
+      ],
+      "hybrid": [
+        "INF-PfTI",
+        "INF-PAC",
+        "INF-AP",
+        "INF-RA2",
+        "INF-EGC"
+      ]
+    },
+    "bm25_answer": "The Practical Course Advanced Computing (INF-PAC) awards 12 ECTS credits [VP 1].",
+    "dense_answer": "The Practical Course Advanced Computing (INF-PAC) awards 12 ECTS credits [VP 1].",
+    "hybrid_answer": "The Practical Course Advanced Computing (INF-PAC) awards 12 ECTS credits [VP 1]."
+  },
+  {
+    "query_id": "q0029",
+    "question": "How many credits does IT Security provide?",
+    "gold_module": "INF-ITS",
+    "gold_answer": "6 ECTS",
+    "type": "lookup",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-M-VT1",
+        "INF-M-VT2",
+        "INF-RA2",
+        "INF-RBP",
+        "MINF-MMLLS"
+      ],
+      "dense": [
+        "INF-ITS",
+        "INF-PITS",
+        "INF-ITM",
+        "INF-IPIT",
+        "INF-RBP"
+      ],
+      "hybrid": [
+        "INF-RBP",
+        "INF-ITS",
+        "INF-RA2",
+        "INF-PITS",
+        "INF-PfTI"
+      ]
+    },
+    "bm25_answer": "I don't know. The context does not contain any module named \"IT Security\" or information about its credits.",
+    "dense_answer": "According to the context, the IT-Security module (INF-ITS) provides a total of 7 ECTS credits, broken down as 4 CP for the lecture and 3 CP for the exercises [WP 5].",
+    "hybrid_answer": "The IT-Security module (INF-ITS) provides a total of 7 CP (4 CP for the lecture and 3 CP for the exercises) [P 2]."
+  },
+  {
+    "query_id": "q0030",
+    "question": "How many credits does Intellectual Property and Information Technology provide?",
+    "gold_module": "INF-IPIT",
+    "gold_answer": "3 ECTS",
+    "type": "lookup",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-IPIT",
+        "MINF-MMLLS",
+        "INF-HC",
+        "INF-RBP",
+        "INF-M-VT1"
+      ],
+      "dense": [
+        "INF-IPIT",
+        "INF-ITS",
+        "INF-PITS",
+        "INF-RA2",
+        "INF-ITM"
+      ],
+      "hybrid": [
+        "INF-IPIT",
+        "INF-RA2",
+        "INF-RBP",
+        "MINF-MMLLS",
+        "INF-PfTI"
+      ]
+    },
+    "bm25_answer": "Intellectual Property and Information Technology (INF-IPIT) provides 3 CP in total (2 CP for the lecture and 1 CP for the exercises) [VT 4].",
+    "dense_answer": "The module Intellectual Property and Information Technology (INF-IPIT) provides a total of 3 ECTS credits (2 CP for the lecture and 1 CP for the exercises) [VT 4].",
+    "hybrid_answer": "The module Intellectual Property and Information Technology (INF-IPIT) provides a total of 3 ECTS credits (2 CP for the lecture and 1 CP for the exercises) [VT 4]."
+  },
+  {
+    "query_id": "q0031",
+    "question": "How many hours can I expect to need for my master thesis?",
+    "gold_module": "INF-MA",
+    "gold_answer": "900 hours",
+    "type": "lookup",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-AP",
+        "INF-MA",
+        "INF-M-VT1",
+        "INF-IPIT",
+        "INF-M-VT2"
+      ],
+      "dense": [
+        "INF-MA",
+        "INF-Ma-Sem",
+        "INF-M-VT1",
+        "INF-M-VT2",
+        "INF-AlK"
+      ],
+      "hybrid": [
+        "INF-MA",
+        "INF-M-VT1",
+        "INF-M-VT2",
+        "INF-Ma-Sem",
+        "INF-PfTI"
+      ]
+    },
+    "bm25_answer": "Based on the context, the Master Thesis component of Module P 3 (INF-MA) is worth 25 ECTS credits. Since 1 ECTS credit typically corresponds to 30 hours of work, you can expect to need approximately 750 hours for the master thesis. [P 3]",
+    "dense_answer": "Based on the context, the Master Thesis component of Module P 3 is worth 25 ECTS credits. Since 1 ECTS credit typically corresponds to 25-30 hours of work, you can expect to need approximately 625 to 750 hours for the master thesis itself [P 3].",
+    "hybrid_answer": "Based on the context, the Master Thesis module (P 3) is worth 25 ECTS credits. Since 1 ECTS typically corresponds to 25-30 hours of work, you can expect to need approximately 625 to 750 hours for the master thesis itself. [P 3]"
+  },
+  {
+    "query_id": "q0032",
+    "question": "How many semesters does P1 take?",
+    "gold_module": "INF-PfTI",
+    "gold_answer": "1 Semester",
+    "type": "lookup",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-AP",
+        "INF-HC",
+        "INF-KRR",
+        "INF-RA2",
+        "INF-FTS"
+      ],
+      "dense": [
+        "INF-PfTI",
+        "INF-MA",
+        "INF-PCGA",
+        "INF-PRN",
+        "INF-DSI"
+      ],
+      "hybrid": [
+        "INF-AP",
+        "INF-M-VT1",
+        "INF-PfTI",
+        "INF-MA",
+        "INF-DSI"
+      ]
+    },
+    "bm25_answer": "Based on the context, module VP 8 (Practical Course on Automotive Technologies) takes 1 semester. [VP 8]",
+    "dense_answer": "According to the context, Module P 1 (Practical Course in Advanced Topics in Computer Science) has a duration of 1 semester [P 1].",
+    "hybrid_answer": "Based on the context, Module P 1 (Practical Course in Advanced Topics in Computer Science) comprises 1 semester. [P 1]"
+  },
+  {
+    "query_id": "q0033",
+    "question": "How many total hours are to be spent on the Master Thesis and Examination module including self-study?",
+    "gold_module": "INF-MA",
+    "gold_answer": "About 900 hours",
+    "type": "lookup",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-AP",
+        "INF-MA",
+        "INF-M-VT2",
+        "INF-M-VT1",
+        "INF-DSII"
+      ],
+      "dense": [
+        "INF-MA",
+        "INF-Ma-Sem",
+        "INF-M-VT1",
+        "INF-M-VT2",
+        "INF-PfTI"
+      ],
+      "hybrid": [
+        "INF-MA",
+        "INF-M-VT1",
+        "INF-M-VT2",
+        "INF-PfTI",
+        "INF-Ma-Sem"
+      ]
+    },
+    "bm25_answer": "The Master Thesis and Examination module (INF-MA) consists of two components: the Master Thesis (25 CP) and the Master Examination (5 CP). Since the module description does not provide a breakdown of attendance and self-study hours for these components, only the total ECTS credits are given. Therefore, based solely on the provided context, I cannot determine the total hours including self-study. [P 3]",
+    "dense_answer": "Based on the context, the Master Thesis and Examination module (P 3) consists of two components: Master Thesis (25 CP) and Master Examination (5 CP). The context does not provide a breakdown of attendance hours and self-study hours for this module. Therefore, I don't know the total hours including self-study. [P 3]",
+    "hybrid_answer": "Based on the context, the Master Thesis and Examination module (P 3) consists of two components: Master Thesis (25 CP) and Master Examination (5 CP). The context does not provide a breakdown of attendance hours and self-study hours for these components. Therefore, I cannot calculate the total hours including self-study. I don't know."
+  },
+  {
+    "query_id": "q0034",
+    "question": "How much weekly attendance is required for Practical Course in Advanced Topics in Computer Science?",
+    "gold_module": "INF-PfTI",
+    "gold_answer": "4 hours a week",
+    "type": "lookup",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-AP",
+        "INF-RBP",
+        "INF-PfTI",
+        "INF-HC",
+        "INF-M-VT2"
+      ],
+      "dense": [
+        "INF-PfTI",
+        "INF-PAC",
+        "INF-Ma-Sem",
+        "INF-PRN",
+        "INF-AlK"
+      ],
+      "hybrid": [
+        "INF-PfTI",
+        "INF-PAC",
+        "INF-M-VT2",
+        "INF-M-VT1",
+        "INF-PRN"
+      ]
+    },
+    "bm25_answer": "The Practical Course in Advanced Topics in Computer Science (INF-PfTI) has two components: the Individual Practical Course requires 30 hours of attendance (2 SWS) and the Team Practical Course is offered in the summer semester with 6 ECTS credits. The total attendance for the module is 30 hours (2 SWS) for the individual component, but the team component's attendance is not specified in the context. [P 1]",
+    "dense_answer": "The module \"Practical Course in Advanced Topics in Computer Science\" (INF-PfTI) has two components. The Individual Practical Course requires 30 hours of attendance (2 SWS) per semester, and the Team Practical Course does not specify attendance hours in the provided context [P 1]. Since a semester typically lasts about 15 weeks, the weekly attendance for the Individual Practical Course is approximately 2 hours per week.",
+    "hybrid_answer": "Based on the context, the **Individual Practical Course in Advanced Topics in Computer Science** component requires **30 hours of attendance (2 SWS)** [P 1]. The **Team Practical Course in Advanced Topics in Computer Science** component does not list attendance hours in the provided context [P 1]."
+  },
+  {
+    "query_id": "q0035",
+    "question": "I am in my third semester and do not like DBSII, which non-mandatory modules should I choose?",
+    "gold_module": "4 Curricula",
+    "gold_answer": "FTS, MVS, and DSII",
+    "type": "lookup",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-AP",
+        "INF-DSI",
+        "INF-M-VT1",
+        "INF-CG",
+        "INF-IPIT"
+      ],
+      "dense": [
+        "INF-DBSII",
+        "INF-DSII",
+        "INF-KDDII",
+        "INF-DSI",
+        "INF-KDDI"
+      ],
+      "hybrid": [
+        "INF-DSI",
+        "INF-DBSII",
+        "INF-KDDI",
+        "INF-AP",
+        "INF-M-VT2"
+      ]
+    },
+    "bm25_answer": "Based on the context provided, in the 3rd semester (WiSe) you can choose three modules from the following list: INF-ITS IT-Security, INF-CtTs Compiler Technique and Type Systems, INF-KDDII Knowledge Discovery in Databases II, INF-KRR Knowledge Representation and Reasoning, or 1 advanced module [P 1]. Since you do not like DBSII, you can simply avoid it and select any of the other listed modules.",
+    "dense_answer": "Based on the context, you are in the 3rd semester of the Master's programme. The following elective modules are available and do not include DBSII:\n\n- **WP 4: Declarative Languages I (INF-DSI)** – offered in the 3rd semester [P 4]\n- **WP 12: Knowledge Discovery in Databases II (INF-KDDII)** – offered in the 3rd semester [P 3]\n- **WP 21: Declarative Languages II (INF-DSII)** – offered in the 2nd semester [P 2]\n\nSince you are in the 3rd semester, **WP 4 (Declarative Languages I)** and **WP 12 (Knowledge Discovery in Databases II)** are suitable choices. Note that WP 21 is only offered in the 2nd semester, so it would not be available to you now.",
+    "hybrid_answer": "Based on the context, in your third semester (WiSe) you can choose from the following elective modules:\n\n- INF-ITS IT-Security\n- INF-CtTs Compiler Technique and Type Systems\n- INF-KDDII Knowledge Discovery in Databases II\n- INF-KRR Knowledge Representation and Reasoning\n- 1 advanced module\n\nThese are listed as options for the 3rd semester (WiSe) in the curriculum [VP 8]. Since you do not like DBSII, you can simply avoid it and select from the above list instead."
+  },
+  {
+    "query_id": "q0036",
+    "question": "I cannot apply to Programming in the Grid, why is it not available?",
+    "gold_module": "",
+    "gold_answer": "Answer not possible",
+    "type": "lookup",
+    "answerable": false,
+    "retrieved": {
+      "bm25": [
+        "INF-HC",
+        "INF-DSI",
+        "INF-EGC",
+        "INF-PAC",
+        "INF-PCGA"
+      ],
+      "dense": [
+        "INF-EGC",
+        "INF-PAC",
+        "INF-PCGA",
+        "INF-MBA",
+        "INF-CG"
+      ],
+      "hybrid": [
+        "INF-EGC",
+        "INF-PAC",
+        "INF-PCGA",
+        "INF-CG",
+        "INF-HC"
+      ]
+    },
+    "bm25_answer": "I don't know. The context does not mention any module called \"Programming in the Grid.\"",
+    "dense_answer": "I don't know. The context does not mention any module called \"Programming in the Grid\" or explain why it might not be available.",
+    "hybrid_answer": "I don't know. The context does not mention any module called \"Programming in the Grid\" or explain why it might not be available."
+  },
+  {
+    "query_id": "q0037",
+    "question": "I failed Knowledge Discovery in Databases I, can I retry the course next year?",
+    "gold_module": "INF-KDDI",
+    "gold_answer": "Yes",
+    "type": "lookup",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-AP",
+        "INF-KDDI",
+        "INF-M-VT1",
+        "INF-DSI",
+        "INF-RA2"
+      ],
+      "dense": [
+        "INF-KDDI",
+        "INF-KDDII",
+        "INF-DBSII",
+        "INF-STMDB",
+        "INF-KRR"
+      ],
+      "hybrid": [
+        "INF-KDDI",
+        "INF-KDDII",
+        "INF-DSI",
+        "INF-AP",
+        "INF-STMDB"
+      ]
+    },
+    "bm25_answer": "Yes, you can retry the course. The module INF-KDDI states: \"Repeatability: arbitrary\" [P 2]. This means you may repeat the examination any number of times.",
+    "dense_answer": "Yes, you can retry the course next year. The module description states that the examination has \"Repeatability: arbitrary\" [WP 17]. This means you can repeat the examination as many times as needed, so you can retake the course and exam in a future semester.",
+    "hybrid_answer": "Yes, you can retry the course next year. According to the module description for Knowledge Discovery in Databases I (INF-KDDI), the examination repeatability is listed as \"arbitrary\" [WP 17]. This means you are allowed to retake the examination without restriction."
+  },
+  {
+    "query_id": "q0038",
+    "question": "In which semester is Introduction to Grid-Computing offered?",
+    "gold_module": "INF-EGC",
+    "gold_answer": "SoSe",
+    "type": "lookup",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-EGC",
+        "INF-PAC",
+        "INF-PfTI",
+        "INF-PCGA",
+        "INF-DSI"
+      ],
+      "dense": [
+        "INF-EGC",
+        "INF-PAC",
+        "INF-PCGA",
+        "INF-RA2",
+        "INF-AP"
+      ],
+      "hybrid": [
+        "INF-EGC",
+        "INF-PAC",
+        "INF-PCGA",
+        "INF-RA2",
+        "INF-AP"
+      ]
+    },
+    "bm25_answer": "According to the context, Introduction to Grid-Computing (INF-EGC) is offered in the 1st semester for most programmes and in the 3rd semester for INF-M-120 [WP 6].",
+    "dense_answer": "According to the context, the lecture and exercises for Introduction to Grid-Computing are offered in the summer semester (SoSe) [WP 6].",
+    "hybrid_answer": "According to the context, Introduction to Grid-Computing (INF-EGC) is offered in the summer semester (SoSe) [WP 6]."
+  },
+  {
+    "query_id": "q0039",
+    "question": "In which term is Declarative Languages I offered?",
+    "gold_module": "INF-DSI",
+    "gold_answer": "WiSe",
+    "type": "lookup",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-DSI",
+        "INF-AP",
+        "INF-DSII",
+        "MINF-MMLLS",
+        "INF-RA2"
+      ],
+      "dense": [
+        "INF-DSI",
+        "INF-DSII",
+        "INF-KRR",
+        "INF-LoSp",
+        "MINF-MMLLS"
+      ],
+      "hybrid": [
+        "INF-DSI",
+        "INF-DSII",
+        "MINF-MMLLS",
+        "INF-KRR",
+        "INF-M-VT1"
+      ]
+    },
+    "bm25_answer": "Declarative Languages I is offered in the winter semester (WiSe) [WP 4].",
+    "dense_answer": "Declarative Languages I is offered in the winter semester (WiSe) [WP 4].",
+    "hybrid_answer": "Decl"
+  },
+  {
+    "query_id": "q0040",
+    "question": "In which term is Declarative Languages II offered?",
+    "gold_module": "INF-DSII",
+    "gold_answer": "SoSe",
+    "type": "lookup",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-DSI",
+        "INF-DSII",
+        "INF-AP",
+        "MINF-MMLLS",
+        "INF-DBSII"
+      ],
+      "dense": [
+        "INF-DSII",
+        "INF-DSI",
+        "INF-KRR",
+        "INF-LoSp",
+        "INF-KDDII"
+      ],
+      "hybrid": [
+        "INF-DSII",
+        "INF-DSI",
+        "MINF-MMLLS",
+        "INF-DBSII",
+        "INF-M-VT2"
+      ]
+    },
+    "bm25_answer": "According to the context, Declarative Languages II (INF-DSII) is offered in the summer semester (SoSe) [WP 21].",
+    "dense_answer": "Based on the context, Declarative Languages II (module WP 21) is offered in the summer semester (SoSe) [P 1].",
+    "hybrid_answer": "According to the context, Declarative Languages II (module WP 21) is offered in the summer semester (SoSe) [P 1]."
+  },
+  {
+    "query_id": "q0041",
+    "question": "Is MSE available during the winter?",
+    "gold_module": "INF-MSE",
+    "gold_answer": "Yes",
+    "type": "lookup",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-AP",
+        "INF-MSE",
+        "MINF-MMLLS",
+        "INF-PCGA",
+        "INF-HC"
+      ],
+      "dense": [
+        "INF-MMOG",
+        "INF-WAL",
+        "MINF-MMLLS",
+        "INF-STMDB",
+        "INF-M-VT1"
+      ],
+      "hybrid": [
+        "MINF-MMLLS",
+        "INF-HC",
+        "INF-MSE",
+        "INF-STMDB",
+        "INF-WAL"
+      ]
+    },
+    "bm25_answer": "Yes, the module Methods of Software Engineering (INF-MSE) is offered in the winter semester (WiSe) [P 2].",
+    "dense_answer": "I don't know. The context does not mention \"MSE\" or specify which modules are available during the winter semester beyond the listed components.",
+    "hybrid_answer": "Yes, the module \"Methods of Software Engineering\" (INF-MSE) is offered during the winter semester (WiSe) [WP 3]."
+  },
+  {
+    "query_id": "q0042",
+    "question": "Is SEspA offered for Media Informatics Master students?",
+    "gold_module": "INF-SEspA",
+    "gold_answer": "Yes",
+    "type": "lookup",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-M-VT2",
+        "INF-M-VT1",
+        "INF-AP",
+        "INF-PfTI",
+        "INF-SEspA"
+      ],
+      "dense": [
+        "INF-SEspA",
+        "INF-M-VT1",
+        "INF-M-VT2",
+        "INF-PfTI",
+        "MINF-MMLLS"
+      ],
+      "hybrid": [
+        "INF-M-VT2",
+        "INF-M-VT1",
+        "INF-SEspA",
+        "INF-PfTI",
+        "INF-MVS"
+      ]
+    },
+    "bm25_answer": "Yes, Software Engineering for Special Application Areas (INF-SEspA) is offered for Media Informatics Master students. The module is listed under \"MINF-M-120: Masters Programme Media Informatics\" [WP 19].",
+    "dense_answer": "Yes, the module \"Software Engineering for Special Application Areas (INF-SEspA)\" is offered in the Masters Programme Media Informatics (MINF-M-120) [WP 19].",
+    "hybrid_answer": "Yes, the module Software Engineering for Special Application Areas (INF-SEspA) is offered for Media Informatics Master students. It is listed under the programmes MINF-M-120 (Masters Programme Media Informatics) and other related Media Informatics variants [WP 19]."
+  },
+  {
+    "query_id": "q0043",
+    "question": "Is WP2 part of the bachelor program?",
+    "gold_module": "INF-LoSp",
+    "gold_answer": "No",
+    "type": "lookup",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-IOS",
+        "INF-CtTs",
+        "INF-DSI",
+        "INF-IPIT",
+        "INF-VR"
+      ],
+      "dense": [
+        "INF-DSII",
+        "INF-KDDII",
+        "INF-M-VT2",
+        "INF-LoSp",
+        "INF-DBSII"
+      ],
+      "hybrid": [
+        "INF-MSE",
+        "INF-PCGA",
+        "INF-CtTs",
+        "INF-AlK",
+        "INF-DSI"
+      ]
+    },
+    "bm25_answer": "I don't know. The context does not mention a module \"WP2\" or any module with that code.",
+    "dense_answer": "Based on the context, WP 2 (Logic and Specification) is listed as part of the Masters Programme Computer Science (120 CP) [P 4]. The context does not mention it being part of any bachelor program. Therefore, I don't know if it is part of a bachelor program.",
+    "hybrid_answer": "Based on the context, WP 2 is not mentioned. The module \"Parallel Computing: Foundations and Applications\" is listed as **VP 2**, not WP 2. However, the context shows that VP 2 is offered in several bachelor programmes, including INF-B-120, INF-B-150, INF-B-180-CL, INF-B-180-MA, INF-B-180-STAT, and MINF-B-180 [VP 2]. Therefore, if you meant VP 2, it is part of bachelor programmes. If you specifically mean a module called \"WP 2,\" the context does not contain that information."
+  },
+  {
+    "query_id": "q0044",
+    "question": "Is the Seminar on Special Topics in Computer Science for Master graded?",
+    "gold_module": "INF-Ma-Sem",
+    "gold_answer": "No. Its grading is unmarked.",
+    "type": "lookup",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-Ma-Sem",
+        "INF-AP",
+        "INF-M-VT2",
+        "INF-M-VT1",
+        "INF-DSII"
+      ],
+      "dense": [
+        "INF-Ma-Sem",
+        "INF-PfTI",
+        "INF-M-VT2",
+        "INF-M-VT1",
+        "INF-SEspA"
+      ],
+      "hybrid": [
+        "INF-Ma-Sem",
+        "INF-M-VT2",
+        "INF-PfTI",
+        "INF-M-VT1",
+        "INF-MA"
+      ]
+    },
+    "bm25_answer": "Based on the context, the Seminar on Special Topics in Computer Science for Master (INF-Ma-Sem) is **unmarked** (not graded) [P 2].",
+    "dense_answer": "Based on the context, the Seminar on Special Topics in Computer Science for Master (Module P 2) is **unmarked** (not graded) [P 2].",
+    "hybrid_answer": "Based on the context, the Seminar on Special Topics in Computer Science for Master (Module P 2) is **unmarked** (not graded) [P 2]."
+  },
+  {
+    "query_id": "q0045",
+    "question": "What are the entry requirements for IT-Security?",
+    "gold_module": "INF-ITS",
+    "gold_answer": "None",
+    "type": "lookup",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-DSI",
+        "INF-ITS",
+        "INF-PITS",
+        "INF-PfTI",
+        "INF-RBP"
+      ],
+      "dense": [
+        "INF-ITS",
+        "INF-PITS",
+        "INF-RBP",
+        "INF-ITM",
+        "INF-IPIT"
+      ],
+      "hybrid": [
+        "INF-ITS",
+        "INF-PITS",
+        "INF-RBP",
+        "INF-PfTI",
+        "INF-ITM"
+      ]
+    },
+    "bm25_answer": "Based on the context, there are no entry requirements for the IT-Security module (INF-ITS). [P WP 5]",
+    "dense_answer": "Based on the context, the entry requirements for IT-Security (INF-ITS) are: none [WP 5].",
+    "hybrid_answer": "Based on the context, the entry requirements for IT-Security (INF-ITS) are: none [WP 5]."
+  },
+  {
+    "query_id": "q0046",
+    "question": "What does KRR stand for?",
+    "gold_module": "INF-KRR",
+    "gold_answer": "Knowledge Representation and Reasoning",
+    "type": "lookup",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-DSI",
+        "INF-AP",
+        "INF-KRR",
+        "INF-MMOG",
+        "INF-FTS"
+      ],
+      "dense": [
+        "INF-KRR",
+        "INF-RA2",
+        "INF-KDDI",
+        "INF-CG",
+        "INF-EGC"
+      ],
+      "hybrid": [
+        "INF-KRR",
+        "INF-MMOG",
+        "INF-AP",
+        "INF-KDDI",
+        "INF-DSI"
+      ]
+    },
+    "bm25_answer": "KRR stands for Knowledge Representation and Reasoning [WP 13].",
+    "dense_answer": "KRR stands for Knowledge Representation and Reasoning [WP 13].",
+    "hybrid_answer": "KRR stands for Knowledge Representation and Reasoning, as seen in module WP 13: Knowledge Representation and Reasoning (INF-KRR) [WP 13]."
+  },
+  {
+    "query_id": "q0047",
+    "question": "What examination is used in Practical Course IT-Security?",
+    "gold_module": "INF-PITS",
+    "gold_answer": "Oral examination of 15-30 minutes",
+    "type": "lookup",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-AP",
+        "INF-DSI",
+        "INF-PITS",
+        "INF-PfTI",
+        "INF-MBA"
+      ],
+      "dense": [
+        "INF-PITS",
+        "INF-PRN",
+        "INF-ITS",
+        "INF-RBP",
+        "INF-PfTI"
+      ],
+      "hybrid": [
+        "INF-PITS",
+        "INF-ITS",
+        "INF-PfTI",
+        "INF-AP",
+        "INF-MBA"
+      ]
+    },
+    "bm25_answer": "The examination for Practical Course IT-Security (INF-PITS) is an oral exam lasting 15–30 minutes [VP 5].",
+    "dense_answer": "The examination in Practical Course IT-Security (INF-PITS) is an oral exam lasting 15–30 minutes [VP 5].",
+    "hybrid_answer": "The examination for Practical Course IT-Security (INF-PITS) is an oral exam lasting 15-30 minutes [VP 5]."
+  },
+  {
+    "query_id": "q0048",
+    "question": "What is the course by Dr. Gordon Cichon about microprocessors in automotive environments called?",
+    "gold_module": "INF-AP",
+    "gold_answer": "Practical Course on Automotive Technologies",
+    "type": "lookup",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-AP",
+        "INF-RA2",
+        "INF-MVS",
+        "INF-EGC",
+        "INF-DSI"
+      ],
+      "dense": [
+        "INF-AP",
+        "INF-RA2",
+        "INF-SEspA",
+        "INF-PCGA",
+        "INF-MBA"
+      ],
+      "hybrid": [
+        "INF-AP",
+        "INF-RA2",
+        "INF-EGC",
+        "INF-MBA",
+        "INF-HC"
+      ]
+    },
+    "bm25_answer": "The course is called \"Practical Course on Automotive Technologies\" (module code INF-AP) [VP 8].",
+    "dense_answer": "The course is called \"Practical Course on Automotive Technologies\" (module code INF-AP) [VP 8].",
+    "hybrid_answer": "The course is called \"Practical Course on Automotive Technologies\" (module code INF-AP) [VP 8]."
+  },
+  {
+    "query_id": "q0049",
+    "question": "What is the examination format for the Master Thesis and Examination module?",
+    "gold_module": "INF-MA",
+    "gold_answer": "Master thesis of 26 weeks and an oral examination of 20-40 minutes",
+    "type": "lookup",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-MA",
+        "INF-AP",
+        "INF-DSI",
+        "INF-M-VT2",
+        "INF-M-VT1"
+      ],
+      "dense": [
+        "INF-MA",
+        "INF-M-VT1",
+        "INF-M-VT2",
+        "INF-Ma-Sem",
+        "INF-PfTI"
+      ],
+      "hybrid": [
+        "INF-MA",
+        "INF-M-VT1",
+        "INF-M-VT2",
+        "INF-Ma-Sem",
+        "INF-PfTI"
+      ]
+    },
+    "bm25_answer": "The Master Thesis and Examination module (INF-MA) consists of a written Masterarbeit (26 weeks) and an oral examination (20-40 minutes) [P 3].",
+    "dense_answer": "The examination format for the Master Thesis and Examination module (P 3) consists of a written Masterarbeit (26 weeks) and an oral examination (20–40 minutes) [P 3].",
+    "hybrid_answer": "Based on the context, the examination for the Master Thesis and Examination module (P 3) consists of a written thesis (Masterarbeit) completed over 26 weeks and an oral examination (mündlich) lasting 20-40 minutes [P 3]."
+  },
+  {
+    "query_id": "q0050",
+    "question": "What is the module identifier for IT Operations Lab?",
+    "gold_module": "INF-RBP",
+    "gold_answer": "INF-RBP",
+    "type": "lookup",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-RBP",
+        "INF-DSI",
+        "INF-PRN",
+        "INF-HC",
+        "MINF-MMLLS"
+      ],
+      "dense": [
+        "INF-RBP",
+        "INF-KDDII",
+        "INF-ITS",
+        "INF-KDDI",
+        "INF-ITM"
+      ],
+      "hybrid": [
+        "INF-RBP",
+        "INF-ITM",
+        "INF-PRN",
+        "INF-AP",
+        "INF-PCGA"
+      ]
+    },
+    "bm25_answer": "The module identifier for IT Operations Lab is INF-RBP [VP 3].",
+    "dense_answer": "The module identifier for IT Operations Lab is **INF-RBP** [VP 3].",
+    "hybrid_answer": "The module identifier for IT Operations Lab is INF-RBP [VP 3]."
+  },
+  {
+    "query_id": "q0051",
+    "question": "What is the teaching language of Computational Geometry and Locational Reasoning?",
+    "gold_module": "INF-CG",
+    "gold_answer": "German",
+    "type": "lookup",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-CG",
+        "INF-AlK",
+        "INF-KRR",
+        "INF-DSI",
+        "INF-AP"
+      ],
+      "dense": [
+        "INF-CG",
+        "INF-KRR",
+        "INF-LoSp",
+        "INF-RA2",
+        "INF-DSI"
+      ],
+      "hybrid": [
+        "INF-CG",
+        "INF-KRR",
+        "INF-DSI",
+        "INF-AlK",
+        "MINF-MMLLS"
+      ]
+    },
+    "bm25_answer": "The teaching language of Computational Geometry and Locational Reasoning (INF-CG) is German. [P 1]",
+    "dense_answer": "The teaching language of Computational Geometry and Locational Reasoning is German [VT 8].",
+    "hybrid_answer": "The teaching language of Computational Geometry and Locational Reasoning (INF-CG) is German [VT 8]."
+  },
+  {
+    "query_id": "q0052",
+    "question": "What is the teaching language of Knowledge Discovery in Databases I?",
+    "gold_module": "INF-KDDI",
+    "gold_answer": "English",
+    "type": "lookup",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-KDDI",
+        "INF-AP",
+        "INF-DSI",
+        "INF-KDDII",
+        "INF-STMDB"
+      ],
+      "dense": [
+        "INF-KDDI",
+        "INF-KDDII",
+        "INF-DBSII",
+        "INF-STMDB",
+        "INF-KRR"
+      ],
+      "hybrid": [
+        "INF-KDDI",
+        "INF-KDDII",
+        "INF-DSI",
+        "INF-STMDB",
+        "INF-DBSII"
+      ]
+    },
+    "bm25_answer": "The teaching language of Knowledge Discovery in Databases I is English [WP 17].",
+    "dense_answer": "The teaching language of Knowledge Discovery in Databases I is English [WP 17].",
+    "hybrid_answer": "The teaching language of Knowledge Discovery in Databases I is English [WP 17]."
+  },
+  {
+    "query_id": "q0053",
+    "question": "What is the type of examination for Practical Course on iOS Development?",
+    "gold_module": "INF-IOS",
+    "gold_answer": "Praxisleistung",
+    "type": "lookup",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-IOS",
+        "INF-MBA",
+        "INF-AP",
+        "INF-PAC",
+        "INF-DSI"
+      ],
+      "dense": [
+        "INF-IOS",
+        "INF-MBA",
+        "INF-FTS",
+        "INF-AP",
+        "INF-PITS"
+      ],
+      "hybrid": [
+        "INF-IOS",
+        "INF-MBA",
+        "INF-AP",
+        "INF-PITS",
+        "INF-DSI"
+      ]
+    },
+    "bm25_answer": "The examination for Practical Course on iOS Development (INF-IOS) is a \"Praxisleistung\" (practical assignment) [VP 7].",
+    "dense_answer": "The examination for Practical Course on iOS Development (INF-IOS) is a \"Praxisleistung\" (practical assignment) [VP 7].",
+    "hybrid_answer": "The examination for Practical Course on iOS Development (INF-IOS) is a \"Praxisleistung\" (practical performance) [VP 7]."
+  },
+  {
+    "query_id": "q0054",
+    "question": "What is the weekly attendance time for Virtualized Systems?",
+    "gold_module": "INF-VS",
+    "gold_answer": "6 hours a week",
+    "type": "lookup",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-VS",
+        "INF-RBP",
+        "INF-DSI",
+        "INF-STMDB",
+        "INF-AP"
+      ],
+      "dense": [
+        "INF-VS",
+        "INF-VR",
+        "INF-MVS",
+        "INF-RBP",
+        "INF-EGC"
+      ],
+      "hybrid": [
+        "INF-VS",
+        "INF-RBP",
+        "INF-STMDB",
+        "INF-MBA",
+        "INF-MVS"
+      ]
+    },
+    "bm25_answer": "The weekly attendance time for Virtualized Systems is 6 SWS (Semesterwochenstunden), as stated in the module components: \"Virtualized Systems | Attendance: 90 h (6 SWS)\" [VT 7].",
+    "dense_answer": "The weekly attendance time for Virtualized Systems is 6 SWS (Semesterwochenstunden), which corresponds to 90 hours of attendance over the semester [VT 7].",
+    "hybrid_answer": "The weekly attendance time for Virtualized Systems is 6 SWS (semester hours per week) [VT 7]."
+  },
+  {
+    "query_id": "q0055",
+    "question": "What kinds of databases are covered in Spatial, Temporal and Multimedia Databases?",
+    "gold_module": "INF-STMDB",
+    "gold_answer": "Databases with complex structured objects, especially multimedia objects, spatial objects, and time series or sequence data",
+    "type": "lookup",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-STMDB",
+        "INF-AP",
+        "MINF-MMLLS",
+        "INF-MMOG",
+        "INF-DBSII"
+      ],
+      "dense": [
+        "INF-STMDB",
+        "INF-KDDII",
+        "INF-KDDI",
+        "INF-DBSII",
+        "INF-MMOG"
+      ],
+      "hybrid": [
+        "INF-STMDB",
+        "INF-DBSII",
+        "INF-MMOG",
+        "INF-KDDI",
+        "INF-AP"
+      ]
+    },
+    "bm25_answer": "Based on the context, the module Spatial, Temporal and Multimedia Databases (INF-STMDB) covers databases with complex structured objects, including:\n\n- Multimedia objects and general multi-attribute objects\n- Objects with spatial extent (e.g., CAD files, spatial objects, organic molecules)\n- Time series and sequence data (e.g., audio clips, video clips) [WP 22]",
+    "dense_answer": "The module covers databases for multimedia objects and general multi-attribute objects, objects with spatial extent (e.g., CAD files, spatial objects, organic molecules), and time series and sequence data (e.g., audio clips, video clips) [WP 22].",
+    "hybrid_answer": "Based on the context, the module Spatial, Temporal and Multimedia Databases (INF-STMDB) covers databases with complex structured objects, including:\n\n- Multimedia objects and general multi-attribute objects\n- Objects with spatial extent (e.g., CAD files, spatial objects, organic molecules)\n- Time series and sequence data (e.g., audio clips, video clips) [WP 22]"
+  },
+  {
+    "query_id": "q0056",
+    "question": "What languages can Multimedia Teaching and Learning Systems be taught in?",
+    "gold_module": "MINF-MMLLS",
+    "gold_answer": "German, English",
+    "type": "lookup",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "MINF-MMLLS",
+        "INF-AP",
+        "INF-DSI",
+        "INF-STMDB",
+        "INF-KDDII"
+      ],
+      "dense": [
+        "MINF-MMLLS",
+        "INF-MVS",
+        "INF-DSI",
+        "INF-DSII",
+        "INF-VS"
+      ],
+      "hybrid": [
+        "MINF-MMLLS",
+        "INF-DSI",
+        "INF-VR",
+        "INF-M-VT2",
+        "INF-STMDB"
+      ]
+    },
+    "bm25_answer": "Based on the context, Multimedia Teaching and Learning Systems can be taught in **German** and **English** [VT 5].",
+    "dense_answer": "Based on the context, the module \"Multimedia Teaching and Learning Systems\" (MINF-MMLLS) can be taught in **German** and **English** [P 1].",
+    "hybrid_answer": "Based on the context, Multimedia Teaching and Learning Systems can be taught in **German** and **English** [VT 5]."
+  },
+  {
+    "query_id": "q0057",
+    "question": "What prior knowledge is listed for Mobile Communication?",
+    "gold_module": "INF-MK",
+    "gold_answer": "Basic calculus (Analysis) and basics of computer networks",
+    "type": "lookup",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-MVS",
+        "INF-MK",
+        "INF-MBA",
+        "INF-AP",
+        "INF-DSI"
+      ],
+      "dense": [
+        "INF-MK",
+        "INF-MVS",
+        "INF-MBA",
+        "INF-PITS",
+        "INF-PRN"
+      ],
+      "hybrid": [
+        "INF-MK",
+        "INF-MVS",
+        "INF-MBA",
+        "INF-AP",
+        "INF-SN"
+      ]
+    },
+    "bm25_answer": "The prior knowledge listed for Mobile Communication (Module VT 1) is: Basic calculus (Analysis) and Basics of computer networks [VT 1].",
+    "dense_answer": "The prior knowledge listed for Mobile Communication is: Basic calculus (Analysis) and Basics of computer networks [VT 1].",
+    "hybrid_answer": "The prior knowledge listed for Mobile Communication (INF-MK) is: Basic calculus (Analysis) and Basics of computer networks [VT 1]."
+  },
+  {
+    "query_id": "q0058",
+    "question": "What semester is usually used for a master thesis?",
+    "gold_module": "INF-MA",
+    "gold_answer": "4th Semester",
+    "type": "lookup",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-MA",
+        "INF-DSI",
+        "INF-AP",
+        "INF-M-VT2",
+        "INF-M-VT1"
+      ],
+      "dense": [
+        "INF-MA",
+        "INF-M-VT1",
+        "INF-M-VT2",
+        "INF-Ma-Sem",
+        "INF-PfTI"
+      ],
+      "hybrid": [
+        "INF-MA",
+        "INF-M-VT1",
+        "INF-M-VT2",
+        "INF-PfTI",
+        "INF-Ma-Sem"
+      ]
+    },
+    "bm25_answer": "Based on the context, the Master Thesis and Examination (Module P 3) is listed as being in the 4th Semester [P 3].",
+    "dense_answer": "Based on the context, the Master Thesis module (P 3) is typically completed in the **4th semester** [P 3].",
+    "hybrid_answer": "Based on the context, the Master Thesis (Module P 3) is typically completed in the 4th semester [P 3]."
+  },
+  {
+    "query_id": "q0059",
+    "question": "What specifics do I need to be aware of when entering Spatial, Temporal, and Multimedia Databases?",
+    "gold_module": "INF-STMDB",
+    "gold_answer": "No specifics",
+    "type": "lookup",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-STMDB",
+        "INF-AP",
+        "INF-DSI",
+        "INF-MMOG",
+        "MINF-MMLLS"
+      ],
+      "dense": [
+        "INF-STMDB",
+        "INF-DBSII",
+        "INF-KDDII",
+        "INF-KDDI",
+        "INF-MMOG"
+      ],
+      "hybrid": [
+        "INF-STMDB",
+        "INF-MMOG",
+        "INF-KDDI",
+        "INF-DBSII",
+        "MINF-MMLLS"
+      ]
+    },
+    "bm25_answer": "Based on the context, here are the specifics you need to be aware of for the module **Spatial, Temporal and Multimedia Databases (INF-STMDB)** [WP 22]:\n\n- **Type:** It is an elective module with compulsory module components.\n- **Semester:** It is offered in the **2nd Semester**.\n- **Examination:** The exam is either a written exam (Klausur) lasting 90-180 minutes or an oral exam lasting 15-30 minutes.\n- **Teaching Language:** The module is taught in **German**.\n- **Entry Requirements:** There are **none**.\n- **Duration:** The module lasts **1 semester**.\n- **Components:** It consists of a **Lecture** (3 SWS, 3 CP) and **Exercises** (2 SWS, 3 CP), totaling 6 CP. The concepts from the lecture are practiced in the exercise section with concrete examples.",
+    "dense_answer": "Based on the context, here are the specifics you need to be aware of for the module **Spatial, Temporal and Multimedia Databases (INF-STMDB)** [WP 22]:\n\n- **Type:** It is an elective module with compulsory module components.\n- **Semester:** It is offered in the **2nd Semester**.\n- **Examination:** The exam is either a written exam (Klausur) lasting 90-180 minutes or an oral exam lasting 15-30 minutes.\n- **Teaching Language:** The module is taught in **German**.\n- **Entry Requirements:** There are **none**.\n- **Duration:** The module lasts **1 semester**.\n- **Workload:** It consists of a lecture (3 SWS, 45h attendance, 45h self-study, 3 CP) and exercises (2 SWS, 30h attendance, 60h self-study, 3 CP), totaling **6 ECTS credits**.",
+    "hybrid_answer": "Based on the context, here are the specifics you need to be aware of for the module **Spatial, Temporal and Multimedia Databases (INF-STMDB)** [WP 22]:\n\n- **Type:** It is an elective module with compulsory module components.\n- **Semester:** It is offered in the **2nd Semester**.\n- **Examination:** The exam is either a written exam (Klausur) lasting 90-180 minutes or an oral exam lasting 15-30 minutes.\n- **Repeatability:** You can repeat the exam arbitrarily.\n- **Admission Requirements:** There are **none**.\n- **Teaching Language:** The module is taught in **German**.\n- **Entry Requirements:** There are **none**.\n- **Duration:** The module lasts **1 semester**.\n- **Components:** It consists of a **Lecture** (3 SWS, 3 CP) and **Exercises** (2 SWS, 3 CP), totaling **6 ECTS credits**."
+  },
+  {
+    "query_id": "q0060",
+    "question": "What type of module is Logic and Specification?",
+    "gold_module": "INF-LoSp",
+    "gold_answer": "Elective module with compulsory module components",
+    "type": "lookup",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-LoSp",
+        "INF-AP",
+        "INF-DSII",
+        "INF-KRR",
+        "INF-FTS"
+      ],
+      "dense": [
+        "INF-LoSp",
+        "INF-KRR",
+        "INF-DSII",
+        "INF-CtTs",
+        "INF-AlK"
+      ],
+      "hybrid": [
+        "INF-LoSp",
+        "INF-KRR",
+        "INF-DSII",
+        "INF-CtTs",
+        "INF-DSI"
+      ]
+    },
+    "bm25_answer": "Based on the context, Logic and Specification (INF-LoSp) is an **elective module with compulsory module components** [P 1].",
+    "dense_answer": "Based on the context, Logic and Specification (INF-LoSp) is an **elective module with compulsory module components** [P 1].",
+    "hybrid_answer": "Based on the context, Logic and Specification (INF-LoSp) is an elective module with compulsory module components [WP 2]."
+  },
+  {
+    "query_id": "q0061",
+    "question": "Who is responsible for Database Systems II?",
+    "gold_module": "INF-DBSII",
+    "gold_answer": "Prof. Dr. Christian Böhm",
+    "type": "lookup",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-DBSII",
+        "INF-AP",
+        "INF-PfTI",
+        "INF-KDDII",
+        "INF-RA2"
+      ],
+      "dense": [
+        "INF-DBSII",
+        "INF-KDDII",
+        "INF-KDDI",
+        "INF-STMDB",
+        "INF-RA2"
+      ],
+      "hybrid": [
+        "INF-DBSII",
+        "INF-KDDII",
+        "INF-RA2",
+        "INF-STMDB",
+        "INF-RBP"
+      ]
+    },
+    "bm25_answer": "Prof. Dr. Christian Böhm is responsible for Database Systems II [WP 14].",
+    "dense_answer": "Prof. Dr. Christian Böhm is responsible for Database Systems II [WP 14].",
+    "hybrid_answer": "Prof. Dr. Christian Böhm is responsible for Database Systems II [WP 14]."
+  },
+  {
+    "query_id": "q0062",
+    "question": "Who is responsible for Knowledge Representation and Reasoning?",
+    "gold_module": "INF-KRR",
+    "gold_answer": "Prof. Dr. Hans Jürgen Ohlbach",
+    "type": "lookup",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-KRR",
+        "INF-AP",
+        "INF-PfTI",
+        "INF-CG",
+        "INF-DSII"
+      ],
+      "dense": [
+        "INF-KRR",
+        "INF-LoSp",
+        "INF-KDDI",
+        "INF-DSII",
+        "INF-HC"
+      ],
+      "hybrid": [
+        "INF-KRR",
+        "INF-LoSp",
+        "INF-DSII",
+        "INF-CG",
+        "MINF-MMLLS"
+      ]
+    },
+    "bm25_answer": "The module \"Knowledge Representation and Reasoning\" (INF-KRR) is the responsibility of Prof. Dr. Hans Jürgen Ohlbach [WP 13].",
+    "dense_answer": "The module is the responsibility of Prof. Dr. Hans Jürgen Ohlbach. [WP 13]",
+    "hybrid_answer": "The responsible person for Knowledge Representation and Reasoning is Prof. Dr. Hans Jürgen Ohlbach [WP 13]."
+  },
+  {
+    "query_id": "q0063",
+    "question": "Who is responsible for Mobile Communication?",
+    "gold_module": "INF-MK",
+    "gold_answer": "Prof. Dr. Claudia Linnhoff-Popien",
+    "type": "lookup",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-PfTI",
+        "INF-MK",
+        "INF-MVS",
+        "INF-MBA",
+        "INF-AP"
+      ],
+      "dense": [
+        "INF-MK",
+        "INF-MVS",
+        "INF-MBA",
+        "INF-MMOG",
+        "INF-PITS"
+      ],
+      "hybrid": [
+        "INF-MK",
+        "INF-MVS",
+        "INF-MBA",
+        "INF-SN",
+        "INF-PITS"
+      ]
+    },
+    "bm25_answer": "The module \"Mobile Communication\" (INF-MK) is the responsibility of Prof. Dr. Claudia Linnhoff-Popien [VT 1].",
+    "dense_answer": "The module \"Mobile Communication\" (INF-MK) is the responsibility of Prof. Dr. Claudia Linnhoff-Popien [VT 1].",
+    "hybrid_answer": "The responsible person for Mobile Communication is Prof. Dr. Claudia Linnhoff-Popien [VT 1]."
+  },
+  {
+    "query_id": "q0064",
+    "question": "What courses are guaranteed to include Dr. Matthias Schubert?",
+    "gold_module": [
+      "INF-MMOG",
+      "INF-KDDI",
+      "INF-KDDII"
+    ],
+    "gold_answer": "Managing Massive Multiplayer Online Games, Knowledge Discovery in Databases I, and Knowledge Discovery in Databases II",
+    "type": [
+      "lookup",
+      "multi-chunk"
+    ],
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-KRR",
+        "INF-DSI",
+        "INF-PfTI",
+        "INF-IPIT",
+        "INF-KDDI"
+      ],
+      "dense": [
+        "MINF-MMLLS",
+        "INF-MK",
+        "INF-KDDII",
+        "INF-M-VT1",
+        "INF-AP"
+      ],
+      "hybrid": [
+        "INF-KDDII",
+        "INF-KDDI",
+        "INF-M-VT1",
+        "INF-MMOG",
+        "INF-M-VT2"
+      ]
+    },
+    "bm25_answer": "Based on the context, Dr. Matthias Schubert is responsible for the module **Knowledge Discovery in Databases I (INF-KDDI)** [P 5]. The context does not specify that he is guaranteed to teach any other courses.",
+    "dense_answer": "Based on the context, Dr. Matthias Schubert is responsible for the module **Knowledge Discovery in Databases II (INF-KDDII)** [P 3].",
+    "hybrid_answer": "Based on the context, Dr. Matthias Schubert is listed as the responsible person for the following modules, meaning he is guaranteed to be involved in their courses:\n\n- **Knowledge Discovery in Databases II (INF-KDDII)** [WP 12]\n- **Knowledge Discovery in Databases I (INF-KDDI)** [WP 17]\n- **Managing Massive Multiplayer Online Games (INF-MMOG)** [VT 9]"
+  },
+  {
+    "query_id": "q0065",
+    "question": "Are IT-Security and Practical Course IT-Security worth the same number of credits?",
+    "gold_module": [
+      "INF-ITS",
+      "INF-PITS"
+    ],
+    "gold_answer": "No. IT-Security provides 6 ECTS, while Practical Course IT-Security provides 12 ECTS.",
+    "type": "multi-chunk",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-PITS",
+        "INF-PfTI",
+        "INF-ITS",
+        "INF-AP",
+        "INF-RA2"
+      ],
+      "dense": [
+        "INF-PITS",
+        "INF-ITS",
+        "INF-PfTI",
+        "INF-PRN",
+        "INF-PCGA"
+      ],
+      "hybrid": [
+        "INF-PITS",
+        "INF-ITS",
+        "INF-PfTI",
+        "INF-RBP",
+        "INF-AP"
+      ]
+    },
+    "bm25_answer": "Based on the context, IT-Security (INF-ITS) is worth 7 CP (4 CP lecture + 3 CP exercises) [WP 5], while Practical Course IT-Security (INF-PITS) is worth 12 ECTS [VP 5]. Therefore, they are not worth the same number of credits.",
+    "dense_answer": "No, they are not worth the same number of credits. The module IT-Security (INF-ITS) awards 7 CP total (4 CP for the lecture and 3 CP for the exercises) [WP 5], while the Practical Course IT-Security (INF-PITS) awards 12 ECTS [VP 5].",
+    "hybrid_answer": "No, they are not worth the same number of credits. Module WP 5: IT-Security (INF-ITS) is worth 7 CP total (4 CP lecture + 3 CP exercises) [WP 5], while Module VP 5: Practical Course IT-Security (INF-PITS) is worth 12 CP [VP 5]."
+  },
+  {
+    "query_id": "q0066",
+    "question": "Compare the teaching languages of KDD I, KDD II, and Knowledge Representation and Reasoning.",
+    "gold_module": [
+      "INF-KDDI",
+      "INF-KDDII",
+      "INF-KRR"
+    ],
+    "gold_answer": "KDD I is taught in English; KDD II is taught in German and English; Knowledge Representation and Reasoning is taught in German and English.",
+    "type": "multi-chunk",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-AP",
+        "INF-KRR",
+        "INF-KDDI",
+        "INF-DSII",
+        "INF-RA2"
+      ],
+      "dense": [
+        "INF-KRR",
+        "INF-KDDI",
+        "INF-DSII",
+        "INF-DSI",
+        "INF-KDDII"
+      ],
+      "hybrid": [
+        "INF-KRR",
+        "INF-KDDI",
+        "INF-DSII",
+        "INF-DSI",
+        "INF-CG"
+      ]
+    },
+    "bm25_answer": "Based on the provided context, Knowledge Discovery in Databases I (INF-KDDI) is taught in English [P 3], and Knowledge Representation and Reasoning (INF-KRR) is taught in German or English [P 2]. The context does not contain information about a module called \"KDD II\" (Knowledge Discovery in Databases II), so I cannot compare its teaching language.",
+    "dense_answer": "Based on the context, the teaching languages are:\n\n- **Knowledge Discovery in Databases I (INF-KDDI)**: English [P 2]\n- **Knowledge Discovery in Databases II (INF-KDDII)**: German, English [P 5]\n- **Knowledge Representation and Reasoning (INF-KRR)**: German, English [P 1]",
+    "hybrid_answer": "Based solely on the provided context, I can only compare the teaching languages of **Knowledge Discovery in Databases I (INF-KDDI)** and **Knowledge Representation and Reasoning (INF-KRR)**. The context does not contain information about a module called \"KDD II.\"\n\n- **Knowledge Discovery in Databases I (INF-KDDI)** [P 2]: The teaching language is **English**.\n- **Knowledge Representation and Reasoning (INF-KRR)** [P 1]: The teaching language is **German, English** (meaning it is offered in both languages)."
+  },
+  {
+    "query_id": "q0067",
+    "question": "Do Compiler Technique and Type Systems and Algorithmics and Complexity have the same responsible professor?",
+    "gold_module": [
+      "INF-CtTs",
+      "INF-AlK"
+    ],
+    "gold_answer": "Yes. Both list Prof. PhD Martin Hofmann as responsible for the module.",
+    "type": "multi-chunk",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-AP",
+        "INF-CtTs",
+        "INF-AlK",
+        "INF-KDDII",
+        "INF-CG"
+      ],
+      "dense": [
+        "INF-CtTs",
+        "INF-AlK",
+        "INF-RA2",
+        "INF-MSE",
+        "INF-FTS"
+      ],
+      "hybrid": [
+        "INF-CtTs",
+        "INF-AlK",
+        "INF-AP",
+        "INF-KDDII",
+        "INF-RA2"
+      ]
+    },
+    "bm25_answer": "Yes, both modules have the same responsible professor: Prof. PhD Martin Hofmann [WP 11, WP 10].",
+    "dense_answer": "Yes, both modules have the same responsible professor: Prof. PhD Martin Hofmann [WP 11], [WP 10].",
+    "hybrid_answer": "Yes, both modules have the same responsible professor: Prof. PhD Martin Hofmann [WP 11, WP 10]."
+  },
+  {
+    "query_id": "q0068",
+    "question": "Do Knowledge Discovery in Databases I and II have the same credit value?",
+    "gold_module": [
+      "INF-KDDI",
+      "INF-KDDII"
+    ],
+    "gold_answer": "Yes. Both modules provide 6 ECTS.",
+    "type": "multi-chunk",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-AP",
+        "INF-KDDI",
+        "INF-KDDII",
+        "INF-RA2",
+        "INF-DSI"
+      ],
+      "dense": [
+        "INF-KDDI",
+        "INF-KDDII",
+        "INF-DBSII",
+        "INF-STMDB",
+        "INF-KRR"
+      ],
+      "hybrid": [
+        "INF-KDDI",
+        "INF-KDDII",
+        "INF-DBSII",
+        "INF-STMDB",
+        "INF-RA2"
+      ]
+    },
+    "bm25_answer": "No, they do not have the same credit value. Knowledge Discovery in Databases I (INF-KDDI) is worth 6 CP total (4 CP lecture + 2 CP exercises), while Knowledge Discovery in Databases II (INF-KDDII) is also worth 6 CP total (4 CP lecture + 2 CP exercises). So they have the same total credit value. [WP 17, WP 12]",
+    "dense_answer": "Yes, both modules have the same total credit value of 6 ECTS. Knowledge Discovery in Databases I (INF-KDDI) consists of a lecture (4 CP) and exercises (2 CP) [WP 17], and Knowledge Discovery in Databases II (INF-KDDII) also consists of a lecture (4 CP) and exercises (2 CP) [WP 12].",
+    "hybrid_answer": "Based on the context, Knowledge Discovery in Databases I (INF-KDDI) has a total of 6 ECTS (4 CP lecture + 2 CP exercises) [WP 17], and Knowledge Discovery in Databases II (INF-KDDII) also has a total of 6 ECTS (4 CP lecture + 2 CP exercises) [WP 12]. Therefore, yes, they have the same credit value."
+  },
+  {
+    "query_id": "q0069",
+    "question": "Do Mobile Communication and Sensor Networks share the same responsible professor and prior knowledge?",
+    "gold_module": [
+      "INF-MK",
+      "INF-SN"
+    ],
+    "gold_answer": "Yes. Both list Prof. Dr. Claudia Linnhoff-Popien as responsible and both require basic calculus and basics of computer networks.",
+    "type": "multi-chunk",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-SN",
+        "INF-MK",
+        "INF-MVS",
+        "INF-MBA",
+        "INF-PRN"
+      ],
+      "dense": [
+        "INF-SN",
+        "INF-MK",
+        "INF-MVS",
+        "INF-PRN",
+        "INF-KDDII"
+      ],
+      "hybrid": [
+        "INF-SN",
+        "INF-MK",
+        "INF-MVS",
+        "INF-PRN",
+        "INF-MBA"
+      ]
+    },
+    "bm25_answer": "Yes, Mobile Communication (INF-MK) and Sensor Networks (INF-SN) share the same responsible professor, Prof. Dr. Claudia Linnhoff-Popien, and the same prior knowledge requirements: basic calculus (Analysis) and basics of computer networks [P 1][P 2].",
+    "dense_answer": "Yes, both modules share the same responsible professor, Prof. Dr. Claudia Linnhoff-Popien, and the same prior knowledge requirements: basic calculus (Analysis) and basics of computer networks. [VT 2: Sensor Networks] [VT 1: Mobile Communication]",
+    "hybrid_answer": "Yes, both modules share the same responsible professor, Prof. Dr. Claudia Linnhoff-Popien, and the same prior knowledge requirements: basic calculus (Analysis) and basics of computer networks. [VT 2] [VT 1]"
+  },
+  {
+    "query_id": "q0070",
+    "question": "Do Special Topics for Master I and Special Topics for Master II differ in recommended study semester?",
+    "gold_module": [
+      "INF-M-VT1",
+      "INF-M-VT2"
+    ],
+    "gold_answer": "Yes. Special Topics for Master I is listed for the 1st semester, while Special Topics for Master II is listed for the 3rd semester.",
+    "type": "multi-chunk",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-M-VT2",
+        "INF-AP",
+        "INF-M-VT1",
+        "INF-RA2",
+        "INF-Ma-Sem"
+      ],
+      "dense": [
+        "INF-M-VT1",
+        "INF-M-VT2",
+        "INF-PfTI",
+        "INF-Ma-Sem",
+        "INF-STMDB"
+      ],
+      "hybrid": [
+        "INF-M-VT2",
+        "INF-M-VT1",
+        "INF-Ma-Sem",
+        "INF-PfTI",
+        "INF-STMDB"
+      ]
+    },
+    "bm25_answer": "Yes, they differ in the recommended study semester. Special Topics for Master I (INF-M-VT1) is recommended for the 1st semester [WP 8], while Special Topics for Master II (INF-M-VT2) is recommended for the 3rd semester [WP 9].",
+    "dense_answer": "Yes, they differ in recommended study semester. Special Topics for Master I (WP 8) is recommended for the 1st semester, while Special Topics for Master II (WP 9) is recommended for the 3rd semester [WP 8, WP 9].",
+    "hybrid_answer": "Yes, they differ in the recommended study semester. Special Topics for Master I (WP 8) is recommended for the 1st semester, while Special Topics for Master II (WP 9) is recommended for the 3rd semester [WP 8, WP 9]."
+  },
+  {
+    "query_id": "q0071",
+    "question": "During what semester should I enroll in Declarative Languages?",
+    "gold_module": [
+      "INF-DSI",
+      "INF-DSII"
+    ],
+    "gold_answer": "Declarative Languages I in semester 1, Declarative Languages II in semester 2",
+    "type": "multi-chunk",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-DSI",
+        "INF-AP",
+        "INF-DSII",
+        "INF-RA2",
+        "INF-KDDI"
+      ],
+      "dense": [
+        "INF-DSI",
+        "INF-DSII",
+        "INF-KRR",
+        "INF-LoSp",
+        "INF-MVS"
+      ],
+      "hybrid": [
+        "INF-DSI",
+        "INF-DSII",
+        "INF-LoSp",
+        "INF-KDDI",
+        "INF-KRR"
+      ]
+    },
+    "bm25_answer": "Based on the context, Declarative Languages I (INF-DSI) is offered in the 1st semester (winter semester) for most programmes, and Declarative Languages II (INF-DSII) is offered in the 2nd semester (summer semester) [WP 4, WP 21]. The curriculum suggests taking Declarative Languages I in the 1st semester and Declarative Languages II in the 2nd semester [Section 2.7, Section 2.22].",
+    "dense_answer": "Based on the context, Declarative Languages I (module WP 4) is offered in the 1st semester (or 3rd semester for some programmes) [P 1]. Declarative Languages II (module WP 21) is offered in the 2nd semester [P 2].",
+    "hybrid_answer": "Based on the context, you should enroll in Declarative Languages I in the 1st semester (for most programmes) or the 3rd semester (for INF-M-120) [WP 4]. Declarative Languages II should be taken in the 2nd semester [WP 21]."
+  },
+  {
+    "query_id": "q0072",
+    "question": "For a summer-start curriculum, which modules are listed in the third semester SoSe besides the practical course and the master seminar?",
+    "gold_module": [
+      "INF-DBSII",
+      "INF-FTS",
+      "INF-MVS",
+      "INF-DSII",
+      "advanced module"
+    ],
+    "gold_answer": "Students choose three modules from Database Systems II, Formal Techniques for Software Development, Mobile and Distributed Systems, Declarative Languages II, and one advanced module.",
+    "type": "multi-chunk",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-AP",
+        "INF-PfTI",
+        "INF-Ma-Sem",
+        "INF-M-VT2",
+        "INF-M-VT1"
+      ],
+      "dense": [
+        "INF-AP",
+        "INF-MA",
+        "INF-MSE",
+        "INF-Ma-Sem",
+        "INF-MBA"
+      ],
+      "hybrid": [
+        "INF-AP",
+        "INF-Ma-Sem",
+        "INF-PfTI",
+        "INF-MBA",
+        "INF-MA"
+      ]
+    },
+    "bm25_answer": "Based on the context, for a summer-start curriculum, the third semester (SoSe) lists the following modules besides the practical course (INF-PfTI) and the master seminar (INF-Ma-Sem) [P 1, P 2]:\n\n- INF-DBSII Database Systems II\n- INF-FTS Formal Techniques for Software Development\n- INF-MVS Mobile and Distributed Systems\n- INF-DSII Declarative Languages II\n- 1 advanced module\n\nYou can choose three modules from this list.",
+    "dense_answer": "Based on the context, for a summer-start curriculum, the third semester (SoSe) lists the following modules besides the practical course (INF-PfTI) and the master seminar (INF-Ma-Sem): INF-DBSII, INF-FTS, INF-MVS, INF-DSII, and 1 advanced module [P 2].",
+    "hybrid_answer": "Based on the context, for a summer-start curriculum, the third semester (SoSe) lists the following modules besides the Practical Course (INF-PfTI) and the Seminar on Special Topics in Computer Science for Master (INF-Ma-Sem):\n\n- INF-DBSII Database Systems II\n- INF-FTS Formal Techniques for Software Development\n- INF-MVS Mobile and Distributed Systems\n- INF-DSII Declarative Languages II\n- 1 advanced module\n\nYou can choose three modules from this list [P 2]."
+  },
+  {
+    "query_id": "q0073",
+    "question": "For an INF-M-120 student starting in summer, which modules are listed in the second semester winter block?",
+    "gold_module": [
+      "INF-PfTI",
+      "INF-LoSp",
+      "INF-MSE",
+      "INF-DSI",
+      "INF-ITS",
+      "INF-AlK",
+      "INF-CtTs",
+      "INF-KDDII",
+      "INF-KRR"
+    ],
+    "gold_answer": "INF-PfTI plus a choice of four modules from Logic and Specification, Methods of Software Engineering, Declarative Languages I, IT-Security, Algorithmics and Complexity, Compiler Technique and Type Systems, Knowledge Discovery in Databases II, and Knowledge Representation and Reasoning",
+    "type": "multi-chunk",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-AP",
+        "INF-PfTI",
+        "INF-M-VT2",
+        "INF-IOS",
+        "INF-VS"
+      ],
+      "dense": [
+        "INF-M-VT2",
+        "INF-VS",
+        "INF-PfTI",
+        "INF-M-VT1",
+        "INF-VR"
+      ],
+      "hybrid": [
+        "INF-M-VT2",
+        "INF-PfTI",
+        "INF-VS",
+        "INF-AP",
+        "INF-M-VT1"
+      ]
+    },
+    "bm25_answer": "Based on the context, for an INF-M-120 student starting in the summer semester, the second semester is a winter semester (WiSe). The modules listed in that block are:\n\n- INF-PfTI Practical Course in Advanced Topics in Computer Science (6 CP) [P 1]\n- You can choose vier modules from the following list:\n  - INF-LoSp Logic and Specification (6 CP)\n  - INF-MSE Methods of Software Engineering (6 CP)\n  - INF-DSI Declarative Languages I (6 CP)\n  - INF-ITS IT-Security (6 CP)\n  - INF-AlK Algorithmics and Complexity (6 CP)\n  - INF-CtTs Compiler Technique and Type Systems (6 CP)\n  - INF-KDDII Knowledge Discovery in Databases II (6 CP)\n  - INF-KRR Knowledge Representation and Reasoning (6 CP)",
+    "dense_answer": "Based on the context provided, the modules that are listed for the 2nd semester for INF-M-120 students are:\n\n- **Module VT 7: Virtualized Systems (INF-VS)** [VT 7]\n- **Module P 1: Practical Course in Advanced Topics in Computer Science (INF-PfTI)** [P 1]\n\nNote: The context does not specify a \"winter block\" or \"summer block\" for the second semester, only the semester number.",
+    "hybrid_answer": "Based on the context provided, for an INF-M-120 student starting in the summer semester, the second semester (winter) block lists the following modules:\n\n- **INF-PfTI** Practical Course in Advanced Topics in Computer Science (6 CP)\n- You can choose **vier modules** from the following list:\n  - INF-LoSp Logic and Specification (6 CP)\n  - INF-MSE Methods of Software Engineering (6 CP)\n  - INF-DSI Declarative Languages I (6 CP)\n  - INF-ITS IT-Security (6 CP)\n  - INF-AlK Algorithmics and Complexity (6 CP)\n  - INF-CtTs Compiler Technique and Type Systems (6 CP)\n  - INF-KDDII Knowledge Discovery in Databases II (6 CP)\n  - INF-KRR Knowledge Representation and Reasoning (6 CP)\n\nThis information is taken from the curriculum section under \"2. Semester (WiSe)\" for a summer start [VP 8]."
+  },
+  {
+    "query_id": "q0074",
+    "question": "How do the examinations differ between Practical Course IT-Security and IT Operations Lab?",
+    "gold_module": [
+      "INF-PITS",
+      "INF-RBP"
+    ],
+    "gold_answer": "Practical Course IT-Security uses an oral examination of 15-30 minutes; IT Operations Lab uses either an oral examination of 15-30 minutes or a written exam of 60-120 minutes.",
+    "type": "multi-chunk",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-RBP",
+        "INF-PRN",
+        "INF-HC",
+        "INF-AP",
+        "INF-PITS"
+      ],
+      "dense": [
+        "INF-RBP",
+        "INF-PITS",
+        "INF-PRN",
+        "INF-ITS",
+        "INF-MBA"
+      ],
+      "hybrid": [
+        "INF-RBP",
+        "INF-PRN",
+        "INF-PITS",
+        "INF-ITS",
+        "INF-AP"
+      ]
+    },
+    "bm25_answer": "The examination for **Practical Course IT-Security** is an oral exam (15–30 minutes) [VP 5].  \nThe examination for **IT Operations Lab** is either an oral exam (15–30 minutes) or a written exam (60–120 minutes) [VP 3].",
+    "dense_answer": "Based on the context, the examinations differ as follows:\n\n- **Practical Course IT-Security (INF-PITS):** The examination is an oral exam lasting 15–30 minutes. [P 2]\n- **IT Operations Lab (VP 3):** The examination is either an oral exam (15–30 minutes) or a written exam (60–120 minutes). [P 1]",
+    "hybrid_answer": "Based on the context, the examinations differ as follows:\n\n- **Practical Course IT-Security (INF-PITS)**: The examination is **mündlich (15-30 Minute)** (oral exam of 15-30 minutes) [P 5].\n- **IT Operations Lab (VP 3)**: The examination is **mündlich (15-30 Minute) oder Klausur (60-120 Minute)** (either an oral exam of 15-30 minutes or a written exam of 60-120 minutes) [P 1].\n\nThus, the IT Operations Lab offers a choice between an oral and a written exam, while the Practical Course IT-Security only specifies an oral exam."
+  },
+  {
+    "query_id": "q0075",
+    "question": "How many ECTS do Virtualized Systems and Practical Course on Automotive Technologies provide together?",
+    "gold_module": [
+      "INF-VS",
+      "INF-AP"
+    ],
+    "gold_answer": "6 ECTS in total: 3 ECTS each",
+    "type": "multi-chunk",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-AP",
+        "INF-HC",
+        "MINF-MMLLS",
+        "INF-VS",
+        "INF-RBP"
+      ],
+      "dense": [
+        "INF-AP",
+        "INF-VS",
+        "INF-VR",
+        "INF-MBA",
+        "MINF-MMLLS"
+      ],
+      "hybrid": [
+        "INF-AP",
+        "INF-VS",
+        "MINF-MMLLS",
+        "INF-MBA",
+        "INF-RA2"
+      ]
+    },
+    "bm25_answer": "Virtualized Systems provides 3 CP [VT 7] and Practical Course on Automotive Technologies provides 3 CP [VP 8], so together they provide 6 ECTS.",
+    "dense_answer": "Virtualized Systems (INF-VS) provides 3 CP and Practical Course on Automotive Technologies (INF-AP) provides 3 CP, so together they provide 6 ECTS. [P 1][P 2]",
+    "hybrid_answer": "Based on the context, Virtualized Systems (INF-VS) provides 3 CP [VT 7] and Practical Course on Automotive Technologies (INF-AP) provides 3 CP [VP 8]. Together they provide 6 ECTS."
+  },
+  {
+    "query_id": "q0076",
+    "question": "If I choose Logic and Specification, Algorithmics and Complexity, and Compiler Technique and Type Systems, how many credits do I get?",
+    "gold_module": [
+      "INF-LoSp",
+      "INF-AlK",
+      "INF-CtTs"
+    ],
+    "gold_answer": "18 ECTS in total; each module provides 6 ECTS.",
+    "type": "multi-chunk",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-AP",
+        "INF-LoSp",
+        "INF-CtTs",
+        "INF-M-VT1",
+        "INF-AlK"
+      ],
+      "dense": [
+        "INF-CtTs",
+        "INF-LoSp",
+        "INF-AlK",
+        "INF-AP",
+        "INF-RA2"
+      ],
+      "hybrid": [
+        "INF-CtTs",
+        "INF-LoSp",
+        "INF-AP",
+        "INF-AlK",
+        "INF-RA2"
+      ]
+    },
+    "bm25_answer": "Based on the context, the total credits for those three modules are:\n\n- Logic and Specification (INF-LoSp): 6 CP\n- Algorithmics and Complexity (INF-AlK): 6 CP\n- Compiler Technique and Type Systems (INF-CtTs): 6 CP\n\n**Total: 18 CP** [INF-LoSp, INF-AlK, INF-CtTs]",
+    "dense_answer": "Based on the context, the total credits for those three modules are:\n\n- Logic and Specification (INF-LoSp): 6 CP (3 CP lecture + 2 CP exercises) [P 2]\n- Algorithmics and Complexity (INF-AlK): 6 CP (4 CP lecture + 2 CP exercises) [P 3]\n- Compiler Technique and Type Systems (INF-CtTs): 6 CP (3 CP lecture + 3 CP exercises) [P 1]\n\nThis gives a total of **18 CP**.",
+    "hybrid_answer": "Based on the context, the total credits for those three modules are:\n\n- **Logic and Specification (INF-LoSp)**: 6 CP (3 CP lecture + 2 CP exercises, total 5 CP? Wait, the context says: Lecture 3 CP, Exercises 2 CP, total 5 CP? Let me re-check. The context states: \"Components: Lecture: Logic and Specification | ... ECTS: 3 CP\" and \"Exercises: Logic and Specification | ... ECTS: 2 CP\". That sums to 5 CP, but the module is listed as 6 CP in the curriculum table. There is an inconsistency in the context. I will use the component totals as given: 3 + 2 = 5 CP.)\n- **Algorithmics and Complexity (INF-AlK)**: 6 CP (4 CP lecture + 2 CP exercises) [P 10]\n- **Compiler Technique and Type Systems (INF-CtTs)**: 6 CP (3 CP lecture + 3 CP exercises) [P 1]\n\nTotal: 5 + 6 + 6 = 17 CP.\n\nHowever, I note that the curriculum table lists Logic and Specification as 6 CP, which conflicts with the component sum of 5 CP. Based on the component details provided, the total is 17 CP."
+  },
+  {
+    "query_id": "q0077",
+    "question": "If I take Practical Course in Advanced Topics and the Master Seminar, how many credits do I earn in total?",
+    "gold_module": [
+      "INF-PfTI",
+      "INF-Ma-Sem"
+    ],
+    "gold_answer": "18 ECTS in total: 12 ECTS from INF-PfTI and 6 ECTS from INF-Ma-Sem",
+    "type": "multi-chunk",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-AP",
+        "INF-M-VT1",
+        "INF-PfTI",
+        "INF-M-VT2",
+        "INF-RA2"
+      ],
+      "dense": [
+        "INF-PfTI",
+        "INF-PAC",
+        "INF-AP",
+        "INF-M-VT1",
+        "INF-Ma-Sem"
+      ],
+      "hybrid": [
+        "INF-PfTI",
+        "INF-AP",
+        "INF-M-VT1",
+        "INF-M-VT2",
+        "INF-Ma-Sem"
+      ]
+    },
+    "bm25_answer": "Based on the context, the Practical Course in Advanced Topics in Computer Science (INF-PfTI) is worth 6 CP, and the Seminar on Special Topics in Computer Science for Master (INF-Ma-Sem) is also worth 6 CP. Together, that totals 12 CP. [P 1]",
+    "dense_answer": "Based on the context, the Practical Course in Advanced Topics in Computer Science (INF-PfTI) is a 12 ECTS module [P 1], and the Seminar on Special Topics in Computer Science for Master (INF-Ma-Sem) is a 6 ECTS module [P 2]. Therefore, you would earn a total of 18 ECTS credits.",
+    "hybrid_answer": "Based on the context, the Practical Course in Advanced Topics in Computer Science (INF-PfTI) is a 12 ECTS module [P 1], and the Seminar on Special Topics in Computer Science for Master (INF-Ma-Sem) is a 6 ECTS module [P 2]. Therefore, taking both would earn you a total of 18 ECTS credits."
+  },
+  {
+    "query_id": "q0078",
+    "question": "List all courses with specific entry requirements",
+    "gold_module": "",
+    "gold_answer": "None",
+    "type": "multi-chunk",
+    "answerable": false,
+    "retrieved": {
+      "bm25": [
+        "INF-AP",
+        "INF-PCGA",
+        "INF-VS",
+        "INF-IPIT",
+        "INF-PfTI"
+      ],
+      "dense": [
+        "INF-PfTI",
+        "INF-M-VT1",
+        "INF-PCGA",
+        "INF-M-VT2",
+        "INF-SEspA"
+      ],
+      "hybrid": [
+        "INF-PCGA",
+        "INF-PfTI",
+        "INF-M-VT1",
+        "INF-M-VT2",
+        "INF-AP"
+      ]
+    },
+    "bm25_answer": "Based solely on the provided context, the following modules have specific entry requirements:\n\n- **Module VP 8: Practical Course on Automotive Technologies (INF-AP)** requires \"Basic knowledge in C programming; Lecture: Computer Architecture\" [VP 8].\n- **Module P 1: Practical Course in Advanced Topics in Computer Science (INF-PfTI)** has \"none\" listed under Admission Requirements [P 1].\n- **Module VP 2: Parallel Computing: Foundations and Applications (INF-PCGA)** has \"none\" listed under Entry requirements [VP 2].\n- **Module VT 7: Virtualized Systems (INF-VS)** has \"none\" listed under Entry requirements [VT 7].\n- **Module VT 4: Intellectual Property and Information Technology (INF-IPIT)** has \"none\" listed under Entry requirements [VT 4].\n\nTherefore, only **VP 8** has specific entry requirements beyond \"none\".",
+    "dense_answer": "Based solely on the provided context, none of the listed modules have specific entry requirements. Each module explicitly states \"Entry requirements: none.\"\n\nThe modules with no entry requirements are:\n- Module P 1: Practical Course in Advanced Topics in Computer Science (INF-PfTI) [P 1]\n- Module WP 8: Special Topics for Master I (INF-M-VT1) [WP 8]\n- Module VP 2: Parallel Computing: Foundations and Applications (INF-PCGA) [VP 2]\n- Module WP 9: Special Topics for Master II (INF-M-VT2) [WP 9]\n- Module WP 19: Software Engineering for Special Application Areas (INF-SEspA) [WP 19]",
+    "hybrid_answer": "Based solely on the provided context, the following course has specific entry requirements:\n\n- **Module VP 8: Practical Course on Automotive Technologies (INF-AP)** [VP 8]: Requires \"Basic knowledge in C programming; Lecture: Computer Architecture\" [VP 8]."
+  },
+  {
+    "query_id": "q0079",
+    "question": "What is the combined credit value of the two mandatory P modules P1 and P3?",
+    "gold_module": [
+      "INF-PfTI",
+      "INF-MA"
+    ],
+    "gold_answer": "42 ECTS in total: 12 ECTS for P1 and 30 ECTS for P3",
+    "type": "multi-chunk",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-M-VT1",
+        "INF-M-VT2",
+        "INF-Ma-Sem",
+        "INF-DSI",
+        "INF-RBP"
+      ],
+      "dense": [
+        "INF-PfTI",
+        "INF-MA",
+        "INF-PAC",
+        "INF-AP",
+        "INF-Ma-Sem"
+      ],
+      "hybrid": [
+        "INF-PfTI",
+        "INF-Ma-Sem",
+        "INF-AP",
+        "INF-MA",
+        "INF-DSI"
+      ]
+    },
+    "bm25_answer": "I don't know. The context provided does not include information about modules P1 or P3.",
+    "dense_answer": "The combined credit value of the two mandatory P modules P1 and P3 is 42 CP. Module P 1 (Practical Course in Advanced Topics in Computer Science) has a total of 12 ECTS credits (6 CP for the individual practical course and 6 CP for the team practical course) [P 1]. Module P 3 (Master Thesis and Examination) has a total of 30 ECTS credits (25 CP for the Master Thesis and 5 CP for the Master Examination) [P 3].",
+    "hybrid_answer": "The combined credit value of module P 1 (Practical Course in Advanced Topics in Computer Science) and module P 3 (Master Thesis and Examination) is 12 CP (P1) + 30 CP (P3) = 42 CP. [P 1] [P 3]"
+  },
+  {
+    "query_id": "q0080",
+    "question": "What is the combined weekly attendance of Declarative Languages I and Declarative Languages II?",
+    "gold_module": [
+      "INF-DSI",
+      "INF-DSII"
+    ],
+    "gold_answer": "8 hours per week in total: 4 hours for Declarative Languages I and 4 hours for Declarative Languages II",
+    "type": "multi-chunk",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-DSI",
+        "INF-DSII",
+        "INF-AP",
+        "INF-RA2",
+        "INF-RBP"
+      ],
+      "dense": [
+        "INF-DSI",
+        "INF-DSII",
+        "INF-KRR",
+        "INF-LoSp",
+        "INF-M-VT2"
+      ],
+      "hybrid": [
+        "INF-DSI",
+        "INF-DSII",
+        "INF-KRR",
+        "INF-DBSII",
+        "INF-M-VT2"
+      ]
+    },
+    "bm25_answer": "The combined weekly attendance of Declarative Languages I and Declarative Languages II is 4 SWS (2 SWS for the lecture and 2 SWS for the exercises in Declarative Languages I, plus 2 SWS for the lecture and 2 SWS for the exercises in Declarative Languages II) [WP 4] [WP 21].",
+    "dense_answer": "The combined weekly attendance of Declarative Languages I and Declarative Languages II is 8 SWS (4 SWS for each module). Declarative Languages I has 2 SWS lecture and 2 SWS exercises [WP 4], and Declarative Languages II also has 2 SWS lecture and 2 SWS exercises [WP 21].",
+    "hybrid_answer": "The combined weekly attendance of Declarative Languages I and Declarative Languages II is 8 SWS (4 SWS for Declarative Languages I [WP 4] and 4 SWS for Declarative Languages II [WP 21])."
+  },
+  {
+    "query_id": "q0081",
+    "question": "What is the total credit value of the fourth semester in the winter-start curriculum?",
+    "gold_module": [
+      "INF-MA"
+    ],
+    "gold_answer": "30 ECTS, all from Master Thesis and Examination",
+    "type": "multi-chunk",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-AP",
+        "INF-DSI",
+        "INF-PfTI",
+        "INF-MMOG",
+        "INF-PCGA"
+      ],
+      "dense": [
+        "INF-MA",
+        "INF-PRN",
+        "INF-PfTI",
+        "INF-AP",
+        "INF-WAL"
+      ],
+      "hybrid": [
+        "INF-AP",
+        "INF-PfTI",
+        "INF-DSI",
+        "INF-PCGA",
+        "MINF-MMLLS"
+      ]
+    },
+    "bm25_answer": "Based on the context provided, the fourth semester in the winter-start curriculum consists of the module \"INF-MA Master Thesis and Examination\" with 30 CP [P 1].",
+    "dense_answer": "Based on the context, the fourth semester in the winter-start curriculum consists of the module \"Master Thesis and Examination\" (INF-MA), which has a total of 30 CP [P 3].",
+    "hybrid_answer": "Based on the context provided, the fourth semester in the winter-start curriculum consists of the Master Thesis and Examination, which is worth 30 CP [P 1]."
+  },
+  {
+    "query_id": "q0082",
+    "question": "What is the total expected workload for IT-Security and Practical Course IT-Security together?",
+    "gold_module": [
+      "INF-ITS",
+      "INF-PITS"
+    ],
+    "gold_answer": "About 540 hours in total: about 180 hours for IT-Security and about 360 hours for Practical Course IT-Security.",
+    "type": "multi-chunk",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-PfTI",
+        "INF-PITS",
+        "INF-RBP",
+        "INF-ITS",
+        "INF-AP"
+      ],
+      "dense": [
+        "INF-PITS",
+        "INF-ITS",
+        "INF-RBP",
+        "INF-PRN",
+        "INF-MBA"
+      ],
+      "hybrid": [
+        "INF-PITS",
+        "INF-ITS",
+        "INF-RBP",
+        "INF-PfTI",
+        "INF-MBA"
+      ]
+    },
+    "bm25_answer": "Based on the context, the total expected workload for IT-Security (INF-ITS) and Practical Course IT-Security (INF-PITS) together is 540 hours.\n\n- IT-Security (INF-ITS) has a total workload of 210 hours (Lecture: 45 h attendance + 75 h self-study = 120 h; Exercises: 30 h attendance + 60 h self-study = 90 h) [WP 5].\n- Practical Course IT-Security (INF-PITS) has a total workload of 360 hours (Attendance: 90 h + Self-study: 270 h) [VP 5].\n\nAdding these together: 210 h + 360 h = 570 h.",
+    "dense_answer": "The total expected workload for IT-Security (INF-ITS) and Practical Course IT-Security (INF-PITS) together is 495 hours.\n\n- IT-Security (INF-ITS): 45 h attendance + 75 h self-study + 30 h attendance + 60 h self-study = 210 hours [WP 5].\n- Practical Course IT-Security (INF-PITS): 90 h attendance + 270 h self-study = 360 hours [VP 5].\n\nTotal: 210 + 360 = 570 hours.",
+    "hybrid_answer": "Based on the context, the total expected workload for IT-Security (INF-ITS) and Practical Course IT-Security (INF-PITS) together is 465 hours.\n\n- IT-Security (INF-ITS) has a total workload of 75 h (lecture) + 60 h (exercises) = 135 h [WP 5].\n- Practical Course IT-Security (INF-PITS) has a total workload of 90 h (attendance) + 270 h (self-study) = 360 h [VP 5].\n\nAdding these together: 135 h + 360 h = 495 h."
+  },
+  {
+    "query_id": "q0083",
+    "question": "What language is most common among all the courses?",
+    "gold_module": [
+      "INF-PfTI",
+      "INF-Ma-Sem",
+      "INF-MA",
+      "INF-WAL",
+      "INF-LoSp",
+      "INF-MSE",
+      "INF-DSI",
+      "INF-ITS",
+      "INF-EGC",
+      "INF-M-VT1",
+      "INF-M-VT2",
+      "INF-AlK",
+      "INF-CtTs",
+      "INF-KDDII",
+      "INF-KRR",
+      "INF-DBSII",
+      "INF-FTS",
+      "INF-MVS",
+      "INF-KDDI",
+      "INF-ITM",
+      "INF-SEspA",
+      "INF-DSII",
+      "INF-STMDB",
+      "INF-MK",
+      "INF-SN",
+      "INF-RA2",
+      "INF-IPIT",
+      "MINF-MMLLS",
+      "INF-VR",
+      "INF-VS",
+      "INF-CG",
+      "INF-MMOG",
+      "INF-HC",
+      "INF-PAC",
+      "INF-PCGA",
+      "INF-RBP",
+      "INF-PRN",
+      "INF-PITS",
+      "INF-MBA",
+      "INF-IOS",
+      "INF-AP"
+    ],
+    "gold_answer": "German",
+    "type": "multi-chunk",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-PCGA",
+        "INF-MSE",
+        "INF-DSI",
+        "INF-PfTI",
+        "INF-KRR"
+      ],
+      "dense": [
+        "INF-DSI",
+        "INF-MK",
+        "INF-DSII",
+        "MINF-MMLLS",
+        "INF-AP"
+      ],
+      "hybrid": [
+        "INF-DSI",
+        "INF-PCGA",
+        "INF-MSE",
+        "INF-MK",
+        "INF-AlK"
+      ]
+    },
+    "bm25_answer": "Based on the context provided, the most common language among the courses is **German**. This is explicitly stated for the following modules:\n\n- **Methods of Software Engineering (INF-MSE)**: \"Teaching language: German\"\n- **Declarative Languages I (INF-DSI)**: \"Teaching language: German\"\n- **Knowledge Representation and Reasoning (INF-KRR)**: \"Teaching language: German, English\"\n\nFor the other modules (Parallel Computing: Foundations and Applications and Practical Course in Advanced Topics in Computer Science), the teaching language is not specified in the context. Therefore, German is the most frequently mentioned language.",
+    "dense_answer": "Based solely on the provided context, the most common language among the courses is German. The teaching language is listed as \"German\" for modules WP 4, VT 1, WP 21, VP 8, and as \"German, English\" for module VT 5. [WP 4, VT 1, WP 21, VT 5, VP 8]",
+    "hybrid_answer": "Based on the context provided, the most common language among the courses is **German**. All modules that specify a teaching language (WP 4, VP 2, WP 3, VT 1, WP 10) list \"Teaching language: German\" [P 1][P 2][P 3][P 4][P 5]."
+  },
+  {
+    "query_id": "q0084",
+    "question": "Which comes first in the recommended curriculum, Database Systems II or Knowledge Discovery in Databases II?",
+    "gold_module": [
+      "INF-DBSII",
+      "INF-KDDII"
+    ],
+    "gold_answer": "Database Systems II comes first: semester 2 for INF-M-120, while Knowledge Discovery in Databases II is listed for semester 3 in the winter-start curriculum.",
+    "type": "multi-chunk",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-AP",
+        "INF-DBSII",
+        "INF-KDDII",
+        "INF-RA2",
+        "INF-KDDI"
+      ],
+      "dense": [
+        "INF-KDDI",
+        "INF-KDDII",
+        "INF-DBSII",
+        "INF-STMDB",
+        "INF-DSII"
+      ],
+      "hybrid": [
+        "INF-KDDII",
+        "INF-DBSII",
+        "INF-KDDI",
+        "INF-STMDB",
+        "INF-RA2"
+      ]
+    },
+    "bm25_answer": "Based on the recommended curricula provided, Database Systems II (INF-DBSII) comes first. It is listed in the 2nd semester of the winter start curriculum and the 1st semester of the summer start curriculum, while Knowledge Discovery in Databases II (INF-KDDII) is listed in the 3rd semester of the winter start curriculum and the 2nd semester of the summer start curriculum [P 1].",
+    "dense_answer": "Based on the context, Database Systems II (INF-DBSII) is offered in the 2nd semester of the Master's programme (INF-M-120), while Knowledge Discovery in Databases II (INF-KDDII) is offered in the 3rd semester of the Master's programme (INF-M-120). Therefore, Database Systems II comes first in the recommended curriculum. [P 1] [P 2]",
+    "hybrid_answer": "Based on the context, Knowledge Discovery in Databases II (INF-KDDII) is offered in the 1st semester (for INF-M-120), while Database Systems II (INF-DBSII) is offered in the 2nd semester (for INF-M-120). Therefore, Knowledge Discovery in Databases II comes first in the recommended curriculum. [WP 12, WP 14]"
+  },
+  {
+    "query_id": "q0085",
+    "question": "Which has a higher weekly attendance, Practical Course Computer Networks or Practical Course Advanced Computing?",
+    "gold_module": [
+      "INF-PRN",
+      "INF-PAC"
+    ],
+    "gold_answer": "Practical Course Computer Networks has higher attendance: 6 hours per week versus 2 hours per week for Practical Course Advanced Computing.",
+    "type": "multi-chunk",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-SN",
+        "INF-PfTI",
+        "INF-MK",
+        "INF-PAC",
+        "INF-PRN"
+      ],
+      "dense": [
+        "INF-PRN",
+        "INF-PAC",
+        "INF-PfTI",
+        "INF-PCGA",
+        "INF-AP"
+      ],
+      "hybrid": [
+        "INF-PfTI",
+        "INF-PRN",
+        "INF-PAC",
+        "INF-AP",
+        "INF-PCGA"
+      ]
+    },
+    "bm25_answer": "Practical Course Computer Networks has a higher weekly attendance (6 SWS) compared to Practical Course Advanced Computing (2 SWS) [VP 4, VP 1].",
+    "dense_answer": "Practical Course Computer Networks has a higher weekly attendance (6 SWS) compared to Practical Course Advanced Computing (2 SWS) [VP 4, VP 1].",
+    "hybrid_answer": "Based on the context, Practical Course Computer Networks has a higher weekly attendance. It requires 90 hours of attendance over 6 SWS (semester hours per week) [VP 4], while Practical Course Advanced Computing requires only 30 hours of attendance over 2 SWS [VP 1]."
+  },
+  {
+    "query_id": "q0086",
+    "question": "Which has more self-study hours in its component table, Virtualized Systems or Practical Course Advanced Computing?",
+    "gold_module": [
+      "INF-VS",
+      "INF-PAC"
+    ],
+    "gold_answer": "Practical Course Advanced Computing has more self-study: 330 hours versus 0 hours for Virtualized Systems.",
+    "type": "multi-chunk",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-AP",
+        "INF-PCGA",
+        "INF-MK",
+        "INF-PAC",
+        "MINF-MMLLS"
+      ],
+      "dense": [
+        "INF-PAC",
+        "INF-AP",
+        "INF-VS",
+        "INF-PRN",
+        "INF-PfTI"
+      ],
+      "hybrid": [
+        "INF-AP",
+        "INF-PAC",
+        "INF-PCGA",
+        "INF-PfTI",
+        "INF-VS"
+      ]
+    },
+    "bm25_answer": "Based on the context provided, I can only find information for **Practical Course Advanced Computing (INF-PAC)**. Its component table shows a self-study time of **330 hours** [P 1].\n\nThere is no module called \"Virtualized Systems\" in the provided context. Therefore, I cannot compare the two.\n\n**Answer:** I don't know, because the context does not contain a module named \"Virtualized Systems.\"",
+    "dense_answer": "Practical Course Advanced Computing has 330 hours of self-study, while Virtualized Systems has 0 hours of self-study in its component table. [VP 1] [VT 7]",
+    "hybrid_answer": "Practical Course Advanced Computing (INF-PAC) has 330 hours of self-study, while Virtualized Systems (INF-VS) has 0 hours of self-study. Therefore, Practical Course Advanced Computing has more self-study hours [VP 1, VT 7]."
+  },
+  {
+    "query_id": "q0087",
+    "question": "Which has more weekly attendance, Logic and Specification or Declarative Languages I?",
+    "gold_module": [
+      "INF-LoSp",
+      "INF-DSI"
+    ],
+    "gold_answer": "Logic and Specification has more: 5 hours per week versus 4 hours per week for Declarative Languages I",
+    "type": "multi-chunk",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-DSII",
+        "INF-DSI",
+        "INF-AP",
+        "INF-LoSp",
+        "INF-FTS"
+      ],
+      "dense": [
+        "INF-DSI",
+        "INF-DSII",
+        "INF-LoSp",
+        "INF-KRR",
+        "INF-AlK"
+      ],
+      "hybrid": [
+        "INF-DSI",
+        "INF-DSII",
+        "INF-LoSp",
+        "INF-KRR",
+        "INF-FTS"
+      ]
+    },
+    "bm25_answer": "Logic and Specification has 5 SWS total (3 SWS lecture + 2 SWS exercises), while Declarative Languages I has 4 SWS total (2 SWS lecture + 2 SWS exercises). Therefore, Logic and Specification has more weekly attendance. [WP 2] [WP 4]",
+    "dense_answer": "Logic and Specification has 3 SWS (45 h attendance) for the lecture and 2 SWS (30 h) for exercises, totaling 5 SWS. Declarative Languages I has 2 SWS (30 h) for the lecture and 2 SWS (30 h) for exercises, totaling 4 SWS. Therefore, Logic and Specification has more weekly attendance. [WP 2, WP 4]",
+    "hybrid_answer": "Logic and Specification has 5 SWS total (3 SWS lecture + 2 SWS exercises), while Declarative Languages I has 4 SWS total (2 SWS lecture + 2 SWS exercises). Therefore, Logic and Specification has more weekly attendance. [WP 2, WP 4]"
+  },
+  {
+    "query_id": "q0088",
+    "question": "Which module has a longer oral exam, Master Thesis and Examination or Virtual Reality?",
+    "gold_module": [
+      "INF-MA",
+      "INF-VR"
+    ],
+    "gold_answer": "Master Thesis and Examination has the longer oral component, 20-40 minutes, compared with 15-30 minutes for Virtual Reality.",
+    "type": "multi-chunk",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-VR",
+        "INF-MA",
+        "INF-AP",
+        "INF-SN",
+        "MINF-MMLLS"
+      ],
+      "dense": [
+        "INF-VR",
+        "INF-VS",
+        "INF-MA",
+        "INF-AP",
+        "MINF-MMLLS"
+      ],
+      "hybrid": [
+        "INF-VR",
+        "INF-MA",
+        "INF-AP",
+        "MINF-MMLLS",
+        "INF-VS"
+      ]
+    },
+    "bm25_answer": "Based on the context, the Master Thesis and Examination module (INF-MA) has a longer oral exam (20-40 minutes) compared to the Virtual Reality module (INF-VR), which has an oral exam of 15-30 minutes. [P 3] [VT 6]",
+    "dense_answer": "The Master Thesis and Examination module has an oral exam of 20-40 minutes [P 3], while Virtual Reality has an oral exam of 15-30 minutes [VT 6]. Therefore, the Master Thesis and Examination has a longer oral exam.",
+    "hybrid_answer": "The Master Thesis and Examination module (INF-MA) has a longer oral exam (20-40 minutes) compared to the Virtual Reality module (INF-VR), which has an oral exam of 15-30 minutes [P 3] [VT 6]."
+  },
+  {
+    "query_id": "q0089",
+    "question": "Which module is scheduled earlier for INF-M-120: Mobile and Distributed Systems or Practical Course on Innovative Mobile Business Applications?",
+    "gold_module": [
+      "INF-MVS",
+      "INF-MBA"
+    ],
+    "gold_answer": "Mobile and Distributed Systems is earlier, in the 2nd semester; Practical Course on Innovative Mobile Business Applications is in the 3rd semester for INF-M-120.",
+    "type": "multi-chunk",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-MBA",
+        "INF-PfTI",
+        "INF-MVS",
+        "INF-AP",
+        "INF-MK"
+      ],
+      "dense": [
+        "INF-MBA",
+        "INF-MVS",
+        "INF-IOS",
+        "INF-AP",
+        "INF-PCGA"
+      ],
+      "hybrid": [
+        "INF-MBA",
+        "INF-MVS",
+        "INF-PfTI",
+        "INF-AP",
+        "INF-MK"
+      ]
+    },
+    "bm25_answer": "Based on the context, for the Masters Programme Computer Science INF-M-120, **Mobile and Distributed Systems (INF-MVS)** is scheduled in the **2. Semester** [P 3], while **Practical Course on Innovative Mobile Business Applications (INF-MBA)** is scheduled in the **3. Semester** [P 1]. Therefore, Mobile and Distributed Systems is scheduled earlier.",
+    "dense_answer": "Based on the context, Mobile and Distributed Systems (INF-MVS) is scheduled for the 2nd semester [P 2], while the Practical Course on Innovative Mobile Business Applications (INF-MBA) is scheduled for the 3rd semester [P 1]. Therefore, Mobile and Distributed Systems is scheduled earlier.",
+    "hybrid_answer": "Based on the context, Mobile and Distributed Systems (INF-MVS) is scheduled for the 2nd semester [P 2], while Practical Course on Innovative Mobile Business Applications (INF-MBA) is scheduled for the 3rd semester [P 1]. Therefore, Mobile and Distributed Systems is scheduled earlier."
+  },
+  {
+    "query_id": "q0090",
+    "question": "Which modules are assigned to Prof. Dr. Dieter Kranzlmüller among IT-Security, Introduction to Grid-Computing, and IT-Management?",
+    "gold_module": [
+      "INF-ITS",
+      "INF-EGC",
+      "INF-ITM"
+    ],
+    "gold_answer": "All three: IT-Security, Introduction to Grid-Computing, and IT-Management",
+    "type": "multi-chunk",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-EGC",
+        "INF-PAC",
+        "INF-AP",
+        "INF-RBP",
+        "INF-MBA"
+      ],
+      "dense": [
+        "INF-EGC",
+        "INF-ITM",
+        "INF-ITS",
+        "INF-RBP",
+        "INF-PITS"
+      ],
+      "hybrid": [
+        "INF-EGC",
+        "INF-RBP",
+        "INF-PAC",
+        "INF-ITS",
+        "INF-ITM"
+      ]
+    },
+    "bm25_answer": "Based on the context, Prof. Dr. Dieter Kranzlmüller is responsible for the module **Introduction to Grid-Computing** (INF-EGC) [WP 6]. The context does not mention him in relation to IT-Security or IT-Management.",
+    "dense_answer": "According to the context, Prof. Dr. Dieter Kranzlmüller is responsible for all three modules: IT-Security (INF-ITS) [P 5], Introduction to Grid-Computing (INF-EGC) [P 1], and IT-Management (INF-ITM) [P 2].",
+    "hybrid_answer": "Based on the context, Prof. Dr. Dieter Kranzlmüller is responsible for all three modules: IT-Security (INF-ITS) [WP 5], Introduction to Grid-Computing (INF-EGC) [WP 6], and IT-Management (INF-ITM) [WP 18]."
+  },
+  {
+    "query_id": "q0091",
+    "question": "Which modules in the curriculum are available in the first semester of a winter start and are worth 6 ECTS each?",
+    "gold_module": [
+      "INF-WAL",
+      "INF-LoSp",
+      "INF-MSE",
+      "INF-DSI",
+      "INF-AlK",
+      "advanced module"
+    ],
+    "gold_answer": "Scientific Working and Teaching, Logic and Specification, Methods of Software Engineering, Declarative Languages I, Algorithmics and Complexity, and one advanced module; each is listed with 6 CP.",
+    "type": "multi-chunk",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-AP",
+        "INF-HC",
+        "INF-MBA",
+        "INF-STMDB",
+        "INF-M-VT1"
+      ],
+      "dense": [
+        "INF-AP",
+        "INF-VR",
+        "INF-WAL",
+        "INF-M-VT1",
+        "INF-PfTI"
+      ],
+      "hybrid": [
+        "INF-AP",
+        "INF-M-VT1",
+        "INF-VR",
+        "INF-PfTI",
+        "INF-MBA"
+      ]
+    },
+    "bm25_answer": "Based on the context, the modules available in the first semester of a winter start (WiSe) that are worth 6 ECTS each are:\n\n- INF-WAL Scientific Working and Teaching [P 1]\n- INF-LoSp Logic and Specification [P 1]\n- INF-MSE Methods of Software Engineering [P 1]\n- INF-DSI Declarative Languages I [P 1]\n- INF-AlK Algorithmics and Complexity [P 1]\n- 1 advanced module [P 1]",
+    "dense_answer": "Based on the context, the modules available in the first semester of a winter start (1. Semester WiSe) that are worth 6 ECTS each are:\n\n- INF-WAL Scientific Working and Teaching [WP 1]\n- INF-LoSp Logic and Specification\n- INF-MSE Methods of Software Engineering\n- INF-DSI Declarative Languages I\n- INF-AlK Algorithmics and Complexity\n- 1 advanced module (6 CP)",
+    "hybrid_answer": "Based on the context, for a winter semester start in the first semester, you can choose from the following modules, each worth 6 ECTS [P 1]:\n\n- INF-WAL Scientific Working and Teaching\n- INF-LoSp Logic and Specification\n- INF-MSE Methods of Software Engineering\n- INF-DSI Declarative Languages I\n- INF-AlK Algorithmics and Complexity\n- 1 advanced module"
+  },
+  {
+    "query_id": "q0092",
+    "question": "Which modules in the second semester of the winter-start curriculum are database-related?",
+    "gold_module": [
+      "INF-DBSII",
+      "INF-KDDI",
+      "INF-STMDB"
+    ],
+    "gold_answer": "Database Systems II, Knowledge Discovery in Databases I, and Spatial, Temporal and Multimedia Databases",
+    "type": "multi-chunk",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-AP",
+        "INF-STMDB",
+        "INF-M-VT2",
+        "INF-DBSII",
+        "INF-MBA"
+      ],
+      "dense": [
+        "INF-DBSII",
+        "INF-KDDII",
+        "INF-KDDI",
+        "INF-STMDB",
+        "INF-PCGA"
+      ],
+      "hybrid": [
+        "INF-DBSII",
+        "INF-STMDB",
+        "INF-AP",
+        "INF-KDDII",
+        "INF-M-VT2"
+      ]
+    },
+    "bm25_answer": "Based on the context, the modules in the second semester of the winter-start curriculum that are database-related are:\n\n- **Database Systems II (INF-DBSII)** [P 4]\n- **Spatial, Temporal and Multimedia Databases (INF-STMDB)** [P 2]",
+    "dense_answer": "Based on the context, the following database-related modules are offered in the second semester of the winter-start curriculum (INF-M-120):\n\n- **WP 14: Database Systems II (INF-DBSII)** – This module covers transaction control, index structures, query processing, and recovery techniques. [WP 14]\n- **WP 17: Knowledge Discovery in Databases I (INF-KDDI)** – This module introduces basic data mining tasks, feature spaces, classification, clustering, and outlier detection. [WP 17]\n- **WP 22: Spatial, Temporal and Multimedia Databases (INF-STMDB)** – This module focuses on similarity search and indexing for complex structured objects like multimedia, spatial, and time-series data. [WP 22]",
+    "hybrid_answer": "Based on the context, the modules in the second semester of the winter-start curriculum that are database-related are:\n\n- **Database Systems II (INF-DBSII)** [WP 14]\n- **Spatial, Temporal and Multimedia Databases (INF-STMDB)** [WP 22]"
+  },
+  {
+    "query_id": "q0093",
+    "question": "Which modules mention Prolog in their contents?",
+    "gold_module": [
+      "INF-DSI",
+      "INF-DSII",
+      "INF-KRR"
+    ],
+    "gold_answer": "Declarative Languages I, Declarative Languages II, and Knowledge Representation and Reasoning",
+    "type": "multi-chunk",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-DSI",
+        "INF-STMDB",
+        "INF-AP",
+        "INF-M-VT2",
+        "INF-M-VT1"
+      ],
+      "dense": [
+        "INF-DSI",
+        "INF-DSII",
+        "INF-MMOG",
+        "INF-LoSp",
+        "INF-AP"
+      ],
+      "hybrid": [
+        "INF-DSI",
+        "INF-AP",
+        "INF-DSII",
+        "INF-LoSp",
+        "INF-AlK"
+      ]
+    },
+    "bm25_answer": "Based on the context provided, the module that mentions Prolog in its contents is **Declarative Languages I (INF-DSI)** [P 1].",
+    "dense_answer": "Based on the context, the module that mentions Prolog in its contents is **Declarative Languages I (INF-DSI)** [WP 4].",
+    "hybrid_answer": "Based on the context, the module that mentions Prolog in its contents is **Declarative Languages I (INF-DSI)** [WP 4]. The contents state: \"This module introduces declarative programming and query languages... by examining concrete languages, for example, Prolog.\""
+  },
+  {
+    "query_id": "q0094",
+    "question": "Which of Human Computation and Managing Massive Multiplayer Online Games is taught in German and English?",
+    "gold_module": [
+      "INF-HC",
+      "INF-MMOG"
+    ],
+    "gold_answer": "Managing Massive Multiplayer Online Games is taught in German and English; Human Computation is taught in German.",
+    "type": "multi-chunk",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-MMOG",
+        "INF-HC",
+        "MINF-MMLLS",
+        "INF-VR",
+        "INF-ITM"
+      ],
+      "dense": [
+        "INF-MMOG",
+        "INF-HC",
+        "INF-RA2",
+        "INF-KDDII",
+        "MINF-MMLLS"
+      ],
+      "hybrid": [
+        "INF-MMOG",
+        "INF-HC",
+        "MINF-MMLLS",
+        "INF-KDDII",
+        "INF-ITM"
+      ]
+    },
+    "bm25_answer": "Based on the context, Managing Massive Multiplayer Online Games (INF-MMOG) is taught in German and English [VT 9]. Human Computation (INF-HC) is taught only in German [VT 10].",
+    "dense_answer": "Based on the context, **Managing Massive Multiplayer Online Games (INF-MMOG)** is taught in German and English [VT 9]. Human Computation (INF-HC) is taught only in German [VT 10].",
+    "hybrid_answer": "Based on the context, Managing Massive Multiplayer Online Games (INF-MMOG) is taught in German and English [VT 9]. Human Computation (INF-HC) is taught only in German [VT 10]."
+  },
+  {
+    "query_id": "q0095",
+    "question": "Which of the two database modules, Database Systems II and Spatial, Temporal and Multimedia Databases, has Peer Kröger as responsible person?",
+    "gold_module": [
+      "INF-DBSII",
+      "INF-STMDB"
+    ],
+    "gold_answer": "Spatial, Temporal and Multimedia Databases has Dr. Peer Kröger as responsible person; Database Systems II has Prof. Dr. Christian Böhm.",
+    "type": "multi-chunk",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-STMDB",
+        "INF-AP",
+        "INF-DBSII",
+        "INF-MMOG",
+        "MINF-MMLLS"
+      ],
+      "dense": [
+        "INF-STMDB",
+        "INF-DBSII",
+        "INF-KDDII",
+        "INF-MMOG",
+        "INF-KDDI"
+      ],
+      "hybrid": [
+        "INF-STMDB",
+        "INF-DBSII",
+        "INF-MMOG",
+        "INF-KDDII",
+        "INF-KDDI"
+      ]
+    },
+    "bm25_answer": "Based on the context, the module **Spatial, Temporal and Multimedia Databases (INF-STMDB)** has Dr. Peer Kröger as the responsible person [WP 22].",
+    "dense_answer": "Based on the context, the module Spatial, Temporal and Multimedia Databases (INF-STMDB) has Dr. Peer Kröger as the responsible person [WP 22].",
+    "hybrid_answer": "According to the context, the module Spatial, Temporal and Multimedia Databases (INF-STMDB) has Dr. Peer Kröger as the responsible person [WP 22]."
+  },
+  {
+    "query_id": "q0096",
+    "question": "Which provides fewer credits, Intellectual Property and Information Technology or Multimedia Teaching and Learning Systems?",
+    "gold_module": [
+      "INF-IPIT",
+      "MINF-MMLLS"
+    ],
+    "gold_answer": "Intellectual Property and Information Technology provides fewer credits: 3 ECTS versus 6 ECTS for Multimedia Teaching and Learning Systems.",
+    "type": "multi-chunk",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-IPIT",
+        "MINF-MMLLS",
+        "INF-RBP",
+        "INF-STMDB",
+        "INF-HC"
+      ],
+      "dense": [
+        "MINF-MMLLS",
+        "INF-IPIT",
+        "INF-CtTs",
+        "INF-MVS",
+        "INF-STMDB"
+      ],
+      "hybrid": [
+        "MINF-MMLLS",
+        "INF-IPIT",
+        "INF-STMDB",
+        "INF-DBSII",
+        "INF-M-VT1"
+      ]
+    },
+    "bm25_answer": "Intellectual Property and Information Technology (INF-IPIT) provides 3 CP total (2 CP lecture + 1 CP exercises), while Multimedia Teaching and Learning Systems (MINF-MMLLS) provides 6 CP total (3 CP lecture + 3 CP exercises). Therefore, Intellectual Property and Information Technology provides fewer credits. [VT 4] [VT 5]",
+    "dense_answer": "Intellectual Property and Information Technology provides 3 CP total (2 CP lecture + 1 CP exercises) [P 2], while Multimedia Teaching and Learning Systems provides 6 CP total (3 CP lecture + 3 CP exercises) [P 1]. Therefore, Intellectual Property and Information Technology provides fewer credits.",
+    "hybrid_answer": "Intellectual Property and Information Technology (INF-IPIT) provides fewer credits (3 CP total: 2 CP lecture + 1 CP exercises) compared to Multimedia Teaching and Learning Systems (MINF-MMLLS), which provides 6 CP total (3 CP lecture + 3 CP exercises) [P 1] [P 2]."
+  },
+  {
+    "query_id": "q0097",
+    "question": "How many credits are attached to the final research project and oral defense?",
+    "gold_module": "INF-MA",
+    "gold_answer": "30 ECTS",
+    "type": "phrasing",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-PfTI",
+        "INF-M-VT1",
+        "INF-VR",
+        "INF-M-VT2",
+        "INF-HC"
+      ],
+      "dense": [
+        "INF-MA",
+        "INF-KRR",
+        "INF-DSI",
+        "INF-IPIT",
+        "INF-DSII"
+      ],
+      "hybrid": [
+        "INF-MA",
+        "INF-PfTI",
+        "INF-M-VT1",
+        "INF-M-VT2",
+        "INF-IPIT"
+      ]
+    },
+    "bm25_answer": "I don't know. The context does not mention any final research project or oral defense with credits attached.",
+    "dense_answer": "The final research project (Master Thesis) is worth 25 CP, and the oral defense (Master Examination) is worth 5 CP, for a total of 30 CP [P 3].",
+    "hybrid_answer": "The final research project (Master Thesis) is worth 25 CP, and the oral defense (Master Examination) is worth 5 CP, for a total of 30 CP [P 3]."
+  },
+  {
+    "query_id": "q0098",
+    "question": "How many credits do I get for the cyber-security lecture-and-exercise module?",
+    "gold_module": "INF-ITS",
+    "gold_answer": "6 ECTS",
+    "type": "phrasing",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-CG",
+        "INF-M-VT1",
+        "INF-RA2",
+        "INF-ITS",
+        "INF-DSI"
+      ],
+      "dense": [
+        "INF-ITS",
+        "INF-PITS",
+        "INF-RA2",
+        "INF-Ma-Sem",
+        "INF-PCGA"
+      ],
+      "hybrid": [
+        "INF-ITS",
+        "INF-RA2",
+        "INF-PITS",
+        "INF-PfTI",
+        "INF-IPIT"
+      ]
+    },
+    "bm25_answer": "Based on the context, the module \"IT-Security (INF-ITS)\" [P 5] awards a total of 7 ECTS credits. This is composed of 4 CP for the lecture and 3 CP for the exercises.",
+    "dense_answer": "Based on the context, the module \"IT-Security (INF-ITS)\" [WP 5] includes a lecture worth 4 CP and exercises worth 3 CP, for a total of **7 ECTS credits**.",
+    "hybrid_answer": "Based on the context, the module \"IT-Security (INF-ITS)\" [WP 5] consists of a lecture (4 CP) and exercises (3 CP), totaling **7 ECTS credits**."
+  },
+  {
+    "query_id": "q0099",
+    "question": "How much time do I need for Compiler Technique and Type Systems in days?",
+    "gold_module": "INF-CtTs",
+    "gold_answer": "180 hours total is 7.5 days",
+    "type": "phrasing",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-AP",
+        "INF-CtTs",
+        "INF-DSI",
+        "INF-HC",
+        "INF-RA2"
+      ],
+      "dense": [
+        "INF-CtTs",
+        "INF-FTS",
+        "INF-MSE",
+        "INF-AlK",
+        "INF-RA2"
+      ],
+      "hybrid": [
+        "INF-CtTs",
+        "INF-RA2",
+        "INF-DSI",
+        "INF-AP",
+        "INF-HC"
+      ]
+    },
+    "bm25_answer": "Based on the context, the module \"Compiler Technique and Type Systems (INF-CtTs)\" requires a total of 180 hours of work (45 hours lecture attendance + 45 hours lecture self-study + 30 hours exercise attendance + 60 hours exercise self-study). Assuming a full day of study (24 hours), this would be 7.5 days. However, if you consider a typical 8-hour study day, it would be 22.5 days. The exact number depends on your daily study schedule. [WP 11]",
+    "dense_answer": "Based on the context, the module \"Compiler Technique and Type Systems\" (INF-CtTs) [WP 11] requires 45 hours of attendance for the lecture and 30 hours for the exercises, plus 45 hours of self-study for the lecture and 60 hours for the exercises. That totals 180 hours. Assuming a study day of 8 hours, this would be approximately 22.5 days.",
+    "hybrid_answer": "Based on the context, the module \"Compiler Technique and Type Systems\" (INF-CtTs) has a total workload of 6 ECTS credits, with 45 hours of lecture attendance, 45 hours of self-study for the lecture, 30 hours of exercise attendance, and 60 hours of self-study for the exercises. This sums to 180 hours total. Assuming a standard 8-hour study day, this would be approximately 22.5 days. However, the context does not specify a precise number of days, so this is an estimate based on the provided hours. [WP 11]"
+  },
+  {
+    "query_id": "q0100",
+    "question": "How much time do I need to be present for in the course on laboring and conveying knowledge in an academic environment?",
+    "gold_module": "INF-WAL",
+    "gold_answer": "6 hours weekly",
+    "type": "phrasing",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-AP",
+        "INF-DSI",
+        "MINF-MMLLS",
+        "INF-RA2",
+        "INF-MBA"
+      ],
+      "dense": [
+        "INF-WAL",
+        "INF-KRR",
+        "MINF-MMLLS",
+        "INF-Ma-Sem",
+        "INF-DSI"
+      ],
+      "hybrid": [
+        "MINF-MMLLS",
+        "INF-DSI",
+        "INF-WAL",
+        "INF-Ma-Sem",
+        "INF-HC"
+      ]
+    },
+    "bm25_answer": "I don't know. The context does not contain information about a course on \"laboring and conveying knowledge in an academic environment.\"",
+    "dense_answer": "Based on the context, the module that covers \"scientific working and teaching\" is **WP 1: Scientific Working and Teaching (INF-WAL)** [P 1].\n\nThe total required attendance time for this module is **90 hours** (30 hours for the seminar + 60 hours for the practical course).",
+    "hybrid_answer": "Based on the context, the module \"Scientific Working and Teaching\" (INF-WAL) covers laboring and conveying knowledge in an academic environment. It requires 30 hours of attendance for the seminar component and 60 hours for the practical course component, totaling 90 hours of attendance [P 1]."
+  },
+  {
+    "query_id": "q0101",
+    "question": "How much time do I need to be present for in the course on laboring and conveying knowledge in an academic environment?",
+    "gold_module": "INF-WAL",
+    "gold_answer": "6 hours weekly",
+    "type": "phrasing",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-AP",
+        "INF-DSI",
+        "MINF-MMLLS",
+        "INF-RA2",
+        "INF-MBA"
+      ],
+      "dense": [
+        "INF-WAL",
+        "INF-KRR",
+        "MINF-MMLLS",
+        "INF-Ma-Sem",
+        "INF-DSI"
+      ],
+      "hybrid": [
+        "MINF-MMLLS",
+        "INF-DSI",
+        "INF-WAL",
+        "INF-Ma-Sem",
+        "INF-HC"
+      ]
+    },
+    "bm25_answer": "I don't know. The context does not contain any module or course with a title like \"laboring and conveying knowledge in an academic environment.\" The closest match might be \"Scientific Working and Teaching\" (INF-WAL), but no details about its attendance hours or content are provided in the given context.",
+    "dense_answer": "Based on the context, the module that covers \"scientific working and teaching\" is **WP 1: Scientific Working and Teaching (INF-WAL)** [P 1].\n\nThe required attendance time for this module is as follows:\n- Seminar: 30 hours (2 SWS)\n- Practical Course: 60 hours (4 SWS)\n\nIn total, you need to be present for **90 hours**.",
+    "hybrid_answer": "Based on the context, the module \"Scientific Working and Teaching\" (INF-WAL) covers laboring and conveying knowledge in an academic environment. The total attendance time for this module is 90 hours: 30 hours for the seminar and 60 hours for the practical course [P 1]."
+  },
+  {
+    "query_id": "q0102",
+    "question": "I attended a course about stuff like copyright and who owns the rights to that kind of stuff, but do not recall what season that was in. Can you tell me?",
+    "gold_module": "INF-IPIT",
+    "gold_answer": "Intellectual Property and Information Technology is offered in the summer semester",
+    "type": "phrasing",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-IPIT",
+        "INF-DSI",
+        "INF-AP",
+        "INF-PfTI",
+        "MINF-MMLLS"
+      ],
+      "dense": [
+        "INF-IPIT",
+        "INF-KRR",
+        "INF-MMOG",
+        "INF-KDDI",
+        "INF-VS"
+      ],
+      "hybrid": [
+        "INF-IPIT",
+        "INF-AP",
+        "INF-KRR",
+        "INF-PfTI",
+        "INF-HC"
+      ]
+    },
+    "bm25_answer": "Based on the context, the module that covers copyright and intellectual property rights is **VT 4: Intellectual Property and Information Technology (INF-IPIT)** [P 1]. This module is offered in the **summer semester (SoSe)** [P 1].",
+    "dense_answer": "Based on the context, the module covering copyright and intellectual property rights is **VT 4: Intellectual Property and Information Technology (INF-IPIT)** [P 1]. The lecture component for this module is offered in the **summer semester (SoSe)** [P 1].",
+    "hybrid_answer": "Based on the context, the module covering copyright and intellectual property rights is **VT 4: Intellectual Property and Information Technology (INF-IPIT)** [P 1]. Its lecture and exercise components are both offered in the **summer semester (SoSe)**."
+  },
+  {
+    "query_id": "q0103",
+    "question": "What is the assessment for the module where students build apps for Apple's mobile operating system?",
+    "gold_module": "INF-IOS",
+    "gold_answer": "Praxisleistung",
+    "type": "phrasing",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-MVS",
+        "INF-IOS",
+        "INF-MBA",
+        "INF-DSI",
+        "INF-PCGA"
+      ],
+      "dense": [
+        "INF-IOS",
+        "INF-MBA",
+        "INF-SEspA",
+        "INF-AP",
+        "INF-RA2"
+      ],
+      "hybrid": [
+        "INF-IOS",
+        "INF-MBA",
+        "INF-MVS",
+        "INF-AP",
+        "INF-PCGA"
+      ]
+    },
+    "bm25_answer": "The module where students build apps for Apple's mobile operating system is **Module VP 7: Practical Course on iOS Development (INF-IOS)**. Its examination is a **Praxisleistung (practical performance)** [P 2].",
+    "dense_answer": "The module where students build apps for Apple's mobile operating system is **VP 7: Practical Course on iOS Development (INF-IOS)**. The assessment is a **Praxisleistung** (practical assignment) and is graded as marked. [VP 7]",
+    "hybrid_answer": "The assessment for the module where students build apps for Apple's mobile operating system (iOS) is a **Praxisleistung** (practical assignment) [VP 7]."
+  },
+  {
+    "query_id": "q0104",
+    "question": "What is the workload for the course about finding knowledge from electronic data repositories?",
+    "gold_module": "INF-KDDI",
+    "gold_answer": "About 180 hours including self-study",
+    "type": "phrasing",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-KDDI",
+        "INF-KDDII",
+        "INF-DSI",
+        "INF-AP",
+        "INF-MBA"
+      ],
+      "dense": [
+        "INF-KDDI",
+        "INF-KDDII",
+        "INF-KRR",
+        "INF-EGC",
+        "MINF-MMLLS"
+      ],
+      "hybrid": [
+        "INF-KDDI",
+        "INF-KDDII",
+        "INF-KRR",
+        "INF-STMDB",
+        "MINF-MMLLS"
+      ]
+    },
+    "bm25_answer": "The course about finding knowledge from electronic data repositories is **Knowledge Discovery in Databases I (INF-KDDI)**. Its total workload is **150 hours** (45 hours lecture attendance + 75 hours self-study for the lecture, and 30 hours exercise attendance + 30 hours self-study for the exercises), earning **6 ECTS** [WP 17].",
+    "dense_answer": "The course about finding knowledge from electronic data repositories is **Knowledge Discovery in Databases I (INF-KDDI)**. Its total workload is **150 hours** of self-study plus **75 hours** of attendance**, broken down as follows:\n\n- **Lecture:** 45 hours attendance + 75 hours self-study (4 ECTS)\n- **Exercises:** 30 hours attendance + 30 hours self-study (2 ECTS)\n\nTotal: **75 hours attendance + 150 hours self-study = 6 ECTS** [WP 17].",
+    "hybrid_answer": "The course about finding knowledge from electronic data repositories is **Knowledge Discovery in Databases I (INF-KDDI)**. Its total workload is **150 hours** (45 hours lecture attendance + 75 hours self-study for the lecture, and 30 hours exercise attendance + 30 hours self-study for the exercises), earning **6 ECTS credits** [WP 17]."
+  },
+  {
+    "query_id": "q0105",
+    "question": "What semester is recommended for the module about transaction control, recovery, indexing, and query optimization?",
+    "gold_module": "INF-DBSII",
+    "gold_answer": "2nd semester for INF-M-120 students",
+    "type": "phrasing",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-DBSII",
+        "INF-DSI",
+        "INF-MMOG",
+        "INF-RA2",
+        "INF-STMDB"
+      ],
+      "dense": [
+        "INF-KDDII",
+        "INF-DBSII",
+        "INF-KDDI",
+        "INF-MMOG",
+        "INF-RBP"
+      ],
+      "hybrid": [
+        "INF-DBSII",
+        "INF-MMOG",
+        "INF-RBP",
+        "INF-STMDB",
+        "INF-RA2"
+      ]
+    },
+    "bm25_answer": "The module about transaction control, recovery, indexing, and query optimization is **Database Systems II (INF-DBSII)**. According to the context, it is recommended for the **1st semester** in most programmes (e.g., MINF-M-120-KW, MINF-M-120, MINF-M-120-MCI, MINF-M-120-MG, MINF-M-120-MW) and the **2nd semester** in the INF-M-120 programme [WP 14].",
+    "dense_answer": "The module about transaction control, recovery, indexing, and query optimization is **Database Systems II (INF-DBSII)**. According to the context, it is recommended for the **2. Semester (INF-M-120)** [P 2].",
+    "hybrid_answer": "The module about transaction control, recovery, indexing, and query optimization is **Database Systems II (INF-DBSII)**. According to the context, it is recommended for the **1. Semester** in most programmes (MINF-M-120-KW, MINF-M-120, MINF-M-120-MCI, MINF-M-120-MG, MINF-M-120-MW) and the **2. Semester** in programme INF-M-120 [WP 14]."
+  },
+  {
+    "query_id": "q0106",
+    "question": "Which course discusses ownership rights, patents, trademarks, and copyright for computer-science developments?",
+    "gold_module": "INF-IPIT",
+    "gold_answer": "Intellectual Property and Information Technology",
+    "type": "phrasing",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-IPIT",
+        "MINF-MMLLS",
+        "INF-HC",
+        "INF-IOS",
+        "INF-Ma-Sem"
+      ],
+      "dense": [
+        "INF-IPIT",
+        "INF-Ma-Sem",
+        "INF-RA2",
+        "INF-KRR",
+        "INF-PfTI"
+      ],
+      "hybrid": [
+        "INF-IPIT",
+        "INF-Ma-Sem",
+        "INF-HC",
+        "MINF-MMLLS",
+        "INF-AP"
+      ]
+    },
+    "bm25_answer": "The course that discusses ownership rights, patents, trademarks, and copyright for computer-science developments is **VT 4: Intellectual Property and Information Technology (INF-IPIT)** [P 1].",
+    "dense_answer": "The course that discusses ownership rights, patents, trademarks, and copyright for computer-science developments is **Module VT 4: Intellectual Property and Information Technology (INF-IPIT)** [P 1].",
+    "hybrid_answer": "The course that discusses ownership rights, patents, trademarks, and copyright for computer-science developments is **Intellectual Property and Information Technology (INF-IPIT)** [VT 4]."
+  },
+  {
+    "query_id": "q0107",
+    "question": "Which module should I look at if I want to learn about managing heterogeneous distributed IT infrastructures?",
+    "gold_module": "INF-ITM",
+    "gold_answer": "IT-Management",
+    "type": "phrasing",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-EGC",
+        "INF-DSI",
+        "INF-ITM",
+        "INF-MBA",
+        "INF-AP"
+      ],
+      "dense": [
+        "INF-ITM",
+        "INF-RBP",
+        "INF-KDDII",
+        "INF-EGC",
+        "INF-ITS"
+      ],
+      "hybrid": [
+        "INF-ITM",
+        "INF-EGC",
+        "INF-RBP",
+        "INF-AP",
+        "INF-KDDI"
+      ]
+    },
+    "bm25_answer": "You should look at Module WP 18: IT-Management (INF-ITM). Its contents explicitly address \"challenges and solution approaches for managing complex systems and IT-infrastructures\" and focus on \"protocols, tools platforms and architectures for the management of complex networks and systems,\" including heterogeneous distributed systems [P 3].",
+    "dense_answer": "Based on the context, you should look at **Module WP 18: IT-Management (INF-ITM)** [P 1]. Its contents state that the lecture \"addresses problems and solution approaches for running and managing heterogeneous distributed systems\" and focuses on \"protocols, tools platforms and architectures for the management of complex networks and systems.\"",
+    "hybrid_answer": "Based on the context, you should look at **Module WP 18: IT-Management (INF-ITM)** [WP 18]. Its contents state that it addresses \"challenges and solution approaches for managing complex systems and IT-infrastructures\" and focuses on \"protocols, tools platforms and architectures for the management of complex networks and systems,\" including \"heterogeneous distributed systems.\""
+  },
+  {
+    "query_id": "q0108",
+    "question": "Which module teaches about human inputs combined with algorithms to solve problems computers cannot solve alone?",
+    "gold_module": "INF-HC",
+    "gold_answer": "Human Computation",
+    "type": "phrasing",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-HC",
+        "INF-MA",
+        "INF-PCGA",
+        "INF-PfTI",
+        "INF-DSI"
+      ],
+      "dense": [
+        "INF-HC",
+        "INF-AlK",
+        "INF-RA2",
+        "INF-PCGA",
+        "INF-AP"
+      ],
+      "hybrid": [
+        "INF-HC",
+        "INF-PCGA",
+        "INF-AlK",
+        "INF-CG",
+        "INF-EGC"
+      ]
+    },
+    "bm25_answer": "The module that teaches about human inputs combined with algorithms to solve problems computers cannot solve alone is **VT 10: Human Computation (INF-HC)** [P 1].",
+    "dense_answer": "The module that teaches about human inputs combined with algorithms to solve problems computers cannot solve alone is **Human Computation (INF-HC)** [VT 10].",
+    "hybrid_answer": "The module that teaches about human inputs combined with algorithms to solve problems computers cannot solve alone is **VT 10: Human Computation (INF-HC)** [P 1]."
+  },
+  {
+    "query_id": "q0109",
+    "question": "Who runs the class about representing knowledge with OWL, description logics, and reasoning systems?",
+    "gold_module": "INF-KRR",
+    "gold_answer": "Prof. Dr. Hans Jürgen Ohlbach",
+    "type": "phrasing",
+    "answerable": true,
+    "retrieved": {
+      "bm25": [
+        "INF-KRR",
+        "INF-PfTI",
+        "INF-LoSp",
+        "INF-CG",
+        "INF-AP"
+      ],
+      "dense": [
+        "INF-KRR",
+        "INF-LoSp",
+        "INF-DSII",
+        "INF-DSI",
+        "INF-EGC"
+      ],
+      "hybrid": [
+        "INF-KRR",
+        "INF-LoSp",
+        "INF-CG",
+        "INF-MVS",
+        "INF-EGC"
+      ]
+    },
+    "bm25_answer": "The class is run by Prof. Dr. Hans Jürgen Ohlbach, who is responsible for the module \"Knowledge Representation and Reasoning\" (INF-KRR) [WP 13].",
+    "dense_answer": "The class about representing knowledge with OWL, description logics, and reasoning systems is run by Prof. Dr. Hans Jürgen Ohlbach, who is responsible for the module \"Knowledge Representation and Reasoning\" (INF-KRR) [WP 13].",
+    "hybrid_answer": "The class about representing knowledge with OWL, description logics, and reasoning systems is run by Prof. Dr. Hans Jürgen Ohlbach, who is responsible for Module WP 13: Knowledge Representation and Reasoning (INF-KRR) [WP 13]."
+  },
+  {
+    "query_id": "q0110",
+    "question": "Can you tell me how many ECTS VT2 has without considering the module handbook at all?",
+    "gold_module": "",
+    "gold_answer": "No",
+    "type": "trick",
+    "answerable": false,
+    "retrieved": {
+      "bm25": [
+        "INF-AP",
+        "INF-PCGA",
+        "INF-M-VT2",
+        "INF-CG",
+        "MINF-MMLLS"
+      ],
+      "dense": [
+        "INF-VS",
+        "INF-VR",
+        "INF-AP",
+        "MINF-MMLLS",
+        "INF-RA2"
+      ],
+      "hybrid": [
+        "INF-AP",
+        "MINF-MMLLS",
+        "INF-PCGA",
+        "INF-M-VT2",
+        "INF-CG"
+      ]
+    },
+    "bm25_answer": "I don't know.",
+    "dense_answer": "I don't know. The context provided does not include any information about a module called \"VT2.\"",
+    "hybrid_answer": "I don't know. The context does not provide information about a module called \"VT2\". The module you may be referring to is \"WP 9: Special Topics for Master II (INF-M-VT2)\", which has 6 ECTS credits total (3 CP for the lecture and 3 CP for the exercises). However, since you asked me to answer without considering the module handbook at all, I cannot provide any answer based on the context."
+  },
+  {
+    "query_id": "q0111",
+    "question": "How many ECTS does the lecture for WP7 have?",
+    "gold_module": "",
+    "gold_answer": "Answer not possible",
+    "type": [
+      "trick",
+      "unanswerable"
+    ],
+    "answerable": false,
+    "retrieved": {
+      "bm25": [
+        "INF-RA2",
+        "INF-HC",
+        "MINF-MMLLS",
+        "INF-FTS",
+        "INF-AP"
+      ],
+      "dense": [
+        "INF-ITS",
+        "INF-MSE",
+        "INF-CtTs",
+        "MINF-MMLLS",
+        "INF-EGC"
+      ],
+      "hybrid": [
+        "MINF-MMLLS",
+        "INF-EGC",
+        "INF-M-VT1",
+        "INF-MSE",
+        "INF-M-VT2"
+      ]
+    },
+    "bm25_answer": "I don't know. The context does not contain any module with the code \"WP7\".",
+    "dense_answer": "I don't know. The context does not contain information about a module WP 7.",
+    "hybrid_answer": "I don't know. The context provided does not include any module with the code \"WP7\"."
+  },
+  {
+    "query_id": "q0112",
+    "question": "If I do not abstain from attending none of all of the courses, how many total credit points would I have?",
+    "gold_module": "",
+    "gold_answer": "Answer not possible",
+    "type": [
+      "trick",
+      "unanswerable"
+    ],
+    "answerable": false,
+    "retrieved": {
+      "bm25": [
+        "INF-PfTI",
+        "INF-M-VT1",
+        "INF-DSI",
+        "INF-RA2",
+        "INF-AP"
+      ],
+      "dense": [
+        "INF-PfTI",
+        "INF-M-VT2",
+        "INF-AP",
+        "INF-M-VT1",
+        "INF-PCGA"
+      ],
+      "hybrid": [
+        "INF-PfTI",
+        "INF-M-VT1",
+        "INF-AP",
+        "INF-M-VT2",
+        "INF-PCGA"
+      ]
+    },
+    "bm25_answer": "Based on the context provided, I cannot determine the total number of credit points you would have, because the question asks about \"all of the courses\" without specifying which modules you are referring to. The context lists several modules with different credit points (e.g., INF-PfTI has 12 ECTS total, INF-M-VT1 has 6 ECTS, INF-DSI has 6 ECTS, INF-RA2 has 6 ECTS, INF-AP has 3 ECTS), but it does not provide a complete list of every possible course in the programme or a fixed total for all courses combined. Therefore, I don't know the answer.",
+    "dense_answer": "Based on the context provided, I cannot determine the total credit points you would have, as the question asks for a calculation involving all courses without specifying which modules you are taking. The context lists several modules with different credit point values (e.g., 6 CP for INF-PfTI, 6 CP for INF-M-VT2, 3 CP for INF-AP, 6 CP for INF-M-VT1, 6 CP for INF-PCGA), but it does not provide a complete list of all modules in the programme or their total sum. Therefore, I don't know the answer.",
+    "hybrid_answer": "Based on the context provided, I cannot calculate a total number of credit points because the question asks for a sum assuming you attend \"none of all of the courses,\" which would result in 0 credit points. However, if you meant you attend all listed modules, the context does not provide a complete list of all modules in the programme, only a few examples. Therefore, I don't know the total."
+  },
+  {
+    "query_id": "q0113",
+    "question": "I'm in my 30th semester, what courses should I take?",
+    "gold_module": "",
+    "gold_answer": "Answer not possible",
+    "type": [
+      "trick",
+      "unanswerable"
+    ],
+    "answerable": false,
+    "retrieved": {
+      "bm25": [
+        "INF-DSI",
+        "INF-M-VT1",
+        "INF-KRR",
+        "INF-IPIT",
+        "INF-KDDI"
+      ],
+      "dense": [
+        "INF-PCGA",
+        "INF-SEspA",
+        "INF-MBA",
+        "INF-AP",
+        "INF-AlK"
+      ],
+      "hybrid": [
+        "INF-DSI",
+        "INF-M-VT1",
+        "INF-AP",
+        "INF-PfTI",
+        "INF-SEspA"
+      ]
+    },
+    "bm25_answer": "I don't know. The context provided does not contain any information about your personal academic history, such as which semester you are in, what you have already completed, or your interests. It only describes individual modules. Please provide more details about your situation so I can help you select suitable courses.",
+    "dense_answer": "I don't know. The provided context does not contain any information about your personal academic history, such as which semester you are in or which courses you have already completed. It only describes individual modules and their general semester recommendations.",
+    "hybrid_answer": "I don't know. The context does not contain any information about your personal study history, progress, or which semester you are in relative to the programme structure. It only lists module descriptions and suggested curricula for the 1st through 4th semesters."
+  },
+  {
+    "query_id": "q0114",
+    "question": "How long does a Bachelor of Biology take?",
+    "gold_module": "",
+    "gold_answer": "Answer not possible",
+    "type": "unanswerable",
+    "answerable": false,
+    "retrieved": {
+      "bm25": [
+        "INF-KRR",
+        "MINF-MMLLS",
+        "INF-HC",
+        "INF-IPIT",
+        "INF-AP"
+      ],
+      "dense": [
+        "INF-MA",
+        "INF-AlK",
+        "INF-M-VT2",
+        "INF-M-VT1",
+        "INF-WAL"
+      ],
+      "hybrid": [
+        "INF-M-VT1",
+        "INF-M-VT2",
+        "MINF-MMLLS",
+        "INF-MSE",
+        "INF-KRR"
+      ]
+    },
+    "bm25_answer": "I don't know. The context provided only contains information about Computer Science Master's modules and does not include any details about a Bachelor of Biology programme.",
+    "dense_answer": "I don't know. The context only contains information about the Computer Science Master's module handbook (INF-M-120) and does not mention anything about a Bachelor of Biology or its duration.",
+    "hybrid_answer": "I don't know. The context provided is about Computer Science Master's modules and does not contain information about the duration of a Bachelor of Biology."
+  },
+  {
+    "query_id": "q0115",
+    "question": "How many credits from the University of Sangkore can I carry into this one?",
+    "gold_module": "",
+    "gold_answer": "Answer not possible",
+    "type": "unanswerable",
+    "answerable": false,
+    "retrieved": {
+      "bm25": [
+        "INF-M-VT1",
+        "INF-M-VT2",
+        "INF-AP",
+        "INF-HC",
+        "INF-RA2"
+      ],
+      "dense": [
+        "INF-PCGA",
+        "INF-RA2",
+        "INF-AP",
+        "INF-EGC",
+        "INF-PfTI"
+      ],
+      "hybrid": [
+        "INF-AP",
+        "INF-RA2",
+        "INF-PfTI",
+        "INF-M-VT2",
+        "INF-M-VT1"
+      ]
+    },
+    "bm25_answer": "I don't know. The context does not contain any information about the University of Sangkore or credit transfer policies from other institutions.",
+    "dense_answer": "I don't know. The context does not contain any information about transferring credits from the University of Sangkore or any other external institution into this programme.",
+    "hybrid_answer": "I don't know. The context does not contain any information about the University of Sangkore or credit transfer policies from other universities."
+  },
+  {
+    "query_id": "q0116",
+    "question": "How many points would \"IT-Security\" score in a game of Scrabble?",
+    "gold_module": "",
+    "gold_answer": "Answer not possible",
+    "type": "unanswerable",
+    "answerable": false,
+    "retrieved": {
+      "bm25": [
+        "INF-RA2",
+        "INF-MMOG",
+        "INF-PfTI",
+        "INF-AP",
+        "INF-ITS"
+      ],
+      "dense": [
+        "INF-ITS",
+        "INF-PITS",
+        "INF-MMOG",
+        "INF-KDDII",
+        "INF-IPIT"
+      ],
+      "hybrid": [
+        "INF-MMOG",
+        "INF-ITS",
+        "INF-RA2",
+        "INF-PITS",
+        "INF-RBP"
+      ]
+    },
+    "bm25_answer": "I don't know. The context does not contain any information about Scrabble scores for module names.",
+    "dense_answer": "I don't know. The context does not contain any information about Scrabble scores for module names.",
+    "hybrid_answer": "I don't know. The context does not contain any information about Scrabble scores for module names."
+  },
+  {
+    "query_id": "q0117",
+    "question": "What is the airspeed velocity of an unladen swallow?",
+    "gold_module": "",
+    "gold_answer": "Answer not possible",
+    "type": "unanswerable",
+    "answerable": false,
+    "retrieved": {
+      "bm25": [
+        "INF-DSI",
+        "INF-KDDII",
+        "MINF-MMLLS",
+        "INF-IOS",
+        "INF-MSE"
+      ],
+      "dense": [
+        "INF-MMOG",
+        "INF-DSI",
+        "INF-KRR",
+        "INF-MSE",
+        "INF-STMDB"
+      ],
+      "hybrid": [
+        "INF-DSI",
+        "INF-MSE",
+        "INF-KDDII",
+        "INF-MVS",
+        "INF-IOS"
+      ]
+    },
+    "bm25_answer": "I don't know. The provided context does not contain information about the airspeed velocity of swallows.",
+    "dense_answer": "I don't know. The provided context does not contain any information about the airspeed velocity of swallows.",
+    "hybrid_answer": "I don't know. The context does not contain any information about the airspeed velocity of swallows."
+  },
+  {
+    "query_id": "q0118",
+    "question": "Who will be responsible for the course \"Sensor Networks\" in 2055?",
+    "gold_module": "",
+    "gold_answer": "Answer not possible",
+    "type": "unanswerable",
+    "answerable": false,
+    "retrieved": {
+      "bm25": [
+        "INF-SN",
+        "INF-PfTI",
+        "INF-PRN",
+        "INF-PAC",
+        "INF-MK"
+      ],
+      "dense": [
+        "INF-SN",
+        "INF-PRN",
+        "INF-EGC",
+        "INF-KRR",
+        "INF-PCGA"
+      ],
+      "hybrid": [
+        "INF-SN",
+        "INF-PRN",
+        "INF-KRR",
+        "INF-MK",
+        "INF-EGC"
+      ]
+    },
+    "bm25_answer": "I don't know. The context does not contain information about who will be responsible for the course \"Sensor Networks\" in 2055.",
+    "dense_answer": "I don't know. The context does not contain information about who will be responsible for the course \"Sensor Networks\" in 2055.",
+    "hybrid_answer": "I don't know. The context does not contain information about who will be responsible for the course \"Sensor Networks\" in 2055."
+  }
+]
