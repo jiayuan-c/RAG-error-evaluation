@@ -69,14 +69,26 @@ def get_context_texts(
     by_inf_code: dict[str, str],
     by_code: dict[str, str],
 ) -> tuple[list[str], list[str]]:
+    """Build LLM-ready context strings, each prefixed with its module code
+    (e.g. "[INF-ITS] ...") so the generator can cite the code in its answer.
+
+    inf_code is preferred; falls back to code only when inf_code is missing
+    (None/""), not merely falsy text.
+    """
     texts, missing = [], []
     for item in top5:
         inf_code, code = item.get("inf_code"), item.get("code")
-        text = by_inf_code.get(inf_code) or by_code.get(code)
+
+        text = by_inf_code.get(inf_code) if inf_code else None
+        if text is None:
+            text = by_code.get(code) if code else None
+
+        display_code = inf_code or code or "UNKNOWN"
+
         if text:
-            texts.append(text)
+            texts.append(f"[{display_code}] {text}")
         else:
-            missing.append(inf_code or code or "?")
+            missing.append(display_code)
     return texts, missing
 
 
@@ -172,11 +184,18 @@ def run(
                 answer = "(no retrieved context — generation skipped)"
             else:
                 print(f"[generate] query_id={qid} method={method}: generating...")
-                answer = generate(entry["question"], texts)
+                try:
+                    answer = generate(entry["question"], texts)
+                except Exception as e:
+                    print(f"[generate] ERROR query_id={qid} method={method}: {e}")
+                    answer = None
 
             entry[f"{method}_answer"] = answer
 
         output.append(entry)
+
+        # incremental save so a crash mid-run doesn't lose everything already generated
+        out_path.write_text(json.dumps(output, indent=2, ensure_ascii=False))
 
     if missing_gold:
         print(f"[generate] WARNING: {len(missing_gold)} query_ids not found in gold file: {missing_gold}")

@@ -19,6 +19,7 @@ Usage:
     python failure_distribution.py results.json
     python src/failure_distribution.py eval_results/judged_answers.json --csv src/out.csv
     python failure_distribution.py results.json --markdown
+    python src/failure_distribution.py eval_results/judged_answers.json --detail
 """
 
 import argparse
