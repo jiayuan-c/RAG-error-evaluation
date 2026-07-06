@@ -1,3 +1,4 @@
+from __future__ import annotations
 """
 eval_bm25.py — run a set of test queries through the BM25 retriever and
 save the top-k retrieved modules/chunks per query to a JSON file.
@@ -38,10 +39,9 @@ Output `bm25_results.json` shape:
   ...
 ]
 
-python src/eval_bm25.py --modules data/chunks/modules.json --queries data/gold_example.json --out bm25_results.json --top_k 5
+python src/eval_bm25.py --modules data/chunks/modules.json --queries data/.json --out bm25_results.json --top_k 5
 """
 
-from __future__ import annotations
 
 import argparse
 import json
@@ -56,6 +56,22 @@ def load_queries(path: Path) -> list[dict[str, Any]]:
     if isinstance(data, dict):
         data = [data]
     return data
+
+
+def is_hit(retrieved: list[dict[str, Any]], gold_module: str | list[str] | None) -> bool:
+    """
+    True if any gold_module code appears among the retrieved codes.
+    gold_module may be a single code (str) or multiple acceptable codes (list) —
+    e.g. an ambiguous question with several valid modules.
+    """
+    if not gold_module:
+        return False
+    gold_set = {gold_module} if isinstance(gold_module, str) else set(gold_module)
+    gold_set = {g for g in gold_set if g}
+    if not gold_set:
+        return False
+    retrieved_codes = {r.get("inf_code") or r.get("code") for r in retrieved}
+    return bool(gold_set & retrieved_codes)
 
 
 def run_eval(
@@ -99,10 +115,7 @@ def run_eval(
         gold_module = q.get("gold_module")
         if gold_module:
             n_with_gold += 1
-            hit = any(
-                r.get("inf_code") == gold_module or r.get("code") == gold_module
-                for r in retrieved
-            )
+            hit = is_hit(retrieved, gold_module)
             entry["hit_at_5"] = hit
             n_hits += int(hit)
 
