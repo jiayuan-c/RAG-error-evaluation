@@ -1,50 +1,147 @@
 """
-eval_hybrid.py — run a set of test queries through the hybrid retriever
-(dense + BM25, fused via weighted RRF) and save the top-k results per
-query, in the same shape as eval_bm25.py / eval_dense.py so all three
-are directly comparable.
+Run hybrid retrieval (dense + BM25, fused via weighted RRF) over the shared
+chunk index and evaluate it.
 
-Unlike retriever_hybrid.py's own build_hybrid_from_modules() (which
-re-encodes the whole corpus from scratch every run), this script reuses
-the prebuilt data/index/chunks.json + doc_embeddings.npy from
-build_index.py — same pattern as eval_dense.py.
+Hybrid retrieval reads data/index/chunks.json + data/index/doc_embeddings.npy,
+so dense, BM25, and hybrid retrieval all use the same document order and ids.
 
-Prereqs (run once per corpus, or whenever modules.json changes):
-    python build_index.py
+Outputs:
+  - JSON: top5 results per query, for each query calculating recall@5 and nDCG@5
+  - TREC: top5 run file, one row per retrieved document
+  - CSV: Recall and nDCG at 5, 10, and 20
 
 Usage:
-    python src/eval_hybrid.py --queries data/gold_example.json --out src/hybrid_results.json --top_k 5 
-    python eval_hybrid.py --queries ... --dense_weight 0.6 --bm25_weight 0.4 --rrf_k 60
+    python src/eval_hybrid.py --queries data/Gold_0_4.json
+
+Explicit output paths:
+    python src/eval_hybrid.py \
+        --queries data/Gold_0_4.json \
+        --out eval_results/hybrid_results.json \
+        --trec_out eval_results/hybrid_results.trec \
+        --metrics_out eval_results/hybrid_metrics.csv
+
+Tunable fusion:
+    python src/eval_hybrid.py \
+        --queries data/Gold_0_4.json \
+        --dense_weight 0.6 \
+        --bm25_weight 0.4 \
+        --rrf_k 60 \
+        --pool_size 50
+
+Prerequisite:
+    python src/build_index.py
 """
 
 from __future__ import annotations
 
 import argparse
+import csv
 import json
+import math
 import sys
 from pathlib import Path
 from typing import Any
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))  # add src/ to path
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 
+from encoder import encode
 from index_io import Query, load_chunks, load_doc_embeddings
 from retriever_bm25 import BM25Retriever
 from retriever_dense import DenseRetriever
 from retriever_hybrid import HybridRetriever
-from encoder import encode
+
+MAX_K = 20
+TREC_K = 5
+METRIC_KS = (5, 10, 20)
 
 
 def load_queries(path: Path) -> list[dict[str, Any]]:
-    data = json.loads(path.read_text())
+    data = json.loads(path.read_text(encoding="utf-8"))
     if isinstance(data, dict):
         data = [data]
     return data
 
 
+def gold_modules(query: dict[str, Any]) -> set[str]:
+    gold = query.get("gold_module") or []
+    if isinstance(gold, str):
+        gold = [gold] if gold else []
+    return {str(module_id) for module_id in gold if module_id}
+
+
+def doc_id(chunk: dict[str, Any]) -> str:
+    return str(chunk.get("inf_code") or chunk.get("code"))
+
+
+def result_entry(rank: int, chunk: dict[str, Any], score: float) -> dict[str, Any]:
+    return {
+        "rank": rank,
+        "code": chunk.get("code"),
+        "inf_code": chunk.get("inf_code"),
+        "name": chunk.get("name"),
+        "ects": chunk.get("ects"),
+        "score": round(float(score), 6),
+    }
+
+
+def recall_at(retrieved_doc_ids: list[str], relevant_doc_ids: set[str], k: int) -> float:
+    if not relevant_doc_ids:
+        return 0.0
+    hits = len(set(retrieved_doc_ids[:k]) & relevant_doc_ids)
+    return hits / len(relevant_doc_ids)
+
+
+def ndcg_at(retrieved_doc_ids: list[str], relevant_doc_ids: set[str], k: int) -> float:
+    if not relevant_doc_ids:
+        return 0.0
+
+    dcg = 0.0
+    for rank, retrieved_id in enumerate(retrieved_doc_ids[:k], start=1):
+        if retrieved_id in relevant_doc_ids:
+            dcg += 1.0 / math.log2(rank + 1)
+
+    ideal_hits = min(len(relevant_doc_ids), k)
+    idcg = sum(1.0 / math.log2(rank + 1) for rank in range(1, ideal_hits + 1))
+    return dcg / idcg if idcg else 0.0
+
+
+def write_trec_run(
+    path: Path,
+    run_rows: list[tuple[str, str, str, int, float, str]],
+) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    lines = [
+        f"{qid} {q0} {document_id} {rank} {score:.6f} {run_name}"
+        for qid, q0, document_id, rank, score, run_name in run_rows
+    ]
+    path.write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+
+def write_metrics_csv(path: Path, metric_sums: dict[str, float], n_eval_queries: int) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with path.open("w", newline="", encoding="utf-8") as f:
+        writer = csv.DictWriter(f, fieldnames=["metric", "k", "value", "num_queries"])
+        writer.writeheader()
+        for metric in ("recall", "ndcg"):
+            for k in METRIC_KS:
+                name = f"{metric}@{k}"
+                value = metric_sums[name] / n_eval_queries if n_eval_queries else 0.0
+                writer.writerow(
+                    {
+                        "metric": metric,
+                        "k": k,
+                        "value": f"{value:.6f}",
+                        "num_queries": n_eval_queries,
+                    }
+                )
+
+
 def run_eval(
     queries_path: Path,
     out_path: Path,
-    top_k: int = 5,
+    trec_out_path: Path,
+    metrics_out_path: Path,
+    top_k: int = MAX_K,
     *,
     dense_weight: float = 0.5,
     bm25_weight: float = 0.5,
@@ -52,86 +149,97 @@ def run_eval(
     pool_size: int = 50,
 ) -> list[dict[str, Any]]:
     chunks = load_chunks()
-    doc_embeddings = load_doc_embeddings()
-
-    dense = DenseRetriever(doc_embeddings)
+    dense = DenseRetriever(load_doc_embeddings())
     bm25 = BM25Retriever(chunks)
     retriever = HybridRetriever(
-        dense, bm25,
-        dense_weight=dense_weight, bm25_weight=bm25_weight,
-        rrf_k=rrf_k, pool_size=pool_size,
+        dense,
+        bm25,
+        dense_weight=dense_weight,
+        bm25_weight=bm25_weight,
+        rrf_k=rrf_k,
+        pool_size=pool_size,
     )
-
     queries = load_queries(queries_path)
 
     question_texts = [q.get("question", "") for q in queries]
     query_vecs = encode(question_texts)
 
     results: list[dict[str, Any]] = []
-    n_hits = 0
-    n_with_gold = 0
+    trec_rows: list[tuple[str, str, str, int, float, str]] = []
+    metric_sums = {f"{metric}@{k}": 0.0 for metric in ("recall", "ndcg") for k in METRIC_KS}
+    n_eval_queries = 0
 
     for q, vec in zip(queries, query_vecs):
-        query_obj = Query(text=q.get("question", ""), vec=vec)
-        retrieved = retriever.search(query_obj, k=top_k)  # list[(chunk_idx, fused_score)]
+        qid = str(q.get("query_id"))
+        question = q.get("question", "")
+        relevant_doc_ids = gold_modules(q)
 
-        top_k_entries = [
-            {
-                "rank": rank,
-                "code": chunks[idx].get("code"),
-                "inf_code": chunks[idx].get("inf_code"),
-                "name": chunks[idx].get("name"),
-                "ects": chunks[idx].get("ects"),
-                "score": round(score, 6),
-            }
-            for rank, (idx, score) in enumerate(retrieved, start=1)
+        retrieved = retriever.search(Query(text=question, vec=vec), k=top_k)
+        retrieved_doc_ids = [doc_id(chunks[idx]) for idx, _ in retrieved]
+
+        top5_entries = [
+            result_entry(rank, chunks[idx], score)
+            for rank, (idx, score) in enumerate(retrieved[:5], start=1)
         ]
+
+        for rank, (idx, score) in enumerate(retrieved[:TREC_K], start=1):
+            trec_rows.append((qid, "Q0", doc_id(chunks[idx]), rank, float(score), "hybrid"))
 
         entry: dict[str, Any] = {
             "query_id": q.get("query_id"),
-            "question": q.get("question", ""),
+            "question": question,
             "gold_module": q.get("gold_module"),
             "type": q.get("type"),
             "answerable": q.get("answerable"),
-            "top5": top_k_entries,
+            "top5": top5_entries,
         }
 
-        gold_module = q.get("gold_module")
-        if gold_module:
-            n_with_gold += 1
-            hit = any(
-                e["inf_code"] == gold_module or e["code"] == gold_module
-                for e in top_k_entries
-            )
-            entry["hit_at_5"] = hit
-            n_hits += int(hit)
+        if relevant_doc_ids:
+            n_eval_queries += 1
+            entry["hit_at_5"] = bool(set(retrieved_doc_ids[:5]) & relevant_doc_ids)
+            entry["recall_at_5"] = round(recall_at(retrieved_doc_ids, relevant_doc_ids, 5), 6)
+            entry["ndcg_at_5"] = round(ndcg_at(retrieved_doc_ids, relevant_doc_ids, 5), 6)
+            for k in METRIC_KS:
+                metric_sums[f"recall@{k}"] += recall_at(retrieved_doc_ids, relevant_doc_ids, k)
+                metric_sums[f"ndcg@{k}"] += ndcg_at(retrieved_doc_ids, relevant_doc_ids, k)
 
         results.append(entry)
 
-    out_path.write_text(json.dumps(results, indent=2, ensure_ascii=False))
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    out_path.write_text(json.dumps(results, indent=2, ensure_ascii=False), encoding="utf-8")
+    write_trec_run(trec_out_path, trec_rows)
+    write_metrics_csv(metrics_out_path, metric_sums, n_eval_queries)
 
     print(f"[Hybrid eval] {len(queries)} queries -> {out_path}")
-    if n_with_gold:
-        print(f"[Hybrid eval] Recall@{top_k}: {n_hits}/{n_with_gold} = {n_hits / n_with_gold:.2%}")
+    print(f"[Hybrid eval] TREC top{TREC_K} -> {trec_out_path}")
+    print(f"[Hybrid eval] Metrics over {n_eval_queries} queries with gold -> {metrics_out_path}")
 
     return results
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Evaluate hybrid (dense+BM25 RRF) retrieval over a test query set.")
-    parser.add_argument("--queries", type=Path, required=True, help="Path to queries.json (test set)")
-    parser.add_argument("--out", type=Path, default=Path("hybrid_results.json"), help="Output JSON path")
-    parser.add_argument("--top_k", type=int, default=5, help="Number of results to retrieve per query")
+    parser = argparse.ArgumentParser(description="Evaluate hybrid retrieval over the shared chunk index.")
+    parser.add_argument("--queries", type=Path, required=True, help="Path to queries JSON.")
+    parser.add_argument("--out", type=Path, default=Path("eval_results/hybrid_results.json"))
+    parser.add_argument("--trec_out", type=Path, default=Path("eval_results/hybrid_results.trec"))
+    parser.add_argument("--metrics_out", type=Path, default=Path("eval_results/hybrid_metrics.csv"))
+    parser.add_argument("--top_k", type=int, default=MAX_K, help="Internal retrieval depth for metrics.")
     parser.add_argument("--dense_weight", type=float, default=0.5)
     parser.add_argument("--bm25_weight", type=float, default=0.5)
-    parser.add_argument("--rrf_k", type=int, default=60, help="RRF constant (higher = flatter fusion)")
-    parser.add_argument("--pool_size", type=int, default=50, help="Candidates pulled from each retriever before fusion")
+    parser.add_argument("--rrf_k", type=int, default=60, help="RRF constant (higher = flatter fusion).")
+    parser.add_argument("--pool_size", type=int, default=50, help="Candidates pulled from each retriever before fusion.")
     args = parser.parse_args()
 
     run_eval(
-        args.queries, args.out, args.top_k,
-        dense_weight=args.dense_weight, bm25_weight=args.bm25_weight,
-        rrf_k=args.rrf_k, pool_size=args.pool_size,
+        args.queries,
+        args.out,
+        args.trec_out,
+        args.metrics_out,
+        args.top_k,
+        dense_weight=args.dense_weight,
+        bm25_weight=args.bm25_weight,
+        rrf_k=args.rrf_k,
+        pool_size=args.pool_size,
     )
 
 

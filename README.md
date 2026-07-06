@@ -177,8 +177,8 @@ python src/eval_dense.py  --queries data/gold_example.json --out src/dense_resul
 python src/eval_hybrid.py --queries data/gold_example.json --out src/hybrid_results.json --top_k 5
 ```
 
-- `eval_bm25.py` rebuilds its own BM25 index from `modules.json` directly (no prebuilt file needed).
-- `eval_dense.py` and `eval_hybrid.py` read the prebuilt `data/index/chunks.json` + `doc_embeddings.npy` from step 1 — run `build_index.py` first.
+- `eval_bm25.py` rebuilds its BM25 index from `data/index/chunks.json`.
+- `eval_dense.py` and `eval_hybrid.py` read the prebuilt `data/index/chunks.json` + `data/index/doc_embeddings.npy` from step 1 — run `build_index.py` first.
 - `eval_hybrid.py` fuses BM25 + dense via weighted reciprocal-rank fusion (RRF). Tunable:
   ```bash
   python src/eval_hybrid.py --queries ... --dense_weight 0.6 --bm25_weight 0.4 --rrf_k 60 --pool_size 50

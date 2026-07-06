@@ -1,0 +1,7 @@
+metric,k,value,num_queries
+recall,5,0.858080,104
+recall,10,0.907545,104
+recall,20,0.948197,104
+ndcg,5,0.820405,104
+ndcg,10,0.838808,104
+ndcg,20,0.854114,104
