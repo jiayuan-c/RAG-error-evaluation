@@ -16,9 +16,9 @@ failure-distribution table per method:
                    (right module retrieved, answer still wrong)
 
 Usage:
-    python failure_distribution.py results.json
-    python src/failure_distribution.py eval_results/judged_answers.json --csv src/out.csv
-    python failure_distribution.py results.json --markdown
+    python src/failure_distribution.py judged_answers.json
+    python src/failure_distribution.py eval_results/judged_answers.json --csv eval_results/out2.csv
+    python src/failure_distribution.py judged_answers.json --markdown
     python src/failure_distribution.py eval_results/judged_answers.json --detail
 """
 
