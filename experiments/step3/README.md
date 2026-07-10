@@ -7,8 +7,8 @@ Files:
 
 - `run_dense_ranks.py` : run all 574 queries in `data/benchmark2/benchmark2.json`
   with dense retrieval, record the rank of the gold module -> `benchmark2_dense_ranks.json`
-- `analyze_step3.py` : compute the recall table, dilution penalty, wilcoxon test,
-  and draw the figure
+- `analyze_step3.py` : compute the recall table, draw the figure,
+  and list per-module ranks
 - `step3_recall.png`, `step3_table.csv` : outputs for the report
 
 How to run (from project root):

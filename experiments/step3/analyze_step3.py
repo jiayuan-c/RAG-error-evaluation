@@ -60,18 +60,17 @@ for m in modules:
         "ac_bare": ac_b,
         "ac_sent_mean": round(st.mean(ac_sent), 1),
         "ac_sent_max":  max(ac_sent),
-        "ac_penalty":   round(st.mean(ac_sent) - ac_b, 1),
     })
 
-table.sort(key=lambda r: r["ac_penalty"], reverse=True)
+# worst sentence rank on top, so the bad cases are easy to spot
+table.sort(key=lambda r: r["ac_sent_max"], reverse=True)
 
 with open("experiments/step3/step3_table.csv", "w", newline="") as f:
     w = csv.DictWriter(f, fieldnames=list(table[0].keys()))
     w.writeheader(); w.writerows(table)
 
 print("saved -> experiments/step3/step3_table.csv")
-print(f"{'gold':12} fn_b fn_s  ac_b ac_s ac_max  pen")
+print(f"{'gold':12} fn_b fn_s  ac_b ac_s ac_max")
 for r in table[:10]:
     print(f"{r['gold']:12} {r['fn_bare']:4} {r['fn_sent_mean']:4}  "
-          f"{r['ac_bare']:4} {r['ac_sent_mean']:4} {r['ac_sent_max']:5}  "
-          f"{r['ac_penalty']:4}")
+          f"{r['ac_bare']:4} {r['ac_sent_mean']:4} {r['ac_sent_max']:5}")
