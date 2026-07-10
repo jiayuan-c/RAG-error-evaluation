@@ -20,8 +20,8 @@ python experiments/step3/analyze_step3.py     # fast
 
 Main results (frozen, don't rerun unless benchmark changes):
 
-- full name: R@1 = 97.6% bare / 97.1% in sentence  -> robust however you ask
+- full name: R@1 = 97.6% bare / 97.1% in sentence  -> robust however you ask,
+  the sentence itself does no harm (this row is our control)
 - acronym: 73.2% bare / 63.4% in sentence  -> already weak, sentence makes it worse
-- penalty acronym vs full name: wilcoxon p = 0.0044 (one pair per module, n=33),
-  but median penalty is 0 and worst case INF-MSE rank 1 -> 20 (heavy tail)
-- clean baseline (both bare ranks <= 3): 33/41 modules
+- the drop is concentrated in a few modules, worst case INF-MSE rank 1 -> 20,
+  most modules are fine (see step3_table.csv)

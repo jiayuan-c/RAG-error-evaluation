@@ -1,56 +1,53 @@
-# step5: alias-aware retriever.
-# build a lookup table from every identifier to its module, key is normalized
-# (lowercase, remove spaces and hyphens), so "WP 3" / "WP3" / "wp3" all -> INF-MSE.
-# if the whole query matches one alias -> that module at rank 1,
-# otherwise fall back to hybrid. the fallback result is identical to pure hybrid,
-# so we just reuse the hybrid ranks from step4, no need to run retrieval again.
+# step5: identifier queries should not be retrieved, just look them up in a table.
+# normalize the key (lowercase, no spaces, no hyphens) so "WP 3" and "WP3" both become "wp3".
 # run from project root:  python experiments/step5/run_alias.py
 
 import json, re
-
-MODS  = "data/benchmark2/controlled_modules.json"
-RANKS = "experiments/step4/benchmark2_all_ranks.json"
-GOLD  = "data/Gold_0_4.json"
-DST   = "experiments/step5/benchmark2_alias_ranks.json"
 
 
 def norm(s):
     return re.sub(r"[\s\-]", "", s.lower())
 
 
-# build the alias table, also check no two modules share one key
+# build the table: 41 modules x 4 identifiers = 164 keys
 alias = {}
-for m in json.load(open(MODS, encoding="utf-8")):
-    for ident in m["identifiers"].values():
-        key = norm(ident)
+for m in json.load(open("data/benchmark2/controlled_modules.json", encoding="utf-8")):
+    for name in m["identifiers"].values():
+        key = norm(name)
         if key in alias and alias[key] != m["gold"]:
-            print(f"collision: '{key}' maps to {alias[key]} and {m['gold']}, keep the first one")
+            print("collision:", key, "->", alias[key], "and", m["gold"])
             continue
         alias[key] = m["gold"]
-print(f"alias table: {len(alias)} keys for 41 modules")
+print("alias table:", len(alias), "keys")
 
-rows = json.load(open(RANKS, encoding="utf-8"))
+# now rank all 574 queries with the alias-aware retriever.
+# if the query matches a key -> that module at rank 1.
+# if not, the system just runs hybrid, same as before, so the rank is
+# the same hybrid rank we already have from step4. no need to retrieve again.
+rows = json.load(open("experiments/step4/benchmark2_all_ranks.json", encoding="utf-8"))
 fired = 0
 for r in rows:
     hit = alias.get(norm(r["text"]))
     r["alias_fired"] = hit is not None
     if hit is None:
-        r["rank_alias"] = r["rank_hybrid"]   # alias silent, fall back to hybrid
+        r["rank_alias"] = r["rank_hybrid"]
     elif hit == r["gold"]:
         r["rank_alias"] = 1
         fired += 1
     else:
-        r["rank_alias"] = 999                # fired but wrong module (collision case)
+        # matched a wrong module. never happened in our data, but check anyway
+        r["rank_alias"] = 999
         fired += 1
-        print(f"wrong hit: '{r['text']}' -> {hit}, gold is {r['gold']}")
+        print("wrong hit:", r["text"], "->", hit, ", gold is", r["gold"])
 
-json.dump(rows, open(DST, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
-print(f"done: alias fired on {fired}/{len(rows)} queries -> {DST}")
+json.dump(rows, open("experiments/step5/benchmark2_alias_ranks.json", "w", encoding="utf-8"),
+          ensure_ascii=False, indent=2)
+print("alias fired on", fired, "of", len(rows), "queries")
 
-# no-regression check: the alias should never fire on the 120 realistic questions,
-# then alias+hybrid gives exactly the same results as pure hybrid there
-gold = json.load(open(GOLD, encoding="utf-8"))
+# safety check: the alias should never fire on the 120 realistic questions.
+# if it never fires there, alias + hybrid behaves exactly like pure hybrid on them
+gold = json.load(open("data/Gold_0_4.json", encoding="utf-8"))
 fires = [g["question"] for g in gold if norm(g["question"]) in alias]
-print(f"realistic queries firing the alias: {len(fires)}/{len(gold)}")
+print("realistic questions firing the alias:", len(fires), "of", len(gold))
 for q in fires:
     print("  fired on:", q)

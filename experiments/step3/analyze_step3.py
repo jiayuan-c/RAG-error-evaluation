@@ -1,5 +1,4 @@
 import json, statistics as st
-from scipy.stats import wilcoxon
 import matplotlib
 matplotlib.use("Agg")                 
 import matplotlib.pyplot as plt
@@ -26,35 +25,6 @@ R = {(r["gold"], r["identifier"], r["context"], r["carrier"]): r["rank_dense"]
      for r in rows}
 modules  = sorted({r["gold"] for r in rows})
 carriers = sorted({r["carrier"] for r in rows if r["context"] == "sentence"})
-
-# clean baseline: only count modules whose both bare terms rank in the top 3
-clean = [m for m in modules
-         if R[(m, "full_name", "bare", None)] <= 3
-         and R[(m, "acronym", "bare", None)] <= 3]
-print(f"clean baseline: {len(clean)}/{len(modules)} modules")
-
-# one penalty pair per module: mean rank over the 5 carrier sentences, minus bare rank.
-# per module, not per (module x carrier): the 5 sentences of one module share the
-# same bare rank, so they would not be independent pairs for the wilcoxon
-fn_pen, ac_pen = [], []
-for m in clean:
-    fn_b = R[(m, "full_name", "bare", None)]
-    ac_b = R[(m, "acronym",   "bare", None)]
-    fn_pen.append(st.mean(R[(m, "full_name", "sentence", c)] for c in carriers) - fn_b)
-    ac_pen.append(st.mean(R[(m, "acronym",   "sentence", c)] for c in carriers) - ac_b)
-
-n = len(ac_pen)
-worse = sum(1 for p in ac_pen if p > 0)
-diffs = [a - f for a, f in zip(ac_pen, fn_pen)]
-stat, p = wilcoxon(ac_pen, fn_pen)
-
-print(f"penalty unit = module, N={n}")
-print(f"  full_name: median={st.median(fn_pen):.2f}  mean={st.mean(fn_pen):.2f}")
-print(f"  acronym  : median={st.median(ac_pen):.2f}  mean={st.mean(ac_pen):.2f}")
-print(f"  acronym worse (penalty>0): {worse}/{n} = {worse/n*100:.0f}%")
-print(f"  paired diff (acronym-fullname) mean={st.mean(diffs):.2f}")
-print(f"  Wilcoxon p={p:.4g}")
-
 
 groups = [("full_name","bare"), ("full_name","sentence"),
           ("acronym","bare"),   ("acronym","sentence")]
@@ -89,9 +59,8 @@ for m in modules:
         "fn_sent_mean": round(st.mean(fn_sent), 1),
         "ac_bare": ac_b,
         "ac_sent_mean": round(st.mean(ac_sent), 1),
-        "ac_sent_max":  max(ac_sent),                 
+        "ac_sent_max":  max(ac_sent),
         "ac_penalty":   round(st.mean(ac_sent) - ac_b, 1),
-        "clean": "yes" if m in clean else "no",
     })
 
 table.sort(key=lambda r: r["ac_penalty"], reverse=True)
@@ -101,8 +70,8 @@ with open("experiments/step3/step3_table.csv", "w", newline="") as f:
     w.writeheader(); w.writerows(table)
 
 print("saved -> experiments/step3/step3_table.csv")
-print(f"{'gold':12} fn_b fn_s  ac_b ac_s ac_max  pen  clean")
-for r in table[:10]:                                 
+print(f"{'gold':12} fn_b fn_s  ac_b ac_s ac_max  pen")
+for r in table[:10]:
     print(f"{r['gold']:12} {r['fn_bare']:4} {r['fn_sent_mean']:4}  "
           f"{r['ac_bare']:4} {r['ac_sent_mean']:4} {r['ac_sent_max']:5}  "
-          f"{r['ac_penalty']:4}  {r['clean']}")
+          f"{r['ac_penalty']:4}")

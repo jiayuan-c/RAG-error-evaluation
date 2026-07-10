@@ -44,7 +44,16 @@ stat, p = wilcoxon(dense_ranks, bm25_ranks)
 print(f"\nofficial codes: median dense={statistics.median(dense_ranks)}, "
       f"median bm25={statistics.median(bm25_ranks)}, wilcoxon p={p:.4g}")
 
-# ---- check 2: some examples of zero-overlap codes ----
+# ---- check 2: split the bare acronyms into real ones (the acronym appears
+# somewhere in the module text) and invented ones (it does not, bm25_score_zero) ----
+acronyms = [r for r in rows if r["identifier"] == "acronym" and r["context"] == "bare"]
+real = [r for r in acronyms if not r["bm25_score_zero"]]
+invented = [r for r in acronyms if r["bm25_score_zero"]]
+for name, g in (("real", real), ("invented", invented)):
+    r1 = sum(1 for r in g if r["rank_dense"] <= 1) / len(g)
+    print(f"\n{name} acronyms: n={len(g)}, dense bare R@1 = {r1:.2f}")
+
+# ---- check 3: some examples of zero-overlap codes ----
 position = [r for r in rows if r["identifier"] == "position_code"]
 print("examples of codes with no word overlap (their bm25 rank is only tie order):")
 for r in position[:5]:
