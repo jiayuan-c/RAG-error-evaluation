@@ -7,7 +7,9 @@ Files:
 
 - `run_all_ranks.py` : record the rank of gold module under all three retrievers
   -> `benchmark2_all_ranks.json` (also marks bm25_score_zero, see below)
-- `analyze_step4.py` : main table, wilcoxon test, findable-word diagnostic
+- `analyze_step4.py` : main table (bare queries only, 4 forms x 3 retrievers --
+  step4 asks "who can find the identifier itself", the sentence versions are
+  step3's topic), wilcoxon test, findable-word diagnostic
 - `step4_matrix.csv` : the main table for the report
 
 How to run (from project root):

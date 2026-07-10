@@ -1,18 +1,12 @@
-# step4 analysis, for every query form and every retriever: R@1, R@5, median rank.
-# plus three extra checks:
-#   1. wilcoxon dense vs bm25 on official codes (the old H2 question)
-#   2. position codes: how many fall outside top-5 under each retriever
-#   3. bm25_score_zero: the typed code shares no word with the module text,
-#      e.g. student types "WP3" but text writes "WP 3"
-# run from project root:  python experiments/step4/analyze_step4.py
-
 import json, statistics, csv
 from scipy.stats import wilcoxon
 
 rows = json.load(open("experiments/step4/benchmark2_all_ranks.json", encoding="utf-8"))
 
-FORMS = [("full_name", "bare"), ("full_name", "sentence"),
-         ("acronym", "bare"), ("acronym", "sentence"),
+# bare queries only: step4 asks "who can find the identifier itself".
+# the sentence versions belong to step3 (dilution), raw ranks for them
+# are still inside benchmark2_all_ranks.json if anyone wants to look
+FORMS = [("full_name", "bare"), ("acronym", "bare"),
          ("official_code", "bare"), ("position_code", "bare")]
 RETRIEVERS = ["dense", "bm25", "hybrid"]
 
@@ -21,7 +15,7 @@ table = []
 for ident, ctx in FORMS:
     group = [r for r in rows if r["identifier"] == ident and r["context"] == ctx]
     n = len(group)
-    zero = sum(1 for r in group if r["bm25_score_zero"])
+    zero = sum(1 for r in group if r["bm25_score_zero"]) # no word overlap with gold module text
     for m in RETRIEVERS:
         ranks = [r["rank_" + m] for r in group]
         r1 = sum(1 for x in ranks if x <= 1) / n
@@ -50,14 +44,8 @@ stat, p = wilcoxon(dense_ranks, bm25_ranks)
 print(f"\nofficial codes: median dense={statistics.median(dense_ranks)}, "
       f"median bm25={statistics.median(bm25_ranks)}, wilcoxon p={p:.4g}")
 
-# ---- check 2: position codes outside top-5 ----
+# ---- check 2: some examples of zero-overlap codes ----
 position = [r for r in rows if r["identifier"] == "position_code"]
-print("position codes outside top-5:")
-for m in RETRIEVERS:
-    misses = sum(1 for r in position if r["rank_" + m] > 5)
-    print(f"   {m}: {misses}/{len(position)}")
-
-# ---- check 3: some examples of zero-overlap codes ----
 print("examples of codes with no word overlap (their bm25 rank is only tie order):")
 for r in position[:5]:
     if r["bm25_score_zero"]:

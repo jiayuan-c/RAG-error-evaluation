@@ -2,15 +2,9 @@ form,retriever,n,recall_at_1,recall_at_5,median_rank,no_word_overlap
 full_name/bare,dense,41,0.976,1.0,1,0
 full_name/bare,bm25,41,0.976,1.0,1,0
 full_name/bare,hybrid,41,1.0,1.0,1,0
-full_name/sentence,dense,205,0.971,1.0,1,0
-full_name/sentence,bm25,205,0.756,1.0,1,0
-full_name/sentence,hybrid,205,0.985,1.0,1,0
 acronym/bare,dense,41,0.732,0.829,1,29
 acronym/bare,bm25,41,0.195,0.415,11,29
 acronym/bare,hybrid,41,0.415,0.61,4,29
-acronym/sentence,dense,205,0.634,0.868,1,4
-acronym/sentence,bm25,205,0.102,0.371,12,4
-acronym/sentence,hybrid,205,0.41,0.6,3,4
 official_code/bare,dense,41,0.707,0.951,1,0
 official_code/bare,bm25,41,0.585,0.976,1,0
 official_code/bare,hybrid,41,1.0,1.0,1,0
