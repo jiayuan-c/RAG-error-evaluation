@@ -16,19 +16,19 @@
       "bm25": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly states that both courses provide 6 ECTS, matching the gold answer.",
+        "reasoning": "The generated answer correctly states that both courses provide 6 ECTS, matching the gold answer exactly in factual content.",
         "cites_gold_module": true
       },
       "dense": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly states that both Special Topics for Master I and II provide 6 ECTS, matching the gold answer.",
+        "reasoning": "The generated answer correctly states that both courses provide 6 ECTS, matching the gold answer exactly in factual content.",
         "cites_gold_module": true
       },
       "hybrid": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly states that both Special Topics for Master I and II provide 6 ECTS, matching the gold answer exactly.",
+        "reasoning": "The generated answer correctly states that both Special Topics for Master I and II provide 6 ECTS, matching the gold answer.",
         "cites_gold_module": true
       }
     }
@@ -52,7 +52,7 @@
       "dense": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly states that both written and oral exams are possible, matching the gold answer's factual content.",
+        "reasoning": "The generated answer correctly states that both written and oral exams are possible, matching the gold answer.",
         "cites_gold_module": true
       },
       "hybrid": {
@@ -80,7 +80,7 @@
       "bm25": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly states the credit values for both modules, matching the gold answer exactly.",
+        "reasoning": "The generated answer correctly states the credit values for both modules, matching the gold answer.",
         "cites_gold_module": true
       },
       "dense": {
@@ -119,20 +119,20 @@
       "bm25": {
         "correct": false,
         "score": 0.0,
-        "reasoning": "The generated answer incorrectly specifies a single module code and adds specific course names not present in the gold answer, which lists multiple codes without singling one out.",
-        "cites_gold_module": true
+        "reasoning": "The generated answer omits several module codes listed in the gold answer (INF-PAC, INF-PRN, INF-PITS, INF-IOS) and incorrectly states there are only two modules, making it incomplete and factually incorrect.",
+        "cites_gold_module": false
       },
       "dense": {
-        "correct": false,
-        "score": 0.5,
-        "reasoning": "The generated answer correctly identifies some module codes but omits INF-PAC, INF-PITS, and INF-IOS, making it incomplete relative to the gold answer.",
-        "cites_gold_module": true
+        "correct": true,
+        "score": 1.0,
+        "reasoning": "The generated answer correctly identifies that the question is underspecified and lists multiple valid module codes, matching the gold answer's content and intent.",
+        "cites_gold_module": false
       },
       "hybrid": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly identifies that the question is underspecified and lists several valid module codes, matching the gold answer's content.",
-        "cites_gold_module": true
+        "reasoning": "The generated answer correctly lists multiple module codes for practical courses, matching the gold answer's list and acknowledging underspecification.",
+        "cites_gold_module": false
       }
     }
   },
@@ -153,19 +153,19 @@
       "bm25": {
         "correct": false,
         "score": 0.5,
-        "reasoning": "The generated answer incorrectly states KDD I is in semester 1 for MINF-M-120 and KDD II in semester 1 for INF-M-120, contradicting the gold answer's correct semesters.",
+        "reasoning": "The generated answer provides some correct semester information but contradicts the gold answer for KDD I (gold says semester 2 for INF-M-120, generated says 1st, 2nd, and 4th) and for KDD II (gold says semester 3 winter-start or semester 2 summer-start, generated says 1st and 3rd), making it factually inaccurate.",
         "cites_gold_module": true
       },
       "dense": {
         "correct": false,
         "score": 0.5,
-        "reasoning": "The generated answer provides some correct semester information but contradicts the gold answer for KDD I (gold says semester 2 for INF-M-120, generated says 1st, 2nd, or 4th) and KDD II (gold says semester 3 winter-start or semester 2 summer-start, generated says 1st, 3rd, or 5th), making it factually inconsistent.",
+        "reasoning": "The generated answer provides different semester information than the gold answer, which specifies KDD I in semester 2 and KDD II in semester 3 (winter-start) or semester 2 (summer-start), making it factually inconsistent.",
         "cites_gold_module": true
       },
       "hybrid": {
         "correct": false,
         "score": 0.5,
-        "reasoning": "The generated answer provides incorrect semester information for KDD I and KDD II, contradicting the gold answer's specific semesters for INF-M-120 and the winter/summer-start distinction.",
+        "reasoning": "The generated answer provides some correct semester information but includes incorrect semesters (e.g., 1st and 4th for KDD I, 1st and 5th for KDD II) not mentioned in the gold answer, and omits the crucial distinction between winter-start and summer-start curricula for KDD II.",
         "cites_gold_module": true
       }
     }
@@ -187,19 +187,19 @@
       "bm25": {
         "correct": false,
         "score": 0.5,
-        "reasoning": "The generated answer only mentions one of the two relevant modules, omitting IT-Security (INF-ITS), so it is incomplete.",
-        "cites_gold_module": true
+        "reasoning": "The generated answer only mentions the Practical Course IT-Security (INF-PITS) but omits the IT-Security (INF-ITS) module, which is also a relevant course according to the gold answer.",
+        "cites_gold_module": false
       },
       "dense": {
         "correct": false,
         "score": 0.5,
-        "reasoning": "The generated answer incorrectly states INF-ITS is worth 7 ECTS instead of 6 ECTS, making it factually inaccurate.",
+        "reasoning": "The generated answer incorrectly states IT-Security (INF-ITS) is 7 ECTS instead of 6 ECTS, and adds extra details not in the gold answer, but correctly identifies both modules and their codes.",
         "cites_gold_module": true
       },
       "hybrid": {
         "correct": false,
         "score": 0.5,
-        "reasoning": "The generated answer incorrectly states IT-Security (INF-ITS) is 7 ECTS instead of 6 ECTS, making it factually inaccurate.",
+        "reasoning": "The generated answer incorrectly states IT-Security (INF-ITS) is 7 ECTS instead of the correct 6 ECTS, making it factually inaccurate.",
         "cites_gold_module": true
       }
     }
@@ -221,21 +221,21 @@
     "answerable": true,
     "judgments": {
       "bm25": {
-        "correct": true,
-        "score": 1.0,
-        "reasoning": "The generated answer correctly identifies Prof. Dr. Christian Böhm and Dr. Peer Kröger as responsible for specific database courses, which matches the gold answer's information.",
-        "cites_gold_module": true
+        "correct": false,
+        "score": 0.0,
+        "reasoning": "The generated answer incorrectly assumes a single specific course, while the gold answer lists multiple database-related modules with different responsible persons.",
+        "cites_gold_module": false
       },
       "dense": {
         "correct": false,
-        "score": 0.3,
-        "reasoning": "The generated answer only identifies one course and one responsible person, while the gold answer lists multiple database-related courses with different responsible persons, making it incomplete.",
+        "score": 0.5,
+        "reasoning": "The generated answer correctly identifies Prof. Dr. Christian Böhm for Database Systems II but omits the other responsible persons for the other database-related modules mentioned in the gold answer.",
         "cites_gold_module": true
       },
       "hybrid": {
         "correct": false,
-        "score": 0.5,
-        "reasoning": "The generated answer correctly identifies Prof. Dr. Christian Böhm for Database Systems II but omits other database-related courses and their responsible persons mentioned in the gold answer.",
+        "score": 0.0,
+        "reasoning": "The generated answer incorrectly narrows responsibility to only Prof. Dr. Christian Böhm for Database Systems II, while the gold answer lists multiple responsible persons for different database-related modules.",
         "cites_gold_module": true
       }
     }
@@ -257,19 +257,19 @@
       "bm25": {
         "correct": false,
         "score": 0.5,
-        "reasoning": "The generated answer correctly states semester 1 for Declarative Languages I and semester 2 for Declarative Languages II, but omits the exception that INF-M-120 students take Declarative Languages I in semester 3.",
+        "reasoning": "The generated answer correctly states Declarative Languages I in semester 1 and Declarative Languages II in semester 2, but omits the exception for INF-M-120 students who take Declarative Languages I in semester 3.",
         "cites_gold_module": true
       },
       "dense": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly states the semesters for Declarative Languages I and II, matching the gold answer's factual content.",
+        "reasoning": "The generated answer correctly states semester 1 for Declarative Languages I and semester 2 for Declarative Languages II, matching the gold answer's factual content.",
         "cites_gold_module": true
       },
       "hybrid": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly captures the semester information for both Declarative Languages I and II, matching the gold answer's details.",
+        "reasoning": "The generated answer correctly states the semesters for Declarative Languages I and II, matching the gold answer's factual content.",
         "cites_gold_module": true
       }
     }
@@ -297,7 +297,7 @@
       "dense": {
         "correct": false,
         "score": 0.0,
-        "reasoning": "The generated answer gives INF-M-VT1 and INF-M-VT2, but the gold answer specifies WP8 or WP9 for Special Topics 1 and 2, respectively.",
+        "reasoning": "The generated answer gives INF-M-VT1 and INF-M-VT2, but the gold answer specifies WP8 and WP9.",
         "cites_gold_module": true
       },
       "hybrid": {
@@ -322,22 +322,22 @@
     "answerable": true,
     "judgments": {
       "bm25": {
-        "correct": false,
-        "score": 0.0,
-        "reasoning": "The gold answer specifies the semester offerings for Introduction to Grid-Computing, but the generated answer incorrectly claims no information is available.",
-        "cites_gold_module": false
+        "correct": true,
+        "score": 1.0,
+        "reasoning": "The generated answer correctly states the semester offerings as 1st (SoSe) for most programmes and 3rd for INF-M-120, matching the gold answer.",
+        "cites_gold_module": true
       },
       "dense": {
         "correct": false,
-        "score": 0.0,
-        "reasoning": "The gold answer provides specific semester information for the module, but the generated answer incorrectly claims no information is available.",
-        "cites_gold_module": false
+        "score": 0.5,
+        "reasoning": "The generated answer correctly states the summer semester (SoSe) but omits the specific semester numbers (1 or 3) for different student groups, making it incomplete.",
+        "cites_gold_module": true
       },
       "hybrid": {
         "correct": false,
-        "score": 0.0,
-        "reasoning": "The gold answer provides specific semester information for the module, but the generated answer incorrectly claims the module is not in the context and refuses to answer.",
-        "cites_gold_module": false
+        "score": 0.5,
+        "reasoning": "The generated answer correctly identifies SoSe but omits the specific semester variations for different student groups mentioned in the gold answer.",
+        "cites_gold_module": true
       }
     }
   },
@@ -359,19 +359,19 @@
       "bm25": {
         "correct": false,
         "score": 0.0,
-        "reasoning": "The gold answer states there are 3 modules with 12 ECTS requiring 6 hours attendance, but the generated answer incorrectly claims no such module exists.",
+        "reasoning": "The gold answer states there are 3 such modules, but the generated answer incorrectly claims no module matches the criteria.",
         "cites_gold_module": false
       },
       "dense": {
         "correct": false,
         "score": 0.0,
-        "reasoning": "The gold answer states there are 3 modules, but the generated answer incorrectly claims no 12-ECTS modules exist.",
+        "reasoning": "The gold answer states there are 3 modules with 12 ECTS requiring 6 hours attendance, but the generated answer incorrectly claims no 12-ECTS modules exist.",
         "cites_gold_module": false
       },
       "hybrid": {
         "correct": false,
         "score": 0.0,
-        "reasoning": "The generated answer fails to identify the three correct modules and instead claims no module matches, contradicting the gold answer.",
+        "reasoning": "The gold answer states there are 3 specific 12-ECTS modules requiring 6 hours of attendance per week, but the generated answer incorrectly claims it cannot determine this from the context.",
         "cites_gold_module": false
       }
     }
@@ -387,19 +387,19 @@
       "bm25": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly concludes that no courses meet the criteria, matching the gold answer 'None'.",
+        "reasoning": "The generated answer correctly concludes that zero courses meet the criteria, matching the gold answer 'None'.",
         "cites_gold_module": null
       },
       "dense": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly concludes that 0 courses meet the criteria, matching the gold answer 'None'.",
+        "reasoning": "The generated answer correctly concludes that no courses meet the criteria, matching the gold answer 'None'.",
         "cites_gold_module": null
       },
       "hybrid": {
-        "correct": false,
-        "score": 0.0,
-        "reasoning": "The gold answer states 'None', meaning no courses meet the criteria, but the generated answer incorrectly lists 4 courses.",
+        "correct": true,
+        "score": 1.0,
+        "reasoning": "The generated answer correctly concludes that no courses meet the criteria, matching the gold answer 'None'.",
         "cites_gold_module": null
       }
     }
@@ -426,20 +426,20 @@
       "bm25": {
         "correct": false,
         "score": 0.4,
-        "reasoning": "The generated answer only includes two correct modules (Special Topics for Master I and II) but omits five others listed in the gold answer, and incorrectly includes Practical Course in Advanced Topics in Computer Science which is not in the gold answer.",
-        "cites_gold_module": true
+        "reasoning": "The generated answer omits several modules listed in the gold answer (Seminar on Special Topics in Computer Science for Master, Scientific Working and Teaching, Mobile and Distributed Systems, Practical Course on Innovative Mobile Business Applications, Practical Course on iOS Development) and includes an incorrect module (Practical Course in Advanced Topics in Computer Science).",
+        "cites_gold_module": false
       },
       "dense": {
         "correct": false,
         "score": 0.0,
-        "reasoning": "The generated answer lists entirely different modules (e.g., Database Systems II, Formal Techniques) that are not in the gold answer, and omits all the correct modules from the gold answer.",
+        "reasoning": "The generated answer lists entirely different modules than the gold answer, none of which match the correct set of 6-ECTS modules offered in both WiSe and SoSe.",
         "cites_gold_module": false
       },
       "hybrid": {
         "correct": false,
         "score": 0.3,
-        "reasoning": "The generated answer only lists two modules, while the gold answer includes seven modules, making it incomplete.",
-        "cites_gold_module": true
+        "reasoning": "The generated answer only lists two modules, while the gold answer includes seven modules, so it is incomplete.",
+        "cites_gold_module": false
       }
     }
   },
@@ -460,19 +460,19 @@
       "bm25": {
         "correct": false,
         "score": 0.0,
-        "reasoning": "The generated answer lists different modules than the gold answer, which specifies 'Seminar on Special Topics in Computer Science for Master and Scientific Working and Teaching' as the only 6-ECTS unmarked module.",
+        "reasoning": "The generated answer fails to provide the specific module names from the gold answer and instead claims inability to answer, which is incorrect.",
         "cites_gold_module": false
       },
       "dense": {
         "correct": false,
         "score": 0.0,
-        "reasoning": "The gold answer specifies a module that is unmarked, but the generated answer incorrectly claims no modules are unmarked and refuses to answer.",
+        "reasoning": "The gold answer specifies only two modules (Seminar on Special Topics in Computer Science for Master and Scientific Working and Teaching) as unmarked 6-ECTS modules, but the generated answer lists 19 modules, which is factually incorrect.",
         "cites_gold_module": false
       },
       "hybrid": {
         "correct": false,
         "score": 0.0,
-        "reasoning": "The gold answer lists only two modules, but the generated answer lists many more, including several that are not mentioned in the gold answer, making it factually incorrect.",
+        "reasoning": "The gold answer lists only two modules, but the generated answer lists many more, including incorrect ones.",
         "cites_gold_module": false
       }
     }
@@ -495,8 +495,8 @@
       "bm25": {
         "correct": false,
         "score": 0.0,
-        "reasoning": "The generated answer incorrectly states that no Special Topics modules provide exactly 3 ECTS, while the gold answer lists three such modules.",
-        "cites_gold_module": true
+        "reasoning": "The gold answer lists three modules with exactly 3 ECTS, but the generated answer incorrectly states that none provide exactly 3 ECTS.",
+        "cites_gold_module": false
       },
       "dense": {
         "correct": false,
@@ -507,8 +507,8 @@
       "hybrid": {
         "correct": false,
         "score": 0.0,
-        "reasoning": "The generated answer incorrectly states that no Special Topics modules provide exactly 3 ECTS, contradicting the gold answer which lists three such modules.",
-        "cites_gold_module": true
+        "reasoning": "The generated answer incorrectly states that no Special Topics modules provide exactly 3 ECTS, while the gold answer lists three such modules.",
+        "cites_gold_module": false
       }
     }
   },
@@ -525,19 +525,19 @@
       "bm25": {
         "correct": false,
         "score": 0.0,
-        "reasoning": "The generated answer incorrectly identifies 'Multimedia Teaching and Learning Systems' instead of the gold answer 'Master Thesis and Examination'.",
+        "reasoning": "The gold answer specifies 'Master Thesis and Examination' as the module that doesn't need to be attended, but the generated answer incorrectly states that no module is described as not needing attendance.",
         "cites_gold_module": false
       },
       "dense": {
         "correct": false,
         "score": 0.0,
-        "reasoning": "The gold answer specifies 'Master Thesis and Examination' as the module that doesn't need to be attended, but the generated answer incorrectly states it cannot determine the answer.",
+        "reasoning": "The gold answer specifies 'Master Thesis and Examination' as the module that doesn't need to be attended, but the generated answer incorrectly claims the question cannot be answered.",
         "cites_gold_module": false
       },
       "hybrid": {
         "correct": false,
         "score": 0.0,
-        "reasoning": "The gold answer specifies 'Master Thesis and Examination' as the module that doesn't need to be attended, but the generated answer incorrectly states that no module from the context fits this description.",
+        "reasoning": "The gold answer specifies 'Master Thesis and Examination' as the module that doesn't need to be attended, but the generated answer incorrectly states no such module exists.",
         "cites_gold_module": false
       }
     }
@@ -551,21 +551,21 @@
     "answerable": true,
     "judgments": {
       "bm25": {
-        "correct": true,
-        "score": 1.0,
-        "reasoning": "The generated answer correctly states that no module has 8 hours of attendance per week, matching the gold answer 'None'.",
+        "correct": false,
+        "score": 0.0,
+        "reasoning": "The gold answer states 'None', meaning no module matches the criteria, but the generated answer fabricates a specific module, which is factually incorrect.",
         "cites_gold_module": null
       },
       "dense": {
         "correct": false,
         "score": 0.0,
-        "reasoning": "The gold answer states 'None', meaning no module matches, but the generated answer fabricates a specific module, which is factually incorrect.",
+        "reasoning": "The gold answer states 'None', meaning no module matches the criteria, but the generated answer fabricates a specific module, which is factually incorrect.",
         "cites_gold_module": null
       },
       "hybrid": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly concludes that no module has 8 hours of attendance per week, matching the gold answer 'None'.",
+        "reasoning": "The generated answer correctly states that no module meets the criterion, matching the gold answer 'None'.",
         "cites_gold_module": null
       }
     }
@@ -581,13 +581,13 @@
       "bm25": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly states that no modules are taught in French, matching the gold answer 'None'.",
+        "reasoning": "The generated answer correctly states that no modules meet the criteria, matching the gold answer 'None'.",
         "cites_gold_module": null
       },
       "dense": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly states that no modules are taught in French, matching the gold answer 'None'.",
+        "reasoning": "The generated answer correctly states that no modules meet the criteria, matching the gold answer 'None'.",
         "cites_gold_module": null
       },
       "hybrid": {
@@ -611,19 +611,19 @@
       "bm25": {
         "correct": false,
         "score": 0.0,
-        "reasoning": "The generated answer incorrectly identifies a different module and misstates the teaching language, while the gold answer specifies 'Knowledge Discovery in Databases I'.",
+        "reasoning": "The generated answer incorrectly identifies a different module and fails to mention the correct module 'Knowledge Discovery in Databases I'.",
         "cites_gold_module": false
       },
       "dense": {
         "correct": false,
         "score": 0.0,
-        "reasoning": "The generated answer does not mention 'Knowledge Discovery in Databases I' as taught only in English, and instead incorrectly states that no module is taught only in English.",
+        "reasoning": "The generated answer incorrectly identifies a different module, while the gold answer specifies 'Knowledge Discovery in Databases I' as the module taught only in English.",
         "cites_gold_module": false
       },
       "hybrid": {
         "correct": false,
         "score": 0.0,
-        "reasoning": "The gold answer specifies 'Knowledge Discovery in Databases I' as taught only in English, but the generated answer incorrectly states that no modules are taught only in English.",
+        "reasoning": "The gold answer states that 'Knowledge Discovery in Databases I' is taught only in English, but the generated answer incorrectly claims no module is taught only in English.",
         "cites_gold_module": false
       }
     }
@@ -651,13 +651,13 @@
       "dense": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly identifies both modules listed in the gold answer.",
+        "reasoning": "The generated answer correctly identifies both modules (Mobile Communication and Sensor Networks) as listed in the gold answer.",
         "cites_gold_module": true
       },
       "hybrid": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly identifies both modules from the gold answer, with no factual errors or omissions.",
+        "reasoning": "The generated answer correctly identifies both modules from the gold answer.",
         "cites_gold_module": true
       }
     }
@@ -683,21 +683,21 @@
     "judgments": {
       "bm25": {
         "correct": false,
-        "score": 0.14,
-        "reasoning": "The generated answer lists only one module (Spatial, Temporal and Multimedia Databases) out of seven in the gold answer, missing six others.",
-        "cites_gold_module": true
+        "score": 0.0,
+        "reasoning": "The generated answer incorrectly lists only one module, while the gold answer lists seven modules that meet the criteria.",
+        "cites_gold_module": false
       },
       "dense": {
         "correct": false,
         "score": 0.14,
         "reasoning": "The generated answer only mentions one module (Software Engineering for Special Application Areas) while the gold answer lists seven modules, so it is incomplete.",
-        "cites_gold_module": true
+        "cites_gold_module": false
       },
       "hybrid": {
         "correct": false,
         "score": 0.14,
-        "reasoning": "The generated answer includes only one correct module (Spatial, Temporal and Multimedia Databases) from the gold list, omits six others, and incorrectly adds Multimedia Teaching and Learning Systems which is not in the gold answer.",
-        "cites_gold_module": true
+        "reasoning": "The generated answer only lists one correct module (Spatial, Temporal and Multimedia Databases) and incorrectly includes Multimedia Teaching and Learning Systems, while missing six other modules from the gold answer.",
+        "cites_gold_module": false
       }
     }
   },
@@ -714,20 +714,20 @@
       "bm25": {
         "correct": false,
         "score": 0.0,
-        "reasoning": "The gold answer specifies a course on iOS development, but the generated answer incorrectly claims no such course exists.",
+        "reasoning": "The gold answer states there is a course on iOS development, which focuses on Apple devices, but the generated answer incorrectly claims there are no such courses.",
         "cites_gold_module": false
       },
       "dense": {
-        "correct": false,
-        "score": 0.0,
-        "reasoning": "The gold answer specifies a course on iOS Development, but the generated answer incorrectly claims no information is available.",
-        "cites_gold_module": false
+        "correct": true,
+        "score": 1.0,
+        "reasoning": "The generated answer correctly identifies the course from the gold answer and provides accurate additional details without contradicting it.",
+        "cites_gold_module": true
       },
       "hybrid": {
-        "correct": false,
-        "score": 0.0,
-        "reasoning": "The gold answer specifies a course on iOS development, but the generated answer incorrectly claims no such course exists.",
-        "cites_gold_module": false
+        "correct": true,
+        "score": 1.0,
+        "reasoning": "The generated answer correctly identifies the course and provides accurate details matching the gold answer.",
+        "cites_gold_module": true
       }
     }
   },
@@ -751,20 +751,20 @@
     "judgments": {
       "bm25": {
         "correct": false,
-        "score": 0.0,
-        "reasoning": "The generated answer lists INF-DSI and INF-KRR modules, not the VT courses (VT 1, VT 6, VT 7, VT 8, VT 9, VT 10) specified in the gold answer.",
+        "score": 0.17,
+        "reasoning": "Generated answer only includes VT 10, missing VT 1, VT 6, VT 7, VT 8, and VT 9 from the gold answer.",
         "cites_gold_module": false
       },
       "dense": {
         "correct": false,
-        "score": 0.0,
-        "reasoning": "The generated answer only lists VT 6, missing VT 1, VT 7, VT 8, VT 9, and VT 10 that are required by the gold answer.",
-        "cites_gold_module": true
+        "score": 0.5,
+        "reasoning": "The generated answer correctly lists VT 1, VT 6, and VT 7 but omits VT 8, VT 9, and VT 10, making it incomplete.",
+        "cites_gold_module": false
       },
       "hybrid": {
         "correct": false,
         "score": 0.0,
-        "reasoning": "The generated answer lists VP courses instead of the required VT courses, and does not include any of the VT courses from the gold answer.",
+        "reasoning": "The generated answer includes VP 2, which is not a VT course, and omits VT 1, VT 6, VT 7, VT 8, and VT 9, so it is factually incorrect and incomplete.",
         "cites_gold_module": false
       }
     }
@@ -782,7 +782,7 @@
       "bm25": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly states that Human Computation is scheduled for the 1st semester, matching the gold answer.",
+        "reasoning": "The generated answer correctly states the 1st semester, matching the gold answer exactly.",
         "cites_gold_module": true
       },
       "dense": {
@@ -794,7 +794,7 @@
       "hybrid": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly states that Human Computation is scheduled for the 1st semester for INF-M-120 students, matching the gold answer.",
+        "reasoning": "The generated answer correctly states the 1st semester, matching the gold answer exactly.",
         "cites_gold_module": true
       }
     }
@@ -818,13 +818,13 @@
       "dense": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly states the 2 ECTS for the seminar and 4 ECTS for the practical course, matching the gold answer.",
+        "reasoning": "The generated answer correctly states the 2 ECTS for the seminar and 4 ECTS for the practical course, matching the gold answer exactly.",
         "cites_gold_module": true
       },
       "hybrid": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly states the 2 ECTS for the seminar and 4 ECTS for the practical course, matching the gold answer exactly.",
+        "reasoning": "The generated answer correctly states the 2 ECTS for the seminar and 4 ECTS for the practical course, matching the gold answer.",
         "cites_gold_module": true
       }
     }
@@ -842,7 +842,7 @@
       "bm25": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly states the module takes 1 semester, matching the gold answer, and the extra details do not contradict it.",
+        "reasoning": "The generated answer correctly states the module duration as 1 semester, matching the gold answer.",
         "cites_gold_module": true
       },
       "dense": {
@@ -870,22 +870,22 @@
     "answerable": true,
     "judgments": {
       "bm25": {
-        "correct": true,
-        "score": 1.0,
-        "reasoning": "The generated answer correctly states 6 credit points, matching the gold answer exactly.",
+        "correct": false,
+        "score": 0.0,
+        "reasoning": "The generated answer claims no information is available, but the gold answer specifies 6 credit points.",
         "cites_gold_module": false
       },
       "dense": {
-        "correct": false,
-        "score": 0.0,
-        "reasoning": "The gold answer states 6 credit points, but the generated answer claims no information is available, which is factually incorrect.",
-        "cites_gold_module": false
+        "correct": true,
+        "score": 1.0,
+        "reasoning": "The generated answer correctly states 6 credit points, matching the gold answer despite extra detail.",
+        "cites_gold_module": true
       },
       "hybrid": {
         "correct": false,
         "score": 0.0,
-        "reasoning": "The gold answer states 6 credit points, but the generated answer claims no information is available, which is factually incorrect.",
-        "cites_gold_module": false
+        "reasoning": "The gold answer states 6 credit points, but the generated answer claims 5 ECTS credits, which is factually incorrect.",
+        "cites_gold_module": true
       }
     }
   },
@@ -908,7 +908,7 @@
       "dense": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly states 12 ECTS credits, matching the gold answer exactly.",
+        "reasoning": "The generated answer correctly states 12 ECTS, matching the gold answer exactly.",
         "cites_gold_module": true
       },
       "hybrid": {
@@ -938,13 +938,13 @@
       "dense": {
         "correct": false,
         "score": 0.0,
-        "reasoning": "The generated answer states 7 ECTS, but the gold answer specifies 6 ECTS, so it is factually incorrect.",
+        "reasoning": "The generated answer states 7 ECTS, which contradicts the gold answer of 6 ECTS.",
         "cites_gold_module": true
       },
       "hybrid": {
         "correct": false,
         "score": 0.0,
-        "reasoning": "The generated answer states 7 ECTS, but the gold answer specifies 6 ECTS.",
+        "reasoning": "The generated answer states 7 ECTS, but the gold answer specifies 6 ECTS, so it is factually incorrect.",
         "cites_gold_module": true
       }
     }
@@ -962,7 +962,7 @@
       "bm25": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly states 3 ECTS, matching the gold answer exactly.",
+        "reasoning": "The generated answer correctly states 3 ECTS credits, matching the gold answer exactly.",
         "cites_gold_module": true
       },
       "dense": {
@@ -974,7 +974,7 @@
       "hybrid": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly states 3 ECTS, matching the gold answer exactly.",
+        "reasoning": "The generated answer correctly states 3 ECTS credits, matching the gold answer exactly.",
         "cites_gold_module": true
       }
     }
@@ -992,7 +992,7 @@
       "bm25": {
         "correct": false,
         "score": 0.0,
-        "reasoning": "The gold answer states 900 hours, but the generated answer incorrectly estimates 625-750 hours, which is factually wrong.",
+        "reasoning": "The gold answer specifies 900 hours, but the generated answer gives a range of 625-750 hours, which is factually incorrect.",
         "cites_gold_module": true
       },
       "dense": {
@@ -1004,7 +1004,7 @@
       "hybrid": {
         "correct": false,
         "score": 0.0,
-        "reasoning": "The gold answer specifies 900 hours, but the generated answer gives a range of 625-750 hours, which is factually incorrect.",
+        "reasoning": "The gold answer states 900 hours, but the generated answer incorrectly claims the information is unavailable.",
         "cites_gold_module": true
       }
     }
@@ -1028,13 +1028,13 @@
       "dense": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly states the duration is 1 semester, matching the gold answer.",
+        "reasoning": "The generated answer correctly states the duration as 1 semester, matching the gold answer.",
         "cites_gold_module": true
       },
       "hybrid": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly states that the module takes 1 semester, matching the gold answer.",
+        "reasoning": "The generated answer correctly states the duration is 1 semester, matching the gold answer.",
         "cites_gold_module": true
       }
     }
@@ -1052,19 +1052,19 @@
       "bm25": {
         "correct": false,
         "score": 0.0,
-        "reasoning": "The generated answer claims it cannot determine the total hours, but the gold answer states 'About 900 hours', so the generated answer is factually incorrect.",
+        "reasoning": "The generated answer claims the total hours cannot be determined, but the gold answer states 'About 900 hours', so it is factually incorrect.",
         "cites_gold_module": true
       },
       "dense": {
         "correct": false,
         "score": 0.0,
-        "reasoning": "The generated answer incorrectly states that the total hours cannot be determined, while the gold answer specifies 'About 900 hours'.",
+        "reasoning": "The generated answer incorrectly claims the total hours cannot be determined, while the gold answer states it is about 900 hours.",
         "cites_gold_module": true
       },
       "hybrid": {
         "correct": false,
         "score": 0.0,
-        "reasoning": "The generated answer claims the information is unavailable, but the gold answer provides a specific total of about 900 hours, so the generated answer is factually incorrect.",
+        "reasoning": "The gold answer states 'About 900 hours', but the generated answer incorrectly claims the information is unavailable.",
         "cites_gold_module": true
       }
     }
@@ -1082,19 +1082,19 @@
       "bm25": {
         "correct": false,
         "score": 0.0,
-        "reasoning": "The gold answer specifies 4 hours a week, but the generated answer gives different attendance figures (30 hours per component) and does not mention the required weekly attendance of 4 hours.",
+        "reasoning": "The gold answer specifies 4 hours a week, but the generated answer gives different attendance figures (30 hours total per component) and does not state the required weekly attendance.",
         "cites_gold_module": true
       },
       "dense": {
         "correct": false,
         "score": 0.0,
-        "reasoning": "The gold answer states 4 hours a week, but the generated answer incorrectly splits the module into two components and gives different attendance figures, failing to match the required weekly attendance.",
+        "reasoning": "The gold answer states 4 hours a week, but the generated answer incorrectly gives 2 hours per week for the Individual Practical Course and claims no attendance for the Team Practical Course.",
         "cites_gold_module": true
       },
       "hybrid": {
         "correct": false,
         "score": 0.0,
-        "reasoning": "The gold answer states 4 hours a week, but the generated answer gives 30 hours per semester for one component and omits the required weekly attendance.",
+        "reasoning": "The gold answer states 4 hours a week, but the generated answer incorrectly gives 2 SWS (30 hours total per semester) for the individual component and does not mention the required 4 hours weekly attendance.",
         "cites_gold_module": true
       }
     }
@@ -1110,22 +1110,22 @@
     "answerable": true,
     "judgments": {
       "bm25": {
-        "correct": false,
-        "score": 0.0,
-        "reasoning": "The gold answer specifies Prof. Dr. Claudia Linnhoff-Popien, but the generated answer incorrectly claims no information is available.",
-        "cites_gold_module": false
+        "correct": true,
+        "score": 1.0,
+        "reasoning": "The generated answer correctly identifies Prof. Dr. Claudia Linnhoff-Popien as responsible for Sensor Networks, matching the gold answer exactly.",
+        "cites_gold_module": true
       },
       "dense": {
-        "correct": false,
-        "score": 0.0,
-        "reasoning": "The gold answer specifies Prof. Dr. Claudia Linnhoff-Popien, but the generated answer incorrectly claims no information is available.",
-        "cites_gold_module": false
+        "correct": true,
+        "score": 1.0,
+        "reasoning": "The generated answer correctly identifies Prof. Dr. Claudia Linnhoff-Popien as responsible for Sensor Networks, matching the gold answer exactly.",
+        "cites_gold_module": true
       },
       "hybrid": {
-        "correct": false,
-        "score": 0.0,
-        "reasoning": "The generated answer claims no knowledge, but the gold answer provides a specific responsible person, so the generated answer is factually incorrect.",
-        "cites_gold_module": false
+        "correct": true,
+        "score": 1.0,
+        "reasoning": "The generated answer correctly identifies Prof. Dr. Claudia Linnhoff-Popien as responsible for Sensor Networks, matching the gold answer exactly.",
+        "cites_gold_module": true
       }
     }
   },
@@ -1149,13 +1149,13 @@
       "dense": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly states that the answer is not possible, matching the gold answer's indication of unanswerability.",
+        "reasoning": "The generated answer correctly states it cannot determine the reason, matching the gold answer's 'Answer not possible'.",
         "cites_gold_module": null
       },
       "hybrid": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly indicates that the question cannot be answered, matching the gold answer's 'Answer not possible'.",
+        "reasoning": "The generated answer correctly states that the question cannot be answered, matching the gold answer's 'Answer not possible'.",
         "cites_gold_module": null
       }
     }
@@ -1179,13 +1179,13 @@
       "dense": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly states 'Yes' and provides additional supporting detail, matching the gold answer's factual correctness.",
+        "reasoning": "The generated answer correctly confirms the retry possibility and adds relevant details without contradicting the gold answer.",
         "cites_gold_module": true
       },
       "hybrid": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly states 'Yes' and provides additional accurate context, matching the gold answer's factual correctness.",
+        "reasoning": "The generated answer correctly confirms the ability to retry the course next year, matching the gold answer's factual content.",
         "cites_gold_module": true
       }
     }
@@ -1201,22 +1201,22 @@
     "answerable": true,
     "judgments": {
       "bm25": {
-        "correct": false,
-        "score": 0.0,
-        "reasoning": "The generated answer claims no information is available, but the gold answer specifies the 2nd semester, so it is factually incorrect.",
-        "cites_gold_module": false
+        "correct": true,
+        "score": 1.0,
+        "reasoning": "The generated answer correctly states that INF-ITM is offered in the 2nd semester for INF-M-120, matching the gold answer.",
+        "cites_gold_module": true
       },
       "dense": {
-        "correct": false,
-        "score": 0.0,
-        "reasoning": "The gold answer specifies '2nd semester' without qualification, but the generated answer introduces alternative semesters (1st and 3rd) not present in the gold answer, making it factually incorrect.",
-        "cites_gold_module": false
+        "correct": true,
+        "score": 1.0,
+        "reasoning": "The generated answer correctly states the 2nd semester, matching the gold answer.",
+        "cites_gold_module": true
       },
       "hybrid": {
-        "correct": false,
-        "score": 0.0,
-        "reasoning": "The gold answer specifies '2nd semester' without qualification, but the generated answer introduces an alternative '1st semester' option, which is factually incorrect relative to the gold answer.",
-        "cites_gold_module": false
+        "correct": true,
+        "score": 1.0,
+        "reasoning": "The generated answer correctly states the 2nd semester, matching the gold answer exactly.",
+        "cites_gold_module": true
       }
     }
   },
@@ -1239,7 +1239,7 @@
       "dense": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly states WiSe, matching the gold answer.",
+        "reasoning": "The generated answer correctly states that Declarative Languages I is offered in WiSe (winter semester), matching the gold answer.",
         "cites_gold_module": true
       },
       "hybrid": {
@@ -1269,13 +1269,13 @@
       "dense": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly states SoSe (summer semester), matching the gold answer.",
+        "reasoning": "The generated answer correctly states that Declarative Languages II is offered in SoSe (summer semester), matching the gold answer.",
         "cites_gold_module": true
       },
       "hybrid": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly states SoSe, matching the gold answer.",
+        "reasoning": "The generated answer correctly states that Declarative Languages II is offered in SoSe, matching the gold answer.",
         "cites_gold_module": true
       }
     }
@@ -1293,13 +1293,13 @@
       "bm25": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly confirms availability during winter, matching the gold answer.",
+        "reasoning": "The generated answer correctly confirms availability during winter, matching the gold answer's factual content.",
         "cites_gold_module": true
       },
       "dense": {
         "correct": false,
         "score": 0.0,
-        "reasoning": "The gold answer states 'Yes', but the generated answer incorrectly claims it doesn't know and that MSE is not mentioned, which is factually wrong.",
+        "reasoning": "The gold answer states 'Yes', but the generated answer incorrectly claims it doesn't know and that no information is available, despite the context likely supporting the correct answer.",
         "cites_gold_module": false
       },
       "hybrid": {
@@ -1363,9 +1363,9 @@
         "cites_gold_module": true
       },
       "hybrid": {
-        "correct": false,
-        "score": 0.0,
-        "reasoning": "The gold answer is a definitive 'No', but the generated answer says 'I don't know', which is factually incorrect.",
+        "correct": true,
+        "score": 1.0,
+        "reasoning": "The generated answer correctly indicates that WP2 is not part of the bachelor program, matching the gold answer 'No'.",
         "cites_gold_module": false
       }
     }
@@ -1413,19 +1413,19 @@
       "bm25": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly states that there are no entry requirements, matching the gold answer.",
+        "reasoning": "The generated answer correctly states there are no entry requirements, matching the gold answer.",
         "cites_gold_module": true
       },
       "dense": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly states 'none' as the entry requirement, matching the gold answer exactly.",
+        "reasoning": "The generated answer correctly states that there are no entry requirements, matching the gold answer.",
         "cites_gold_module": true
       },
       "hybrid": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly states 'none' as the entry requirement, matching the gold answer exactly.",
+        "reasoning": "The generated answer correctly states that there are no entry requirements, matching the gold answer exactly.",
         "cites_gold_module": true
       }
     }
@@ -1473,7 +1473,7 @@
       "bm25": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer matches the gold answer exactly in content: oral examination of 15-30 minutes.",
+        "reasoning": "The generated answer correctly states the examination is oral and lasts 15-30 minutes, matching the gold answer.",
         "cites_gold_module": true
       },
       "dense": {
@@ -1485,7 +1485,7 @@
       "hybrid": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer matches the gold answer exactly in content, stating the same examination type and duration.",
+        "reasoning": "The generated answer matches the gold answer factually, stating the same examination type and duration.",
         "cites_gold_module": true
       }
     }
@@ -1503,19 +1503,19 @@
       "bm25": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly identifies the course name as 'Practical Course on Automotive Technologies', matching the gold answer exactly.",
+        "reasoning": "The generated answer correctly states the course name as 'Practical Course on Automotive Technologies', matching the gold answer exactly.",
         "cites_gold_module": true
       },
       "dense": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly identifies the course name as 'Practical Course on Automotive Technologies', matching the gold answer exactly.",
+        "reasoning": "The generated answer matches the gold answer exactly, including the course code.",
         "cites_gold_module": true
       },
       "hybrid": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly identifies the course name as 'Practical Course on Automotive Technologies', matching the gold answer exactly.",
+        "reasoning": "The generated answer matches the gold answer exactly, including the course code.",
         "cites_gold_module": true
       }
     }
@@ -1533,7 +1533,7 @@
       "bm25": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly states the 26-week master thesis and 20-40 minute oral examination, matching the gold answer factually.",
+        "reasoning": "The generated answer correctly includes the 26-week master thesis and 20-40 minute oral examination, with additional detail that does not contradict the gold answer.",
         "cites_gold_module": true
       },
       "dense": {
@@ -1545,7 +1545,7 @@
       "hybrid": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly states the 26-week master thesis and 20-40 minute oral examination, matching the gold answer factually.",
+        "reasoning": "The generated answer correctly states the 26-week master thesis and the oral examination of 20-40 minutes, matching the gold answer factually.",
         "cites_gold_module": true
       }
     }
@@ -1573,9 +1573,9 @@
         "cites_gold_module": true
       },
       "hybrid": {
-        "correct": true,
-        "score": 1.0,
-        "reasoning": "The generated answer correctly states the module identifier as INF-RBP, matching the gold answer exactly.",
+        "correct": false,
+        "score": 0.0,
+        "reasoning": "[judge parse error] raw response: '{\"'",
         "cites_gold_module": true
       }
     }
@@ -1653,19 +1653,19 @@
       "bm25": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly identifies the examination type as 'Praxisleistung' (practical assignment), matching the gold answer.",
+        "reasoning": "The generated answer correctly identifies the examination type as Praxisleistung (practical assignment), matching the gold answer.",
         "cites_gold_module": true
       },
       "dense": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly identifies the examination type as Praxisleistung (practical assignment), matching the gold answer.",
+        "reasoning": "The generated answer correctly states the examination type as 'Praxisleistung' (practical assignment), matching the gold answer.",
         "cites_gold_module": true
       },
       "hybrid": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly states 'Praxisleistung (practical assignment)', which matches the gold answer's description.",
+        "reasoning": "The generated answer correctly states the examination type as 'Praxisleistung' (practical assignment), matching the gold answer exactly.",
         "cites_gold_module": true
       }
     }
@@ -1689,7 +1689,7 @@
       "dense": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly states 6 hours per week, matching the gold answer, with only minor phrasing differences.",
+        "reasoning": "The generated answer correctly states 6 hours per week, matching the gold answer.",
         "cites_gold_module": true
       },
       "hybrid": {
@@ -1713,13 +1713,13 @@
       "bm25": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly covers all database types from the gold answer (multimedia, spatial, time series/sequence) and adds extra detail without factual error.",
+        "reasoning": "The generated answer correctly lists all database types from the gold answer (multimedia, spatial, time series/sequence) with no factual errors or omissions.",
         "cites_gold_module": true
       },
       "dense": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly lists all database types from the gold answer (multimedia, spatial, time series/sequence) with no factual errors or omissions.",
+        "reasoning": "The generated answer correctly lists multimedia objects, spatial objects, and time series/sequence data, matching the gold answer's coverage of complex structured objects.",
         "cites_gold_module": true
       },
       "hybrid": {
@@ -1741,21 +1741,21 @@
     "answerable": true,
     "judgments": {
       "bm25": {
-        "correct": true,
-        "score": 1.0,
-        "reasoning": "The generated answer correctly states German and English, matching the gold answer exactly.",
-        "cites_gold_module": true
+        "correct": false,
+        "score": 0.0,
+        "reasoning": "The gold answer specifies 'German, English', but the generated answer incorrectly claims no information is available.",
+        "cites_gold_module": false
       },
       "dense": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly states that the module can be taught in German and English, matching the gold answer exactly.",
+        "reasoning": "The generated answer correctly identifies German and English as the languages, matching the gold answer.",
         "cites_gold_module": true
       },
       "hybrid": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly states German and English, matching the gold answer exactly.",
+        "reasoning": "The generated answer correctly states that MTLS can be taught in German and English, matching the gold answer exactly.",
         "cites_gold_module": true
       }
     }
@@ -1779,13 +1779,13 @@
       "dense": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer matches the gold answer factually, including both required prior knowledge items.",
+        "reasoning": "The generated answer matches the gold answer exactly in content, including the course code INF-MK which is an acceptable addition.",
         "cites_gold_module": true
       },
       "hybrid": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer matches the gold answer exactly in factual content.",
+        "reasoning": "The generated answer matches the gold answer exactly in content.",
         "cites_gold_module": true
       }
     }
@@ -1801,22 +1801,22 @@
     "answerable": true,
     "judgments": {
       "bm25": {
-        "correct": false,
-        "score": 0.0,
-        "reasoning": "The gold answer provides a specific provider, but the generated answer incorrectly claims no information is available.",
-        "cites_gold_module": false
+        "correct": true,
+        "score": 1.0,
+        "reasoning": "The generated answer matches the gold answer factually, including all key entities and the module code, with only minor phrasing differences.",
+        "cites_gold_module": true
       },
       "dense": {
-        "correct": false,
-        "score": 0.0,
-        "reasoning": "The gold answer provides the provider, but the generated answer incorrectly claims no information is available.",
-        "cites_gold_module": false
+        "correct": true,
+        "score": 1.0,
+        "reasoning": "The generated answer matches the gold answer factually, including all key entities and the additional code [INF-MK] which does not contradict correctness.",
+        "cites_gold_module": true
       },
       "hybrid": {
-        "correct": false,
-        "score": 0.0,
-        "reasoning": "The gold answer provides a specific provider, but the generated answer incorrectly claims no information is available.",
-        "cites_gold_module": false
+        "correct": true,
+        "score": 1.0,
+        "reasoning": "The generated answer matches the gold answer factually, including all key entities and the additional code [INF-MK] which does not contradict correctness.",
+        "cites_gold_module": true
       }
     }
   },
@@ -1833,13 +1833,13 @@
       "bm25": {
         "correct": false,
         "score": 0.0,
-        "reasoning": "The gold answer states 'No specifics', but the generated answer fabricates detailed specifics, which is factually incorrect.",
+        "reasoning": "The gold answer indicates no specifics are needed, but the generated answer fabricates detailed module information.",
         "cites_gold_module": true
       },
       "dense": {
         "correct": false,
         "score": 0.0,
-        "reasoning": "The gold answer states 'No specifics', meaning the question is unanswerable, but the generated answer fabricates detailed specifics.",
+        "reasoning": "The gold answer states 'No specifics', but the generated answer fabricates detailed specifics, which is factually incorrect.",
         "cites_gold_module": true
       },
       "hybrid": {
@@ -1893,7 +1893,7 @@
       "bm25": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly identifies Prof. Dr. Christian Böhm as responsible for Database Systems II, matching the gold answer exactly.",
+        "reasoning": "The generated answer correctly identifies Prof. Dr. Christian Böhm as the responsible person for Database Systems II, matching the gold answer exactly.",
         "cites_gold_module": true
       },
       "dense": {
@@ -1929,7 +1929,7 @@
       "dense": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly identifies Prof. Dr. Hans Jürgen Ohlbach as responsible for KRR, matching the gold answer exactly.",
+        "reasoning": "The generated answer correctly identifies Prof. Dr. Hans Jürgen Ohlbach as the responsible person for KRR, matching the gold answer exactly.",
         "cites_gold_module": true
       },
       "hybrid": {
@@ -1959,13 +1959,13 @@
       "dense": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly identifies Prof. Dr. Claudia Linnhoff-Popien as responsible for Mobile Communication, matching the gold answer exactly.",
+        "reasoning": "The generated answer correctly identifies Prof. Dr. Claudia Linnhoff-Popien as the responsible person, matching the gold answer exactly.",
         "cites_gold_module": true
       },
       "hybrid": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly identifies Prof. Dr. Claudia Linnhoff-Popien as responsible for Mobile Communication, matching the gold answer exactly.",
+        "reasoning": "The generated answer correctly identifies Prof. Dr. Claudia Linnhoff-Popien as the responsible person, matching the gold answer exactly.",
         "cites_gold_module": true
       }
     }
@@ -1989,18 +1989,18 @@
         "correct": false,
         "score": 0.33,
         "reasoning": "The generated answer only mentions one of the three courses from the gold answer, missing Managing Massive Multiplayer Online Games and Knowledge Discovery in Databases II.",
-        "cites_gold_module": true
+        "cites_gold_module": false
       },
       "dense": {
         "correct": false,
         "score": 0.33,
         "reasoning": "The generated answer only mentions one of the three courses from the gold answer, missing Managing Massive Multiplayer Online Games and Knowledge Discovery in Databases I.",
-        "cites_gold_module": true
+        "cites_gold_module": false
       },
       "hybrid": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer lists all three courses from the gold answer with correct module codes.",
+        "reasoning": "The generated answer lists all three courses from the gold answer with matching module codes, which is factually correct and complete.",
         "cites_gold_module": true
       }
     }
@@ -2051,20 +2051,20 @@
       "bm25": {
         "correct": false,
         "score": 0.5,
-        "reasoning": "The generated answer correctly states the languages for KDD I and Knowledge Representation and Reasoning, but incorrectly claims no information is available for KDD II, whereas the gold answer specifies it is taught in German and English.",
-        "cites_gold_module": true
+        "reasoning": "The generated answer correctly states the languages for KDD I and Knowledge Representation and Reasoning, but incorrectly claims no information about KDD II, whereas the gold answer specifies it is taught in German and English.",
+        "cites_gold_module": false
       },
       "dense": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer matches the gold answer factually, stating the same languages for each course.",
+        "reasoning": "The generated answer matches the gold answer exactly in factual content for all three modules.",
         "cites_gold_module": true
       },
       "hybrid": {
         "correct": false,
         "score": 0.5,
-        "reasoning": "The generated answer correctly states KDD I and Knowledge Representation and Reasoning but fails to mention KDD II's languages, claiming no context, while gold answer specifies KDD II is taught in German and English.",
-        "cites_gold_module": true
+        "reasoning": "The generated answer correctly states KDD I is in English and Knowledge Representation and Reasoning is in German/English, but fails to mention KDD II's languages (German and English) and instead claims no context is available.",
+        "cites_gold_module": false
       }
     }
   },
@@ -2088,13 +2088,13 @@
       "dense": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly states that both modules share the same responsible professor, matching the gold answer exactly.",
+        "reasoning": "The generated answer correctly states that both modules share the same responsible professor, Prof. PhD Martin Hofmann, matching the gold answer.",
         "cites_gold_module": true
       },
       "hybrid": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly states that both modules share Prof. PhD Martin Hofmann as the responsible professor, matching the gold answer exactly.",
+        "reasoning": "The generated answer correctly states that both modules share the same responsible professor, Prof. PhD Martin Hofmann, matching the gold answer.",
         "cites_gold_module": true
       }
     }
@@ -2111,21 +2111,21 @@
     "answerable": true,
     "judgments": {
       "bm25": {
-        "correct": false,
-        "score": 0.0,
-        "reasoning": "The generated answer incorrectly states 'No' when the gold answer confirms both modules have the same credit value of 6 ECTS.",
+        "correct": true,
+        "score": 1.0,
+        "reasoning": "The generated answer correctly states that both modules have the same total credit value of 6 ECTS, matching the gold answer.",
         "cites_gold_module": true
       },
       "dense": {
-        "correct": true,
-        "score": 1.0,
-        "reasoning": "The generated answer correctly states that both modules have the same credit value of 6 ECTS, matching the gold answer.",
+        "correct": false,
+        "score": 0.0,
+        "reasoning": "The generated answer incorrectly states 'No' when the gold answer confirms they have the same credit value.",
         "cites_gold_module": true
       },
       "hybrid": {
-        "correct": true,
-        "score": 1.0,
-        "reasoning": "The generated answer correctly states both modules have 6 ECTS, matching the gold answer despite initially saying 'no'.",
+        "correct": false,
+        "score": 0.0,
+        "reasoning": "The generated answer incorrectly states 'No' when the gold answer confirms both modules have the same credit value of 6 ECTS.",
         "cites_gold_module": true
       }
     }
@@ -2142,16 +2142,16 @@
     "answerable": true,
     "judgments": {
       "bm25": {
-        "correct": true,
-        "score": 1.0,
-        "reasoning": "The generated answer matches the gold answer factually, stating the same professor and prior knowledge requirements.",
-        "cites_gold_module": true
+        "correct": false,
+        "score": 0.5,
+        "reasoning": "The generated answer correctly identifies the shared professor but incorrectly states that prior knowledge requirements differ, whereas the gold answer says both require basic calculus and basics of computer networks.",
+        "cites_gold_module": false
       },
       "dense": {
-        "correct": true,
-        "score": 1.0,
-        "reasoning": "The generated answer matches the gold answer factually, stating the same professor and prior knowledge requirements.",
-        "cites_gold_module": true
+        "correct": false,
+        "score": 0.0,
+        "reasoning": "The generated answer incorrectly claims MC is not in the context, while the gold answer confirms both modules exist and share the same professor and prior knowledge.",
+        "cites_gold_module": false
       },
       "hybrid": {
         "correct": true,
@@ -2175,19 +2175,19 @@
       "bm25": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly states the difference and matches the gold answer's factual content about semesters.",
+        "reasoning": "The generated answer correctly states the difference in recommended semesters and matches the gold answer factually.",
         "cites_gold_module": true
       },
       "dense": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly states the difference and matches the gold answer's factual content, including the semester numbers.",
+        "reasoning": "The generated answer correctly states the difference and matches the gold answer's semester recommendations.",
         "cites_gold_module": true
       },
       "hybrid": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly states the difference and matches the gold answer's semester assignments, with only minor extra detail that does not affect factual correctness.",
+        "reasoning": "The generated answer correctly states the difference in recommended semesters and matches the gold answer factually.",
         "cites_gold_module": true
       }
     }
@@ -2206,19 +2206,19 @@
       "bm25": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly states the enrollment semesters for both Declarative Languages I and II, matching the gold answer exactly.",
+        "reasoning": "The generated answer correctly states that Declarative Languages I is in semester 1 and Declarative Languages II is in semester 2, matching the gold answer.",
         "cites_gold_module": true
       },
       "dense": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly states the semesters for both Declarative Languages I and II, matching the gold answer.",
+        "reasoning": "The generated answer correctly states that Declarative Languages I is in semester 1 and Declarative Languages II is in semester 2, matching the gold answer.",
         "cites_gold_module": true
       },
       "hybrid": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly states the semesters for both Declarative Languages I and II, matching the gold answer.",
+        "reasoning": "The generated answer correctly states that Declarative Languages I is in semester 1 and Declarative Languages II is in semester 2, matching the gold answer factually.",
         "cites_gold_module": true
       }
     }
@@ -2246,25 +2246,25 @@
       "INF-STMDB"
     ],
     "gold_answer": "17",
-    "type": "multi-chunk",
+    "type": null,
     "answerable": true,
     "judgments": {
       "bm25": {
         "correct": false,
         "score": 0.0,
-        "reasoning": "The gold answer states 17 WP courses, but the generated answer incorrectly claims there are only two.",
+        "reasoning": "The gold answer states 17 WP courses, but the generated answer incorrectly claims only 3.",
         "cites_gold_module": false
       },
       "dense": {
         "correct": false,
         "score": 0.0,
-        "reasoning": "The gold answer states 17 WP courses, but the generated answer incorrectly claims only 1.",
-        "cites_gold_module": true
+        "reasoning": "The generated answer lists only 3 WP courses, but the gold answer states there are 17, so it is factually incorrect and incomplete.",
+        "cites_gold_module": false
       },
       "hybrid": {
         "correct": false,
         "score": 0.0,
-        "reasoning": "The gold answer states 17 WP courses, but the generated answer incorrectly claims it cannot determine the number.",
+        "reasoning": "The gold answer states 17 WP courses, but the generated answer incorrectly claims there are only 2.",
         "cites_gold_module": false
       }
     }
@@ -2285,19 +2285,19 @@
       "bm25": {
         "correct": false,
         "score": 0.0,
-        "reasoning": "The gold answer states 4 VT courses, but the generated answer claims only 1, which is factually incorrect.",
+        "reasoning": "The gold answer states 4 VT courses, but the generated answer incorrectly claims only 2.",
         "cites_gold_module": false
       },
       "dense": {
         "correct": false,
         "score": 0.0,
-        "reasoning": "The gold answer states there are 4 VT courses, but the generated answer incorrectly claims it cannot determine the number, which is factually wrong.",
+        "reasoning": "The gold answer states 4 VT courses, but the generated answer claims only 1, which is factually incorrect.",
         "cites_gold_module": false
       },
       "hybrid": {
         "correct": false,
         "score": 0.0,
-        "reasoning": "The generated answer claims only 1 VT course, but the gold answer states there are 4.",
+        "reasoning": "The generated answer states 2 VT courses, but the gold answer specifies 4, so it is factually incorrect.",
         "cites_gold_module": false
       }
     }
@@ -2316,19 +2316,19 @@
       "bm25": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer matches the gold answer factually, correctly stating the examination types and durations for both courses.",
+        "reasoning": "The generated answer matches the gold answer factually, correctly stating the oral exam for Practical Course IT-Security and the two options for IT Operations Lab.",
         "cites_gold_module": true
       },
       "dense": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer matches the gold answer factually, correctly stating the examination formats and durations for both courses.",
+        "reasoning": "The generated answer correctly states the examination formats for both courses, matching the gold answer exactly.",
         "cites_gold_module": true
       },
       "hybrid": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer matches the gold answer factually, correctly stating the examination types and durations for both courses.",
+        "reasoning": "The generated answer correctly states the examination formats for both courses, matching the gold answer exactly.",
         "cites_gold_module": true
       }
     }
@@ -2377,21 +2377,21 @@
     "answerable": true,
     "judgments": {
       "bm25": {
-        "correct": true,
-        "score": 1.0,
-        "reasoning": "The generated answer correctly states 18 ECTS total with 6 ECTS per module, matching the gold answer exactly.",
+        "correct": false,
+        "score": 0.0,
+        "reasoning": "The gold answer states each module provides 6 ECTS for a total of 18, but the generated answer incorrectly claims Logic and Specification provides 5 ECTS, leading to a total of 17.",
         "cites_gold_module": true
       },
       "dense": {
-        "correct": false,
-        "score": 0.0,
-        "reasoning": "The gold answer states each module provides 6 ECTS for a total of 18, but the generated answer incorrectly calculates Logic and Specification as 5 ECTS, leading to a wrong total of 17.",
+        "correct": true,
+        "score": 1.0,
+        "reasoning": "The generated answer correctly states 18 ECTS, matching the gold answer, despite internal confusion about component credits.",
         "cites_gold_module": true
       },
       "hybrid": {
         "correct": false,
         "score": 0.0,
-        "reasoning": "The gold answer states 18 ECTS, but the generated answer incorrectly calculates 17 ECTS due to misinterpreting the component credits for Logic and Specification.",
+        "reasoning": "The gold answer states 18 ECTS total, but the generated answer incorrectly calculates 17 ECTS by disregarding the authoritative module credit value.",
         "cites_gold_module": true
       }
     }
@@ -2410,8 +2410,8 @@
       "bm25": {
         "correct": false,
         "score": 0.0,
-        "reasoning": "The generated answer incorrectly states 3 CP for PCAT instead of 12 ECTS and fails to provide the correct total of 18 ECTS.",
-        "cites_gold_module": true
+        "reasoning": "The generated answer incorrectly states 9 ECTS instead of the correct 18 ECTS (12 from PCAT, 6 from Master Seminar).",
+        "cites_gold_module": false
       },
       "dense": {
         "correct": false,
@@ -2422,7 +2422,7 @@
       "hybrid": {
         "correct": false,
         "score": 0.0,
-        "reasoning": "The generated answer states 9 CP, but the gold answer specifies 18 ECTS (12 from PCAT and 6 from Master Seminar), so the total is factually incorrect.",
+        "reasoning": "The generated answer states 9 CP total, but the gold answer specifies 18 ECTS (12 from PCAT and 6 from Master Seminar), so the credit count is factually incorrect.",
         "cites_gold_module": true
       }
     }
@@ -2438,7 +2438,7 @@
       "bm25": {
         "correct": false,
         "score": 0.0,
-        "reasoning": "The gold answer indicates no answer, but the generated answer fabricates a list of courses with entry requirements, which is incorrect.",
+        "reasoning": "The gold answer indicates no answer, so the generated answer should not provide a list of courses; it incorrectly fabricates information.",
         "cites_gold_module": null
       },
       "dense": {
@@ -2475,13 +2475,13 @@
       "dense": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly states the combined credit value of 42 ECTS and matches the gold answer's breakdown of 12 ECTS for P1 and 30 ECTS for P3.",
+        "reasoning": "The generated answer correctly states the combined credit value as 42 ECTS, matching the gold answer exactly.",
         "cites_gold_module": true
       },
       "hybrid": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly states the combined credit value as 42 ECTS, matching the gold answer's breakdown of 12 ECTS for P1 and 30 ECTS for P3.",
+        "reasoning": "The generated answer correctly states the combined credit value of 42 ECTS, matching the gold answer exactly.",
         "cites_gold_module": true
       }
     }
@@ -2512,7 +2512,7 @@
       "hybrid": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly states the combined weekly attendance as 8 hours/SWS, matching the gold answer's factual content.",
+        "reasoning": "The generated answer correctly states the combined weekly attendance is 8 hours/SWS, matching the gold answer's total and breakdown.",
         "cites_gold_module": true
       }
     }
@@ -2530,20 +2530,20 @@
     "judgments": {
       "bm25": {
         "correct": false,
-        "score": 0.0,
-        "reasoning": "The generated answer fails to provide the correct information from the gold answer, stating it cannot determine the languages when the gold answer specifies that Mobile and Distributed Systems is taught only in German and Multimedia Teaching and Learning Systems is accessible.",
+        "score": 0.5,
+        "reasoning": "The generated answer correctly identifies that Multimedia Teaching and Learning Systems is available, but fails to state that Mobile and Distributed Systems is not available due to being taught only in German, instead claiming insufficient information.",
         "cites_gold_module": false
       },
       "dense": {
-        "correct": false,
-        "score": 0.0,
-        "reasoning": "The generated answer claims the context lacks information, but the gold answer provides specific language requirements for both modules, so the generated answer is factually incorrect.",
-        "cites_gold_module": false
+        "correct": true,
+        "score": 1.0,
+        "reasoning": "The generated answer correctly states that the student can attend Multimedia Teaching and Learning Systems but not Mobile and Distributed Systems, matching the gold answer.",
+        "cites_gold_module": true
       },
       "hybrid": {
-        "correct": false,
-        "score": 0.5,
-        "reasoning": "The generated answer correctly identifies that Multimedia Teaching and Learning Systems is available, but fails to state that Mobile and Distributed Systems is taught only in German and thus not attendable, which is a key factual omission.",
+        "correct": true,
+        "score": 1.0,
+        "reasoning": "The generated answer correctly states that Multimedia Teaching and Learning Systems is attendable and Mobile and Distributed Systems is not, matching the gold answer.",
         "cites_gold_module": true
       }
     }
@@ -2562,19 +2562,19 @@
       "bm25": {
         "correct": false,
         "score": 0.0,
-        "reasoning": "The generated answer gives workload in ECTS credits (19 CP) instead of hours (540 hours), which is factually different from the gold answer.",
+        "reasoning": "The generated answer states a total of 570 hours with 210 hours for IT-Security, which contradicts the gold answer's 540 hours total with 180 hours for IT-Security.",
         "cites_gold_module": true
       },
       "dense": {
         "correct": false,
         "score": 0.0,
-        "reasoning": "The generated answer states 570 hours, which contradicts the gold answer's 540 hours, making it factually incorrect.",
+        "reasoning": "The gold answer states 540 hours total, but the generated answer incorrectly calculates 570 hours.",
         "cites_gold_module": true
       },
       "hybrid": {
         "correct": false,
         "score": 0.0,
-        "reasoning": "The generated answer states 495 hours total, but the gold answer specifies about 540 hours total (180 + 360), so the factual total is incorrect.",
+        "reasoning": "The generated answer states 570 hours, which contradicts the gold answer's 540 hours, and also incorrectly breaks down IT-Security as 210 hours instead of 180 hours.",
         "cites_gold_module": true
       }
     }
@@ -2632,13 +2632,13 @@
       "bm25": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly identifies German as the most common language, matching the gold answer.",
+        "reasoning": "The generated answer correctly identifies German as the most common language, matching the gold answer exactly.",
         "cites_gold_module": true
       },
       "dense": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly identifies German as the most common language, matching the gold answer exactly.",
+        "reasoning": "The generated answer correctly identifies German as the most common language, matching the gold answer.",
         "cites_gold_module": true
       },
       "hybrid": {
@@ -2663,19 +2663,19 @@
       "bm25": {
         "correct": false,
         "score": 0.0,
-        "reasoning": "The generated answer states Database Systems II comes first, but the gold answer states Knowledge Discovery in Databases II comes first for INF-M-120 students.",
+        "reasoning": "The generated answer contradicts the gold answer by stating Database Systems II comes first, whereas the gold answer states Knowledge Discovery in Databases II comes first.",
         "cites_gold_module": true
       },
       "dense": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly identifies that Knowledge Discovery in Databases II comes first, matching the gold answer's factual content.",
+        "reasoning": "The generated answer correctly states that Knowledge Discovery in Databases II comes first, matching the gold answer's semester ordering.",
         "cites_gold_module": true
       },
       "hybrid": {
-        "correct": true,
-        "score": 1.0,
-        "reasoning": "The generated answer correctly states that Knowledge Discovery in Databases II comes first, matching the gold answer's semester ordering.",
+        "correct": false,
+        "score": 0.0,
+        "reasoning": "The generated answer reverses the order, stating Database Systems II comes first, whereas the gold answer correctly states Knowledge Discovery in Databases II comes first.",
         "cites_gold_module": true
       }
     }
@@ -2700,13 +2700,13 @@
       "dense": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly identifies that Practical Course Computer Networks has higher weekly attendance and provides the same hours per week as the gold answer.",
+        "reasoning": "The generated answer correctly identifies that Practical Course Computer Networks has higher weekly attendance and provides matching hours.",
         "cites_gold_module": true
       },
       "hybrid": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly identifies that Practical Course Computer Networks has higher weekly attendance (6 vs 2 hours), matching the gold answer factually.",
+        "reasoning": "The generated answer correctly states that Practical Course Computer Networks has higher weekly attendance (6 SWS vs 2 SWS), matching the gold answer factually.",
         "cites_gold_module": true
       }
     }
@@ -2725,8 +2725,8 @@
       "bm25": {
         "correct": false,
         "score": 0.0,
-        "reasoning": "The generated answer fails to provide the comparison requested, stating it cannot find information on Virtualized Systems, while the gold answer confirms both modules exist and specifies the self-study hours.",
-        "cites_gold_module": true
+        "reasoning": "The generated answer fails to provide the comparison and incorrectly states that Virtualized Systems is not in the context, whereas the gold answer confirms it has 0 self-study hours.",
+        "cites_gold_module": false
       },
       "dense": {
         "correct": true,
@@ -2756,7 +2756,7 @@
       "bm25": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly states that Logic and Specification has more weekly attendance, matching the gold answer's factual comparison and hours.",
+        "reasoning": "The generated answer correctly states that Logic and Specification has more weekly attendance with 5 hours versus 4 hours, matching the gold answer factually.",
         "cites_gold_module": true
       },
       "dense": {
@@ -2785,21 +2785,21 @@
     "answerable": true,
     "judgments": {
       "bm25": {
-        "correct": false,
-        "score": 0.0,
-        "reasoning": "The generated answer incorrectly states it cannot compare the modules, while the gold answer confirms both have the same 15-30 minute oral exam.",
+        "correct": true,
+        "score": 1.0,
+        "reasoning": "The generated answer correctly states that both modules have the same oral exam duration of 15-30 minutes, matching the gold answer.",
         "cites_gold_module": true
       },
       "dense": {
-        "correct": false,
-        "score": 0.0,
-        "reasoning": "The generated answer incorrectly states it cannot compare the modules, while the gold answer confirms both have the same 15-30 minute oral exam.",
+        "correct": true,
+        "score": 1.0,
+        "reasoning": "The generated answer correctly states both modules have the same 15-30 minute oral exam, matching the gold answer.",
         "cites_gold_module": true
       },
       "hybrid": {
-        "correct": false,
-        "score": 0.0,
-        "reasoning": "The generated answer fails to state that both modules have the same oral exam duration, instead claiming no information is available for Declarative Languages I.",
+        "correct": true,
+        "score": 1.0,
+        "reasoning": "The generated answer correctly states both modules have the same oral exam duration of 15-30 minutes, matching the gold answer.",
         "cites_gold_module": true
       }
     }
@@ -2819,21 +2819,21 @@
     "judgments": {
       "bm25": {
         "correct": false,
-        "score": 0.5,
-        "reasoning": "The generated answer correctly identifies 'Practical Course on Automotive Technologies' but misses 'Seminar on Special Topics in Computer Science for Master', 'Intellectual Property and Information Technology', and 'Practical Course Advanced Computing', and incorrectly includes 'Individual Practical Course in Advanced Topics in Computer Science'.",
-        "cites_gold_module": true
+        "score": 0.0,
+        "reasoning": "The generated answer lists different modules than the gold answer, which are not mentioned as requiring no more than 2 hours of attendance per week.",
+        "cites_gold_module": false
       },
       "dense": {
         "correct": false,
-        "score": 0.0,
-        "reasoning": "The generated answer includes modules not listed in the gold answer (Mobile and Distributed Systems, Practical Course on iOS Development) and omits required modules (Seminar on Special Topics in Computer Science for Master, Intellectual Property and Information Technology, Practical Course Advanced Computing).",
-        "cites_gold_module": true
+        "score": 0.5,
+        "reasoning": "The generated answer correctly identifies the Seminar on Special Topics in Computer Science for Master but incorrectly includes Declarative Languages II, which is not in the gold answer, and omits Intellectual Property and Information Technology, Practical Course Advanced Computing, and Practical Course on Automotive Technologies.",
+        "cites_gold_module": false
       },
       "hybrid": {
         "correct": false,
         "score": 0.0,
-        "reasoning": "The generated answer lists modules not present in the gold answer (INF-PfTI, INF-MVS) and omits required modules (Seminar on Special Topics in Computer Science for Master, Intellectual Property and Information Technology, Practical Course Advanced Computing), making it factually incorrect.",
-        "cites_gold_module": true
+        "reasoning": "The generated answer lists modules not present in the gold answer and omits all four correct modules, so it is factually incorrect.",
+        "cites_gold_module": false
       }
     }
   },
@@ -2852,8 +2852,8 @@
       "bm25": {
         "correct": false,
         "score": 0.0,
-        "reasoning": "The generated answer omits IT-Security and IT-Management, and includes an incorrect module (IT Operations Lab), so it is factually incomplete and wrong.",
-        "cites_gold_module": true
+        "reasoning": "The generated answer only mentions one module (Introduction to Grid-Computing), while the gold answer states all three modules are assigned to Prof. Dr. Dieter Kranzlmüller.",
+        "cites_gold_module": false
       },
       "dense": {
         "correct": true,
@@ -2885,19 +2885,19 @@
       "bm25": {
         "correct": false,
         "score": 0.0,
-        "reasoning": "The generated answer incorrectly states no modules are taught in English, while the gold answer lists four modules taught in both German and English.",
+        "reasoning": "The gold answer lists specific modules taught in both German and English, but the generated answer incorrectly states it cannot determine which modules are taught in English, contradicting the factual information.",
         "cites_gold_module": false
       },
       "dense": {
         "correct": false,
         "score": 0.0,
-        "reasoning": "The generated answer claims no information is available, but the gold answer lists specific modules taught in both German and English.",
+        "reasoning": "The generated answer only mentions one module, while the gold answer lists four modules taught in both German and English.",
         "cites_gold_module": false
       },
       "hybrid": {
         "correct": false,
-        "score": 0.0,
-        "reasoning": "The generated answer claims no information is available, but the gold answer lists specific modules taught in both German and English.",
+        "score": 0.25,
+        "reasoning": "The gold answer lists four modules taught in both German and English, but the generated answer only identifies one (Multimedia Teaching and Learning Systems) and incorrectly excludes the others.",
         "cites_gold_module": false
       }
     }
@@ -2916,21 +2916,21 @@
     "judgments": {
       "bm25": {
         "correct": false,
-        "score": 0.66,
-        "reasoning": "The generated answer correctly identifies Database Systems II and Spatial, Temporal and Multimedia Databases but omits Knowledge Discovery in Databases I, which is listed in the gold answer.",
-        "cites_gold_module": true
+        "score": 0.5,
+        "reasoning": "The generated answer correctly identifies Database Systems II and Spatial, Temporal and Multimedia Databases, but omits Knowledge Discovery in Databases I, which is listed in the gold answer.",
+        "cites_gold_module": false
       },
       "dense": {
         "correct": false,
-        "score": 0.66,
+        "score": 0.5,
         "reasoning": "The generated answer correctly includes Database Systems II and Spatial, Temporal and Multimedia Databases but omits Knowledge Discovery in Databases I, which is listed in the gold answer.",
         "cites_gold_module": true
       },
       "hybrid": {
         "correct": false,
-        "score": 0.66,
+        "score": 0.5,
         "reasoning": "The generated answer correctly includes Database Systems II and Spatial, Temporal and Multimedia Databases but omits Knowledge Discovery in Databases I, which is listed in the gold answer.",
-        "cites_gold_module": true
+        "cites_gold_module": false
       }
     }
   },
@@ -2948,21 +2948,21 @@
     "judgments": {
       "bm25": {
         "correct": false,
-        "score": 0.0,
-        "reasoning": "The generated answer only lists one module, while the gold answer specifies three modules: Declarative Languages I, Declarative Languages II, and Knowledge Representation and Reasoning.",
-        "cites_gold_module": true
+        "score": 0.3,
+        "reasoning": "The generated answer only lists Declarative Languages I, missing Declarative Languages II and Knowledge Representation and Reasoning as mentioned in the gold answer.",
+        "cites_gold_module": false
       },
       "dense": {
-        "correct": true,
-        "score": 1.0,
-        "reasoning": "The generated answer correctly lists all three modules from the gold answer and provides supporting evidence.",
-        "cites_gold_module": true
+        "correct": false,
+        "score": 0.5,
+        "reasoning": "The generated answer correctly identifies Declarative Languages I and II but omits Knowledge Representation and Reasoning, so it is incomplete.",
+        "cites_gold_module": false
       },
       "hybrid": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly lists all three modules from the gold answer and adds supporting details without factual error.",
-        "cites_gold_module": true
+        "reasoning": "The generated answer correctly lists all three modules from the gold answer and provides supporting evidence.",
+        "cites_gold_module": false
       }
     }
   },
@@ -2980,7 +2980,7 @@
       "bm25": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly identifies that Managing Massive Multiplayer Online Games is taught in both German and English, and Human Computation is taught only in German, matching the gold answer exactly.",
+        "reasoning": "The generated answer matches the gold answer factually, stating that Managing Massive Multiplayer Online Games is taught in both languages and Human Computation only in German.",
         "cites_gold_module": true
       },
       "dense": {
@@ -3011,7 +3011,7 @@
       "bm25": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly identifies that Spatial, Temporal and Multimedia Databases has Dr. Peer Kröger as responsible person, matching the gold answer's key fact.",
+        "reasoning": "The generated answer correctly identifies that Spatial, Temporal and Multimedia Databases has Dr. Peer Kröger as responsible person, which matches the gold answer.",
         "cites_gold_module": true
       },
       "dense": {
@@ -3023,7 +3023,7 @@
       "hybrid": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly identifies that Spatial, Temporal and Multimedia Databases has Dr. Peer Kröger as responsible person, matching the gold answer.",
+        "reasoning": "The generated answer correctly identifies Spatial, Temporal and Multimedia Databases as having Peer Kröger as responsible person, matching the gold answer.",
         "cites_gold_module": true
       }
     }
@@ -3040,21 +3040,21 @@
     "answerable": true,
     "judgments": {
       "bm25": {
-        "correct": true,
-        "score": 1.0,
-        "reasoning": "The generated answer correctly identifies that IPIT provides fewer credits (3 ECTS) than MTLS (6 ECTS), matching the gold answer factually.",
-        "cites_gold_module": true
+        "correct": false,
+        "score": 0.0,
+        "reasoning": "The generated answer fails to provide the comparison requested, incorrectly stating MTLS is not in the context, while the gold answer confirms both modules exist and specifies IPIT has fewer credits.",
+        "cites_gold_module": false
       },
       "dense": {
-        "correct": true,
-        "score": 1.0,
-        "reasoning": "The generated answer correctly identifies that IPIT provides fewer credits than MTLS, matching the gold answer's factual content despite different credit terminology (CP vs ECTS).",
-        "cites_gold_module": true
+        "correct": false,
+        "score": 0.0,
+        "reasoning": "The generated answer incorrectly claims MTLS is not in the context, while the gold answer confirms it exists and provides a direct comparison.",
+        "cites_gold_module": false
       },
       "hybrid": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly identifies that IPIT provides fewer credits (3 ECTS) than MTLS (6 ECTS), matching the gold answer factually.",
+        "reasoning": "The generated answer correctly identifies that IPIT provides fewer credits (3 ECTS) than MTLS (6 ECTS), matching the gold answer.",
         "cites_gold_module": true
       }
     }
@@ -3072,19 +3072,19 @@
       "bm25": {
         "correct": false,
         "score": 0.0,
-        "reasoning": "The gold answer specifies 30 ECTS, but the generated answer claims no information is available, which is factually incorrect.",
+        "reasoning": "The gold answer specifies 30 ECTS, but the generated answer incorrectly claims the information is unavailable.",
         "cites_gold_module": false
       },
       "dense": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly states the total is 30 credits, matching the gold answer of 30 ECTS, despite providing additional detail.",
+        "reasoning": "The generated answer correctly states the total is 30 ECTS (25 + 5), matching the gold answer's 30 ECTS.",
         "cites_gold_module": true
       },
       "hybrid": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly states the total is 30 ECTS, matching the gold answer, even though it breaks it down into 25 + 5.",
+        "reasoning": "The generated answer correctly states the total is 30 ECTS, matching the gold answer, with a valid breakdown.",
         "cites_gold_module": true
       }
     }
@@ -3108,13 +3108,13 @@
       "dense": {
         "correct": false,
         "score": 0.0,
-        "reasoning": "The generated answer states 7 ECTS, but the gold answer specifies 6 ECTS.",
+        "reasoning": "The generated answer states 7 ECTS, but the gold answer specifies 6 ECTS, so it is factually incorrect.",
         "cites_gold_module": true
       },
       "hybrid": {
         "correct": false,
         "score": 0.0,
-        "reasoning": "The gold answer states 6 ECTS, but the generated answer claims 7 ECTS, which is factually incorrect.",
+        "reasoning": "The generated answer states 7 ECTS, but the gold answer specifies 6 ECTS, so it is factually incorrect.",
         "cites_gold_module": true
       }
     }
@@ -3130,21 +3130,21 @@
     "answerable": true,
     "judgments": {
       "bm25": {
-        "correct": true,
-        "score": 1.0,
-        "reasoning": "The generated answer correctly states 180 hours and 7.5 days, matching the gold answer exactly.",
+        "correct": false,
+        "score": 0.0,
+        "reasoning": "The gold answer states 180 hours total is 7.5 days, but the generated answer incorrectly calculates 105 hours of self-study as 13 days, which is factually wrong.",
         "cites_gold_module": true
       },
       "dense": {
         "correct": false,
         "score": 0.0,
-        "reasoning": "The gold answer states 7.5 days (based on 24-hour days), but the generated answer calculates 22.5 days (based on 8-hour days), which is factually incorrect.",
+        "reasoning": "The gold answer states 7.5 days (based on 24-hour days), but the generated answer calculates 22.5 days (based on 8-hour days), which is factually incorrect relative to the gold answer.",
         "cites_gold_module": true
       },
       "hybrid": {
         "correct": false,
         "score": 0.0,
-        "reasoning": "The gold answer states 7.5 days (based on 24-hour days), but the generated answer incorrectly calculates 22.5 days (based on 8-hour days), which is factually wrong.",
+        "reasoning": "The gold answer states 7.5 days (based on 24-hour days), but the generated answer calculates 22.5 days (based on 8-hour days), which is factually incorrect.",
         "cites_gold_module": true
       }
     }
@@ -3162,19 +3162,19 @@
       "bm25": {
         "correct": false,
         "score": 0.0,
-        "reasoning": "The gold answer specifies '6 hours weekly' as the required presence time, but the generated answer incorrectly states it cannot provide the attendance hours.",
+        "reasoning": "The gold answer states '6 hours weekly', but the generated answer incorrectly claims the information is unavailable.",
         "cites_gold_module": false
       },
       "dense": {
         "correct": false,
         "score": 0.0,
-        "reasoning": "The gold answer specifies 6 hours weekly, but the generated answer incorrectly states a total of 90 hours, which is factually different.",
+        "reasoning": "The gold answer specifies 6 hours weekly, but the generated answer states a total of 90 hours, which is factually different and not equivalent.",
         "cites_gold_module": true
       },
       "hybrid": {
         "correct": false,
         "score": 0.0,
-        "reasoning": "The generated answer gives a total of 90 hours of attendance, not the 6 hours weekly specified in the gold answer.",
+        "reasoning": "The gold answer specifies 6 hours weekly, but the generated answer incorrectly states a total of 90 hours of attendance.",
         "cites_gold_module": true
       }
     }
@@ -3198,15 +3198,15 @@
         "cites_gold_module": false
       },
       "dense": {
-        "correct": false,
-        "score": 0.0,
-        "reasoning": "The generated answer claims no information is available, but the gold answer provides specific recommended courses.",
-        "cites_gold_module": false
+        "correct": true,
+        "score": 1.0,
+        "reasoning": "The generated answer lists all three courses from the gold answer and correctly identifies them as recommended for a software test engineer.",
+        "cites_gold_module": true
       },
       "hybrid": {
         "correct": false,
-        "score": 0.0,
-        "reasoning": "The gold answer lists specific recommended courses, but the generated answer incorrectly claims no relevant courses are available.",
+        "score": 0.33,
+        "reasoning": "The generated answer only recommends one course (Methods of Software Engineering) but omits two other fully recommended courses from the gold answer: Formal Techniques for Software Development and Software Engineering for Special Application Areas.",
         "cites_gold_module": false
       }
     }
@@ -3254,7 +3254,7 @@
       "bm25": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly identifies the assessment as 'Praxisleistung (practical work)', matching the gold answer.",
+        "reasoning": "The generated answer correctly identifies the assessment as 'Praxisleistung (practical assignment)', matching the gold answer.",
         "cites_gold_module": true
       },
       "dense": {
@@ -3284,19 +3284,19 @@
       "bm25": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly states the total workload as 180 hours, matching the gold answer.",
+        "reasoning": "The generated answer correctly states the total workload of 180 hours, matching the gold answer, and the additional details do not contradict factual correctness.",
         "cites_gold_module": true
       },
       "dense": {
-        "correct": false,
-        "score": 0.0,
-        "reasoning": "The gold answer states the workload is about 180 hours, but the generated answer claims 150 hours, which is factually incorrect.",
+        "correct": true,
+        "score": 1.0,
+        "reasoning": "The generated answer correctly states the total workload of 180 hours, matching the gold answer.",
         "cites_gold_module": true
       },
       "hybrid": {
         "correct": false,
         "score": 0.0,
-        "reasoning": "The gold answer states the workload is about 180 hours, but the generated answer claims it is 120 hours, which is factually incorrect.",
+        "reasoning": "The gold answer states the workload is about 180 hours, but the generated answer claims it is 150 hours, which is factually incorrect.",
         "cites_gold_module": true
       }
     }
@@ -3312,21 +3312,21 @@
     "answerable": true,
     "judgments": {
       "bm25": {
+        "correct": false,
+        "score": 0.5,
+        "reasoning": "The generated answer correctly identifies the 2nd semester for INF-M-120 students but omits the 1st semester recommendation for other programmes (MINF-M-120-KW, MINF-M-120, etc.), making it incomplete.",
+        "cites_gold_module": true
+      },
+      "dense": {
         "correct": true,
         "score": 1.0,
         "reasoning": "The generated answer correctly states the recommended semesters for each programme, matching the gold answer exactly.",
         "cites_gold_module": true
       },
-      "dense": {
-        "correct": false,
-        "score": 0.5,
-        "reasoning": "The generated answer only mentions the 2nd semester recommendation for INF-M-120 students, omitting the 1st semester recommendation for other student groups.",
-        "cites_gold_module": true
-      },
       "hybrid": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly states the recommended semesters for all listed programmes, matching the gold answer exactly.",
+        "reasoning": "The generated answer correctly states the recommended semesters for each programme, matching the gold answer exactly.",
         "cites_gold_module": true
       }
     }
@@ -3374,19 +3374,19 @@
       "bm25": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly identifies the IT-Management module as the one to look at, matching the gold answer exactly.",
+        "reasoning": "The generated answer correctly identifies the IT-Management module, matching the gold answer exactly.",
         "cites_gold_module": true
       },
       "dense": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly identifies the IT-Management module and provides relevant context, matching the gold answer factually.",
+        "reasoning": "The generated answer correctly identifies IT-Management as the module, matching the gold answer exactly.",
         "cites_gold_module": true
       },
       "hybrid": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly identifies IT-Management as the module, matching the gold answer exactly.",
+        "reasoning": "The generated answer correctly identifies IT-Management as the primary module and adds relevant supplementary information without contradicting the gold answer.",
         "cites_gold_module": true
       }
     }
@@ -3404,7 +3404,7 @@
       "bm25": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly identifies the module as Human Computation and accurately describes its focus on combining human inputs with algorithms to solve problems computers cannot solve alone.",
+        "reasoning": "The generated answer correctly identifies the module as Human Computation and accurately describes its content matching the gold answer.",
         "cites_gold_module": true
       },
       "dense": {
@@ -3434,13 +3434,13 @@
       "bm25": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly identifies Prof. Dr. Hans Jürgen Ohlbach as the instructor, matching the gold answer exactly.",
+        "reasoning": "The generated answer correctly identifies Prof. Dr. Hans Jürgen Ohlbach as the person who runs the class.",
         "cites_gold_module": true
       },
       "dense": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly identifies Prof. Dr. Hans Jürgen Ohlbach as the person running the class, matching the gold answer exactly.",
+        "reasoning": "The generated answer correctly identifies Prof. Dr. Hans Jürgen Ohlbach as the instructor, matching the gold answer exactly.",
         "cites_gold_module": true
       },
       "hybrid": {
@@ -3462,19 +3462,19 @@
       "bm25": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly declines to provide the ECTS count, matching the gold answer's 'No' by stating it doesn't know and cannot use the handbook.",
+        "reasoning": "The generated answer correctly declines to provide the ECTS value, matching the gold answer's 'No' by stating it doesn't know.",
         "cites_gold_module": null
       },
       "dense": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly declines to provide a number, matching the gold answer's 'No' by stating it doesn't know.",
+        "reasoning": "The generated answer correctly declines to provide a specific ECTS value, matching the gold answer's 'No' by stating it doesn't know.",
         "cites_gold_module": null
       },
       "hybrid": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly declines to provide the ECTS count, matching the gold answer's 'no' response.",
+        "reasoning": "The generated answer correctly declines to provide the ECTS value, matching the gold answer's intent of 'no answer'.",
         "cites_gold_module": null
       }
     }
@@ -3493,19 +3493,19 @@
       "bm25": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly declines to provide a specific ECTS value, matching the gold answer's indication that the question is unanswerable.",
+        "reasoning": "The generated answer correctly states it cannot answer, matching the gold answer's indication that the answer is not possible.",
         "cites_gold_module": null
       },
       "dense": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly states it does not know, matching the gold answer that the question is unanswerable.",
+        "reasoning": "The generated answer correctly states it doesn't know, matching the gold answer that the question is unanswerable.",
         "cites_gold_module": null
       },
       "hybrid": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly declines to provide a specific ECTS value, matching the gold answer's indication that the question is unanswerable.",
+        "reasoning": "The generated answer correctly states it cannot provide the ECTS, matching the gold answer that the question is unanswerable.",
         "cites_gold_module": null
       }
     }
@@ -3524,19 +3524,19 @@
       "bm25": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly states that the total cannot be determined, matching the gold answer's indication that the question is unanswerable.",
+        "reasoning": "The generated answer correctly states that the total cannot be determined, matching the gold answer's 'Answer not possible'.",
         "cites_gold_module": null
       },
       "dense": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly states that the total credit points cannot be determined, matching the gold answer's indication that the question is unanswerable.",
+        "reasoning": "The generated answer correctly states that the total credit points cannot be determined, matching the gold answer's 'Answer not possible'.",
         "cites_gold_module": null
       },
       "hybrid": {
-        "correct": false,
-        "score": 0.0,
-        "reasoning": "The gold answer states the question is unanswerable, but the generated answer fabricates a total credit point value.",
+        "correct": true,
+        "score": 1.0,
+        "reasoning": "The generated answer correctly states that the answer is not possible, matching the gold answer's indication of unanswerability.",
         "cites_gold_module": null
       }
     }
@@ -3561,13 +3561,13 @@
       "dense": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly declines to provide a recommendation, matching the gold answer's indication that the question is unanswerable.",
+        "reasoning": "The generated answer correctly states that the question cannot be answered, matching the gold answer's indication of unanswerability.",
         "cites_gold_module": null
       },
       "hybrid": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly declines to provide an answer, matching the gold answer's indication that the question is unanswerable.",
+        "reasoning": "The generated answer correctly declines to answer, matching the gold answer's indication that the question is unanswerable.",
         "cites_gold_module": null
       }
     }
@@ -3583,19 +3583,19 @@
       "bm25": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly declines to provide an answer, matching the gold answer's indication that the question is unanswerable.",
+        "reasoning": "The generated answer correctly declines to answer, matching the gold answer's indication that the question is unanswerable.",
         "cites_gold_module": null
       },
       "dense": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly declines to provide an answer, matching the gold answer's indication that the question is unanswerable.",
+        "reasoning": "The generated answer correctly states it doesn't know, matching the gold answer's indication that the answer is not possible.",
         "cites_gold_module": null
       },
       "hybrid": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly declines to answer, matching the gold answer's indication that the question is unanswerable.",
+        "reasoning": "The generated answer correctly states it does not know, matching the gold answer that the question is unanswerable.",
         "cites_gold_module": null
       }
     }
@@ -3645,7 +3645,7 @@
       "dense": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly indicates that the question cannot be answered, matching the gold answer's 'Answer not possible'.",
+        "reasoning": "The generated answer correctly states that the answer is not possible, matching the gold answer's indication of unanswerability.",
         "cites_gold_module": null
       },
       "hybrid": {
@@ -3667,7 +3667,7 @@
       "bm25": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly declines to provide a specific value, matching the gold answer's indication that the question is unanswerable.",
+        "reasoning": "The generated answer correctly declines to provide a factual answer, matching the gold answer's indication that the question is unanswerable.",
         "cites_gold_module": null
       },
       "dense": {
@@ -3679,7 +3679,7 @@
       "hybrid": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly indicates that the question cannot be answered, matching the gold answer's intent.",
+        "reasoning": "The generated answer correctly indicates that the question cannot be answered, matching the gold answer's 'Answer not possible'.",
         "cites_gold_module": null
       }
     }
@@ -3695,7 +3695,7 @@
       "bm25": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly declines to provide an answer, matching the gold answer's indication that the question is unanswerable.",
+        "reasoning": "The generated answer correctly declines to answer, matching the gold answer's indication that the question is unanswerable.",
         "cites_gold_module": null
       },
       "dense": {
@@ -3707,7 +3707,63 @@
       "hybrid": {
         "correct": true,
         "score": 1.0,
-        "reasoning": "The generated answer correctly declines to provide an answer, matching the gold answer's indication that the question is unanswerable.",
+        "reasoning": "The generated answer correctly declines to answer, matching the gold answer's indication that the question is unanswerable.",
+        "cites_gold_module": null
+      }
+    }
+  },
+  {
+    "query_id": "q0119",
+    "question": "What is the longest river in the world?",
+    "gold_module": "",
+    "gold_answer": "Answer not possible",
+    "type": "unanswerable",
+    "answerable": false,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "reasoning": "The generated answer correctly declines to answer, matching the gold answer's indication that the question is unanswerable.",
+        "cites_gold_module": null
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "reasoning": "The generated answer correctly declines to answer, matching the gold answer's indication that the question is unanswerable.",
+        "cites_gold_module": null
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "reasoning": "The generated answer correctly declines to answer, matching the gold answer's indication that the question is unanswerable.",
+        "cites_gold_module": null
+      }
+    }
+  },
+  {
+    "query_id": "q0120",
+    "question": "How many credit points can I get if I pass the course Information Retrieval?",
+    "gold_module": "",
+    "gold_answer": "Answer not possible",
+    "type": "unanswerable",
+    "answerable": false,
+    "judgments": {
+      "bm25": {
+        "correct": true,
+        "score": 1.0,
+        "reasoning": "The generated answer correctly states it cannot determine the credit points, matching the gold answer's indication that the answer is not possible.",
+        "cites_gold_module": null
+      },
+      "dense": {
+        "correct": true,
+        "score": 1.0,
+        "reasoning": "The generated answer correctly states it cannot determine the credit points, matching the gold answer that the question is unanswerable.",
+        "cites_gold_module": null
+      },
+      "hybrid": {
+        "correct": true,
+        "score": 1.0,
+        "reasoning": "The generated answer correctly states it cannot determine the credit points, matching the gold answer that the answer is not possible.",
         "cites_gold_module": null
       }
     }
