@@ -16,10 +16,12 @@ failure-distribution table per method:
                    (right module retrieved, answer still wrong)
 
 Usage:
-    python src/failure_distribution.py eval_results/judged_answers2.json
-    python src/failure_distribution.py eval_results/judged_answers2.json --csv eval_results/out2.csv
-    python src/failure_distribution.py judged_answers2.json --markdown
-    python src/failure_distribution.py eval_results/judged_answers2.json --detail
+    python failure_distribution.py results.json
+    python src/failure_distribution.py eval_results/judged_answers.json --csv eval_results/out.csv
+rerank
+    python src/failure_distribution.py rerank_results/rerank_top3_llm_judged_answers.json --csv rerank_results/rerank_out.csv
+    python failure_distribution.py results.json --markdown
+    python src/failure_distribution.py eval_results/judged_answers.json --detail
 """
 
 import argparse
