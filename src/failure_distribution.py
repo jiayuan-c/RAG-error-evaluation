@@ -16,10 +16,10 @@ failure-distribution table per method:
                    (right module retrieved, answer still wrong)
 
 Usage:
-    python src/failure_distribution.py judged_answers.json
-    python src/failure_distribution.py eval_results/judged_answers.json --csv eval_results/out2.csv
-    python src/failure_distribution.py judged_answers.json --markdown
-    python src/failure_distribution.py eval_results/judged_answers.json --detail
+    python src/failure_distribution.py eval_results/judged_answers2.json
+    python src/failure_distribution.py eval_results/judged_answers2.json --csv eval_results/out2.csv
+    python src/failure_distribution.py judged_answers2.json --markdown
+    python src/failure_distribution.py eval_results/judged_answers2.json --detail
 """
 
 import argparse
