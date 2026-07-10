@@ -13,6 +13,12 @@ Usage:
   --bm25 eval_results/bm25_results.json --dense eval_results/dense_results.json --hybrid eval_results/hybrid_results.json \
   --gold data/Gold_0_4.json \
   --out eval_results/generated_answers.json
+  
+  rerank:
+  python src/generate_answers.py \
+  --bm25 rerank_results/rerank_bm25_top3_results.json --dense rerank_results/rerank_dense_top3_results.json --hybrid rerank_results/rerank_hybrid_top3_results.json \
+  --gold data/Gold_0_4.json \
+  --out rerank_results/rerank_top3_generated_answers.json
 
 You can pass any subset of --bm25/--dense/--hybrid (e.g. just --hybrid).
 
@@ -50,6 +56,13 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))  # add src/ to path
 from index_io import load_chunks
 from generator_ds import generate
 
+def get_top_items(r: dict[str, Any]) -> list[dict[str, Any]]:
+    """Return the retrieved-items list regardless of whether the eval script
+    named the field top3, top5, topk, etc."""
+    for key in ("top5", "top3", "topk", "top_k", "top10"):
+        if key in r:
+            return r[key] or []
+    return []
 
 def build_chunk_lookup(chunks: list[dict[str, Any]]) -> tuple[dict[str, str], dict[str, str]]:
     """inf_code -> text and code -> text lookups (inf_code preferred, usually unique)."""
@@ -173,7 +186,8 @@ def run(
             if r is None:
                 continue
 
-            top5 = r.get("top5", [])
+            #top5 = r.get("top5", [])
+            top5 = get_top_items(r)
             entry["retrieved"][method] = [item.get("inf_code") or item.get("code") for item in top5]
 
             texts, missing = get_context_texts(top5, by_inf_code, by_code)

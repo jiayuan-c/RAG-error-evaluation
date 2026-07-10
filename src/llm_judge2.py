@@ -1,5 +1,5 @@
 """
-llm_judge.py — use DeepSeek as an LLM judge to compare each method's
+llm_judge2.py — use DeepSeek as an LLM judge to compare each method's
 generated answer (from generate_answers.py) against gold_answer,
 and compute per-method scores.
 
@@ -19,7 +19,7 @@ Judge output per (query, method) is a small structured verdict:
     {
       "correct": true | false,                    # LLM judgment
       "score": 0.0-1.0,                            # LLM judgment
-      "cites_gold_module": true | false | null,    # computed, NOT LLM judgment
+      "cites_gold_module": true | false | null,    # computed, NOT LLM judgment = true wenn all gold modules included in retrieved.
       "reasoning": "one sentence"                  # LLM judgment
     }
 """

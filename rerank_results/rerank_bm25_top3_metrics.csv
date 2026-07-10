@@ -1,0 +1,106 @@
+query_id,question,recall_at_3,ndcg_at_3
+q0001,How many credits does Special Topics for Master provide?,1,0.919721
+q0002,Is the IT-Management exam written or oral?,1,1
+q0003,Is the virtual module worth 3 or 6 credits?,1,1
+q0004,What is the module code for Practical Course?,0.428571,1
+q0005,What semester should I take Knowledge Discovery in Databases?,1,1
+q0006,Which IT-Security course should I take?,1,1
+q0007,Who is responsible for the database course?,0.5,0.765361
+q0008,During what semester should I enroll in Declarative Languages?,1,1
+q0009,What is the elective module number for the special topics for master?,1,0.693426
+q0010,In which semester is Introduction to Grid-Computing offered?,1,1
+q0011,How many 12-ECTS modules require 6 hours of attendance per week?,0.333333,0.296082
+q0013,Which 6-ECTS modules are offered in both WiSe and SoSe?,0.285714,0.530721
+q0014,Which 6-ECTS modules are unmarked?,1,1
+q0015,Which Special Topics modules provide exactly 3 ECTS?,0,0
+q0016,Which module doesn't need to be attended?,0,0
+q0019,Which modules are taught only in English?,0,0
+q0020,Which modules list both basic calculus and basics of computer networks as prior knowledge?,1,1
+q0021,Which regular 6-ECTS modules are offered only in SoSe and require 5 hours of attendance per week?,0.142857,0.234639
+q0022,Are there any courses that focus on Apple devices?,0,0
+q0023,List the individual number of all VT courses which can be taken in the first semester,0.333333,0.530721
+q0024,During which semester is Human Computation scheduled for INF-M-120 students?,1,1
+q0025,How are the credits split in Scientific Working and Teaching?,1,1
+q0026,How long does Methods of Software Engineering take?,1,1
+q0027,How many credit points does the course LoSp provide?,1,1
+q0028,How many credits are awarded for Practical Course Advanced Computing?,1,1
+q0029,How many credits does IT Security provide?,1,1
+q0030,How many credits does IPIT provide?,1,1
+q0031,How many hours can I expect to need for my master thesis?,1,1
+q0032,How many semesters does PCATCS take?,0,0
+q0033,How many total hours are to be spent on the Master Thesis and Examination module including self-study?,1,1
+q0034,How much weekly attendance is required for Practical Course in Advanced Topics in Computer Science?,1,1
+q0035,Who is responsible for Sensor Networks?,1,1
+q0037,"I failed Knowledge Discovery in Databases I, can I retry the course next year?",1,1
+q0038,During what semester should INF-M-120 students take IT-Management?,1,1
+q0039,In which term is Declarative Languages I offered?,1,1
+q0040,In which term is Declarative Languages II offered?,1,1
+q0041,Is MSE available during the winter?,1,1
+q0042,Is SEspA offered for Media Informatics Master students?,1,1
+q0043,Is WP2 part of the bachelor program?,0,0
+q0044,Is the Seminar on Special Topics in Computer Science for Master graded?,1,1
+q0045,What are the entry requirements for IT-Security?,1,0.63093
+q0046,What does KRR stand for?,1,1
+q0047,What examination is used in Practical Course IT-Security?,1,1
+q0048,What is the course by Dr. Gordon Cichon about microprocessors in automotive environments called?,1,1
+q0049,What is the examination format for the Master Thesis and Examination module?,1,1
+q0050,What is the module identifier for IT Operations Lab?,1,1
+q0051,What is the teaching language of Computational Geometry and Locational Reasoning?,1,1
+q0052,What is the teaching language of Knowledge Discovery in Databases I?,1,1
+q0053,What is the type of examination for Practical Course on iOS Development?,1,1
+q0054,What is the weekly attendance time for VS?,1,1
+q0055,"What kinds of databases are covered in Spatial, Temporal and Multimedia Databases?",1,1
+q0056,What languages can MTLS be taught in?,1,1
+q0057,What prior knowledge is listed for Mobile Communication?,1,1
+q0058,Who is the provider of Mobile Communication?,1,1
+q0059,"What specifics do I need to be aware of when entering Spatial, Temporal, and Multimedia Databases?",1,1
+q0060,What type of module is Logic and Specification?,1,1
+q0061,Who is responsible for Database Systems II?,1,1
+q0062,Who is responsible for KRR?,1,1
+q0063,Who is responsible for Mobile Communication?,1,1
+q0064,What courses are guaranteed to include Dr. Matthias Schubert?,1,1
+q0065,Are IT-Security and Practical Course IT-Security worth the same number of credits?,1,1
+q0066,"Compare the teaching languages of KDD I, KDD II, and Knowledge Representation and Reasoning.",0.666667,0.530721
+q0067,Do Compiler Technique and Type Systems and Algorithmics and Complexity have the same responsible professor?,1,1
+q0068,Do Knowledge Discovery in Databases I and II have the same credit value?,1,1
+q0069,Do MC and SN share the same responsible professor and prior knowledge?,0.5,0.613147
+q0070,Do Special Topics for Master I and Special Topics for Master II differ in recommended study semester?,1,0.693426
+q0071,During what semester should I enroll in Declarative Languages?,1,1
+q0072,How many WP courses are provided by the Core Computer Science,0.058824,0.469279
+q0073,How many VT courses are provided by the Mobile and Distributed Systems Group?,0.5,0.703918
+q0074,How do the examinations differ between Practical Course IT-Security and IT Operations Lab?,1,1
+q0075,How many ECTS do Virtualized Systems and Practical Course on Automotive Technologies provide together?,1,1
+q0076,"If I choose Logic and Specification, Algorithmics and Complexity, and Compiler Technique and Type Systems, how many credits do I get?",1,1
+q0077,"If I take PCAT and the Master Seminar, how many credits do I earn in total?",1,1
+q0079,What is the combined credit value of the two mandatory P modules P1 and P3?,0.5,0.613147
+q0080,What is the combined weekly attendance of Declarative Languages I and Declarative Languages II?,1,1
+q0081,"I can only speak English but not German, can I attend Mobile and Distributed Systems and Multimedia Teaching and Learning Systems?",1,0.919721
+q0082,What is the total expected workload for IT-Security and Practical Course IT-Security together?,1,1
+q0083,What language is most common among all the courses?,0.073171,1
+q0084,"Which comes first in the recommended curriculum for INF-M-120 students, Database Systems II or Knowledge Discovery in Databases II?",1,0.919721
+q0085,"Which has a higher weekly attendance, Practical Course Computer Networks or Practical Course Advanced Computing?",1,1
+q0086,"Which has more self-study hours, Virtualized Systems or Practical Course Advanced Computing?",1,1
+q0087,"Which has more weekly attendance, Logic and Specification or Declarative Languages I?",1,1
+q0088,"Which module has a longer oral exam, Declarative Languages I or VR?",1,0.919721
+q0089,Which modules require no more than 2 hours of attendance per week?,0,0
+q0090,"Which modules are assigned to Prof. Dr. Dieter Kranzlmüller among IT-Security, Introduction to Grid-Computing, and IT-Management?",0.666667,0.765361
+q0091,How modules are taught both in German and English?,0.5,0.765361
+q0092,Which modules in the second semester are database-related?,0.666667,0.765361
+q0093,Which modules mention Prolog in their contents?,1,1
+q0094,Which of Human Computation and Managing Massive Multiplayer Online Games is taught in both German and English?,1,1
+q0095,"Which of the two database modules, Database Systems II and Spatial, Temporal and Multimedia Databases, has Peer Kröger as responsible person?",1,1
+q0096,"Which provides fewer credits, IPIT or MTLS?",0.5,0.613147
+q0097,How many credits are attached to the final research project and oral defense?,1,1
+q0098,How many credits do I get for the cyber-security lecture-and-exercise module?,1,1
+q0099,How much time do I need for Compiler Technique and Type Systems in days?,1,1
+q0100,How much time do I need to be present for in the course on laboring and conveying knowledge in an academic environment?,1,0.5
+q0101,I want to work as a software test engineer in the future. Which courses am I fully recommended to take?,0.333333,0.469279
+q0102,"I attended a course about stuff like copyright and who owns the rights to that kind of stuff, but do not recall what season that was in. Can you tell me?",1,1
+q0103,What is the assessment for the module where students build apps for Apple's mobile operating system?,1,0.63093
+q0104,What is the workload for the course about finding knowledge from electronic data repositories I?,1,1
+q0105,"What semester is recommended for the module about transaction control, recovery, indexing, and query optimization II?",1,1
+q0106,"Who is responsible for the course discussing ownership rights, patents, trademarks, and copyright for computer-science developments?",1,1
+q0107,Which module should I look at if I want to learn about managing heterogeneous distributed IT infrastructures?,1,1
+q0108,Which module teaches about human inputs combined with algorithms to solve problems computers cannot solve alone?,1,1
+q0109,"Who runs the class about representing knowledge with OWL, description logics, and reasoning systems?",1,1
+,,0.83643401,0.850902317
