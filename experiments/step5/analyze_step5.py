@@ -1,5 +1,4 @@
 import json, statistics, csv
-from scipy.stats import wilcoxon
 
 rows = json.load(open("experiments/step5/benchmark2_alias_ranks.json", encoding="utf-8"))
 
@@ -28,13 +27,12 @@ with open("experiments/step5/step5_before_after.csv", "w", newline="") as f:
     writer.writerows(table)
 print("saved -> experiments/step5/step5_before_after.csv")
 
-# is the improvement on position codes significant? (the query class step5 is for)
+# position codes are the query class step5 is for, show them once more
 position = [r for r in rows if r["identifier"] == "position_code"]
 before_ranks = [r["rank_hybrid"] for r in position]
 after_ranks = [r["rank_alias"] for r in position]
-stat, p = wilcoxon(before_ranks, after_ranks)
 print(f"\nposition codes: median rank {statistics.median(before_ranks)} -> "
-      f"{statistics.median(after_ranks)}, wilcoxon p={p:.4g}")
+      f"{statistics.median(after_ranks)}")
 
 # how many bare identifier queries land on rank 1 after the fix
 bare = [r for r in rows if r["context"] == "bare"]

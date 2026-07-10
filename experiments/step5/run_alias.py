@@ -1,13 +1,8 @@
-# step5: identifier queries should not be retrieved, just look them up in a table.
-# normalize the key (lowercase, no spaces, no hyphens) so "WP 3" and "WP3" both become "wp3".
-# run from project root:  python experiments/step5/run_alias.py
-
 import json, re
 
 
 def norm(s):
     return re.sub(r"[\s\-]", "", s.lower())
-
 
 # build the table: 41 modules x 4 identifiers = 164 keys
 alias = {}
