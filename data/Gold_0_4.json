@@ -700,6 +700,7 @@
         "INF-STMDB"
       ],
       "gold_answer": "17",
+      "type": "constraints",
       "answerable": true
     },
     {
