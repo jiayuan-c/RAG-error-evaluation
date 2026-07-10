@@ -18,10 +18,10 @@ failure-distribution table per method:
 Usage:
     python failure_distribution.py results.json
     python src/failure_distribution.py eval_results/judged_answers.json --csv eval_results/out.csv
-rerank
-    python src/failure_distribution.py rerank_results/rerank_top3_llm_judged_answers.json --csv rerank_results/rerank_out.csv
     python failure_distribution.py results.json --markdown
     python src/failure_distribution.py eval_results/judged_answers.json --detail
+rerank
+    python src/failure_distribution.py rerank_results/rerank_top3_llm_judged_answers.json --csv rerank_results/rerank_out.csv
 """
 
 import argparse

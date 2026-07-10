@@ -1,4 +1,4 @@
 method,n,ok_n,ok_pct,retrieval_n,retrieval_pct,generation_n,generation_pct
-bm25,120,84,70.0,7,5.8,29,24.2
-dense,120,82,68.3,10,8.3,28,23.3
-hybrid,120,85,70.8,9,7.5,26,21.7
+bm25,120,84,70.0,22,18.3,14,11.7
+dense,120,82,68.3,19,15.8,19,15.8
+hybrid,120,85,70.8,20,16.7,15,12.5
