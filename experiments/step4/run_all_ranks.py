@@ -1,7 +1,3 @@
-# step4: run all 574 queries of benchmark2 through dense / bm25 / hybrid,
-# record where the gold module ranks under each retriever.
-# run from project root:  python experiments/step4/run_all_ranks.py
-
 import sys, json
 sys.path.insert(0, "src") # add src/ to path
 from index_io import Query, load_chunks, load_doc_embeddings
