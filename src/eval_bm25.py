@@ -6,7 +6,7 @@ hybrid retrieval all use the same document order and document ids.
 
 Outputs:
   - JSON: top5 results per query, for each query calculating recall@5 and nDCG@5
-  - TREC: top5 run file, one row per retrieved document
+  - TREC: top10 run file, one row per retrieved document
   - CSV: Recall and nDCG at 5, 10, and 20
 
 Usage:
@@ -39,7 +39,7 @@ from index_io import Query, load_chunks
 from retriever_bm25 import BM25Retriever
 
 MAX_K = 20
-TREC_K = 5
+TREC_K = 10
 METRIC_KS = (5, 10, 20)
 
 
