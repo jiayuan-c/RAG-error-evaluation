@@ -4,13 +4,13 @@
 # 3. position codes: how many fall outside top-5 under each retriever
 # 4. diagnostic: is the typed code a findable word in the module text?
 #    (bm25_score_zero: e.g. student types "WP3" but text writes "WP 3", no word matches)
-# run from project root:  python experiments/step4_retrievers/analyze_step4.py
+# run from project root:  python experiments/step4/analyze_step4.py
 
 import json, statistics as st, csv
 from scipy.stats import wilcoxon
 
-SRC = "experiments/step4_retrievers/benchmark2_all_ranks.json"
-DST = "experiments/step4_retrievers/step4_matrix.csv"
+SRC = "experiments/step4/benchmark2_all_ranks.json"
+DST = "experiments/step4/step4_matrix.csv"
 
 rows = json.load(open(SRC, encoding="utf-8"))
 RETRIEVERS = ("dense", "bm25", "hybrid")

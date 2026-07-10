@@ -6,7 +6,7 @@ from retriever_dense import DenseRetriever
 
 
 BENCH = "data/benchmark2/benchmark2.json"
-DST   = "experiments/step3_surface_form/benchmark2_dense_ranks.json"
+DST   = "experiments/step3/benchmark2_dense_ranks.json"
 
 chunks  = load_chunks()                     
 code_of = [c["inf_code"] for c in chunks]     

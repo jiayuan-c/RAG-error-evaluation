@@ -1,0 +1,7 @@
+form,n,before_r1,before_r5,after_r1,after_r5,alias_fired
+full_name/bare,41,1.0,1.0,1.0,1.0,41
+full_name/sentence,205,0.985,1.0,0.985,1.0,0
+acronym/bare,41,0.415,0.61,1.0,1.0,41
+acronym/sentence,205,0.41,0.6,0.41,0.6,0
+official_code/bare,41,1.0,1.0,1.0,1.0,41
+position_code/bare,41,0.195,0.683,1.0,1.0,41
