@@ -1,4 +1,4 @@
-query_id   method   error_type        
+query_id   method   error_type    Human_evaluation   
 --------------------------------------
 q0001      bm25     no error          
 q0001      dense    no error          
@@ -121,7 +121,7 @@ q0040      bm25     no error
 q0040      dense    no error          
 q0040      hybrid   no error          
 q0041      bm25     no error          
-q0041      dense    retrieval error   
+q0041      dense    retrieval error   acr
 q0041      hybrid   no error          
 q0042      bm25     no error          
 q0042      dense    no error          

@@ -54,7 +54,7 @@ from typing import Any
 sys.path.insert(0, str(Path(__file__).resolve().parent))  # add src/ to path
 
 from index_io import load_chunks
-from generator_ds import generate
+from generate_ds_cal import generate
 
 def get_top_items(r: dict[str, Any]) -> list[dict[str, Any]]:
     """Return the retrieved-items list regardless of whether the eval script
