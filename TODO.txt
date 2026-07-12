@@ -13,6 +13,7 @@ your report.
     - Expand on human evaluation 2 and 3, they are a bit bare-bone right
     - Slight reformatting to not put the tables between our bibliography
     - LOTS of PROOFREADING
+    - Fix the leftover subtitle
 4. Schedule a final meeting in the early afternoon
 5. I probably forgot something so please expand this as needed
 6. Submit by 23:00 (the deadline is 23:59, plan in an extra hour in case something goes wrong with moodle)
