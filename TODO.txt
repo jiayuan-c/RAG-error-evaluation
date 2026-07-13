@@ -1,9 +1,0 @@
-1. Fill out contributions.txt (Benni will check once its done and correct any errors reported)
-2. CODE
-    - Code should be minimal: include only functions and instructions required to reproduce described results.
-3. PAPER:
-    - Expand on the Related Work section of the paper (Write down crucial papers so they can be integrated)
-    - Formulate conclusions to our identified generation step errors as well as a general conclusion
-    - LOTS of PROOFREADING
-    - Fix the leftover subtitle
-6. Submit by 23:00 (the deadline is 23:59, plan in an extra hour in case something goes wrong with moodle)
