@@ -185,6 +185,7 @@ def run(in_path: Path, out_path: Path) -> list[dict[str, Any]]:
 
         judged.append(out_entry)
 
+    out_path.parent.mkdir(parents=True, exist_ok=True)
     out_path.write_text(json.dumps(judged, indent=2, ensure_ascii=False))
     print(f"[judge] Wrote {len(judged)} judged queries -> {out_path}")
     print_summary(judged)

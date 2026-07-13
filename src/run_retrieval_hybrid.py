@@ -1,9 +1,5 @@
 """
-Run hybrid retrieval (dense + BM25, fused via weighted RRF) over the shared
-chunk index and evaluate it.
-
-Hybrid retrieval reads data/index/chunks.json + data/index/doc_embeddings.npy,
-so dense, BM25, and hybrid retrieval all use the same document order and ids.
+Run retriever_hybrid over the data/index/chunks.json and data/index/doc_embeddings.npy
 
 Outputs:
   - JSON: top5 results per query, for each query calculating recall@5 and nDCG@5
@@ -11,25 +7,22 @@ Outputs:
   - CSV: Recall and nDCG at 5, 10, and 20
 
 Usage:
-    python src/eval_hybrid.py --queries data/Gold_0_4.json
+    python src/run_retrieval_hybrid.py --queries data/Gold_0_4.json
 
 Explicit output paths:
-    python src/eval_hybrid.py \
+    python src/run_retrieval_hybrid.py \
         --queries data/Gold_0_4.json \
-        --out eval_results/hybrid_results.json \
-        --trec_out eval_results/hybrid_results.trec \
-        --metrics_out eval_results/hybrid_metrics.csv
+        --out retrieval_results/hybrid_results_top5.json \
+        --trec_out retrieval_results/hybrid_results_top10.trec \
+        --metrics_out retrieval_results/hybrid_metrics.csv
 
 Tunable fusion:
-    python src/eval_hybrid.py \
+    python src/run_retrieval_hybrid.py \
         --queries data/Gold_0_4.json \
         --dense_weight 0.6 \
         --bm25_weight 0.4 \
         --rrf_k 60 \
         --pool_size 50
-
-Prerequisite:
-    python src/build_index.py
 """
 
 from __future__ import annotations
@@ -160,6 +153,7 @@ def run_eval(
         pool_size=pool_size,
     )
     queries = load_queries(queries_path)
+    retrieval_depth = max(top_k, TREC_K, *METRIC_KS)
 
     question_texts = [q.get("question", "") for q in queries]
     query_vecs = encode(question_texts)
@@ -174,7 +168,7 @@ def run_eval(
         question = q.get("question", "")
         relevant_doc_ids = gold_modules(q)
 
-        retrieved = retriever.search(Query(text=question, vec=vec), k=top_k)
+        retrieved = retriever.search(Query(text=question, vec=vec), k=retrieval_depth)
         retrieved_doc_ids = [doc_id(chunks[idx]) for idx, _ in retrieved]
 
         top5_entries = [
@@ -218,12 +212,17 @@ def run_eval(
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Evaluate hybrid retrieval over the shared chunk index.")
+    parser = argparse.ArgumentParser(description="Run and evaluate hybrid retrieval over the shared chunk index.")
     parser.add_argument("--queries", type=Path, required=True, help="Path to queries JSON.")
-    parser.add_argument("--out", type=Path, default=Path("eval_results/hybrid_results.json"))
-    parser.add_argument("--trec_out", type=Path, default=Path("eval_results/hybrid_results.trec"))
-    parser.add_argument("--metrics_out", type=Path, default=Path("eval_results/hybrid_metrics.csv"))
-    parser.add_argument("--top_k", type=int, default=MAX_K, help="Internal retrieval depth for metrics.")
+    parser.add_argument("--out", type=Path, default=Path("retrieval_results/hybrid_results_top5.json"))
+    parser.add_argument("--trec_out", type=Path, default=Path("retrieval_results/hybrid_results_top10.trec"))
+    parser.add_argument("--metrics_out", type=Path, default=Path("retrieval_results/hybrid_metrics.csv"))
+    parser.add_argument(
+        "--top_k",
+        type=int,
+        default=MAX_K,
+        help=f"Internal retrieval depth; values below {MAX_K} are raised to {MAX_K} for metrics.",
+    )
     parser.add_argument("--dense_weight", type=float, default=0.5)
     parser.add_argument("--bm25_weight", type=float, default=0.5)
     parser.add_argument("--rrf_k", type=int, default=60, help="RRF constant (higher = flatter fusion).")
