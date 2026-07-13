@@ -1,6 +1,6 @@
 """
-generate_answers.py — feed the top-5 retrieved chunks from each of
-run_retrieval_bm25.py / run_retrieval_dense.py / run_retrieval_hybrid.py into generator.generate(),
+generate_answers.py — feed the top-k retrieved chunks from each of
+run_retrieval_bm25.py / run_retrieval_dense.py / run_retrieval_hybrid.py into generator_ds.generate(),
 producing one combined JSON with a generated answer per method per query.
 
 The run_retrieval_*.py result files only store chunk *metadata* (code, inf_code,
@@ -54,7 +54,7 @@ from typing import Any
 sys.path.insert(0, str(Path(__file__).resolve().parent))  # add src/ to path
 
 from index_io import load_chunks
-from generate_ds_cal import generate
+from generator_ds import generate
 
 def get_top_items(r: dict[str, Any]) -> list[dict[str, Any]]:
     """Return the retrieved-items list regardless of whether the eval script
@@ -78,7 +78,7 @@ def build_chunk_lookup(chunks: list[dict[str, Any]]) -> tuple[dict[str, str], di
 
 
 def get_context_texts(
-    top5: list[dict[str, Any]],
+    topk: list[dict[str, Any]],
     by_inf_code: dict[str, str],
     by_code: dict[str, str],
 ) -> tuple[list[str], list[str]]:
@@ -89,7 +89,7 @@ def get_context_texts(
     (None/""), not merely falsy text.
     """
     texts, missing = [], []
-    for item in top5:
+    for item in topk:
         inf_code, code = item.get("inf_code"), item.get("code")
 
         text = by_inf_code.get(inf_code) if inf_code else None
@@ -187,11 +187,10 @@ def run(
             if r is None:
                 continue
 
-            #top5 = r.get("top5", [])
-            top5 = get_top_items(r)
-            entry["retrieved"][method] = [item.get("inf_code") or item.get("code") for item in top5]
+            topk = get_top_items(r)
+            entry["retrieved"][method] = [item.get("inf_code") or item.get("code") for item in topk]
 
-            texts, missing = get_context_texts(top5, by_inf_code, by_code)
+            texts, missing = get_context_texts(topk, by_inf_code, by_code)
             if missing:
                 print(f"[generate] query_id={qid} method={method}: no chunk text found for {missing}")
 
