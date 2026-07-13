@@ -1,0 +1,19 @@
+1. Fill out contributions.txt (Benni will check once its done and correct any errors reported)
+2. CODE
+    - Code should be self-contained (e.g. no hard coded paths,submit everything that is required to reproduce results).
+    -   Code should be minimal: include only functions and instructions required to reproduce described results.
+    - Code should be well documented (README, installation and setup instructions, in-line comments).
+    - Code plagiarism: Reference the source if you use someone
+elses code (e.g. publicly available code on StackOverflow).
+- If code is part of a scientific publication, cite the paper in
+your report.
+3. PAPER:
+    - Expand on the Related Work section of the paper (Write down crucial papers so they can be integrated)
+    - Formulate conclusions to our identified generation step errors as well as a general conclusion
+    - Expand on human evaluation 2 and 3, they are a bit bare-bone right
+    - Slight reformatting to not put the tables between our bibliography
+    - LOTS of PROOFREADING
+    - Fix the leftover subtitle
+4. Schedule a final meeting in the early afternoon
+5. I probably forgot something so please expand this as needed
+6. Submit by 23:00 (the deadline is 23:59, plan in an extra hour in case something goes wrong with moodle)
