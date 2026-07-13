@@ -6,7 +6,7 @@ import numpy as np
 import csv
 
 
-rows = json.load(open("experiments/step3/benchmark2_dense_ranks.json", encoding="utf-8"))
+rows = json.load(open("experiments/Query_surface_form/benchmark2_dense_ranks.json", encoding="utf-8"))
 
 def recall(ident, ctx, k):
     rank = [r["rank_dense"] for r in rows
@@ -43,8 +43,8 @@ for xi, (a, b) in enumerate(zip(r1, r5)):        # 柱顶标数字
     plt.text(xi - w/2, a + 1, f"{a:.0f}", ha="center", fontsize=8)
     plt.text(xi + w/2, b + 1, f"{b:.0f}", ha="center", fontsize=8)
 plt.tight_layout()
-plt.savefig("experiments/step3/step3_recall.png", dpi=120)
-print("saved -> experiments/step3/step3_recall.png")
+plt.savefig("experiments/Query_surface_form/recall.png", dpi=120)
+print("saved -> experiments/Query_surface_form/recall.png")
 
 # creat table
 table = []
@@ -65,11 +65,11 @@ for m in modules:
 # worst sentence rank on top, so the bad cases are easy to spot
 table.sort(key=lambda r: r["ac_sent_max"], reverse=True)
 
-with open("experiments/step3/step3_table.csv", "w", newline="") as f:
+with open("experiments/Query_surface_form/table.csv", "w", newline="") as f:
     w = csv.DictWriter(f, fieldnames=list(table[0].keys()))
     w.writeheader(); w.writerows(table)
 
-print("saved -> experiments/step3/step3_table.csv")
+print("saved -> experiments/Query_surface_form/table.csv")
 print(f"{'gold':12} fn_b fn_s  ac_b ac_s ac_max")
 for r in table[:10]:
     print(f"{r['gold']:12} {r['fn_bare']:4} {r['fn_sent_mean']:4}  "

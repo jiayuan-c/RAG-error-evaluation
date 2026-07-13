@@ -7,18 +7,18 @@ Outputs:
   - CSV: Recall and nDCG at 5, 10, and 20
 
 Usage:
-    python src/run_retrieval_hybrid.py --queries data/Gold_0_4.json
+    python src/run_retrieval_hybrid.py --queries data/Benchmark1.json
 
 Explicit output paths:
     python src/run_retrieval_hybrid.py \
-        --queries data/Gold_0_4.json \
+        --queries data/Benchmark1.json \
         --out retrieval_results/hybrid_results_top5.json \
         --trec_out retrieval_results/hybrid_results_top10.trec \
         --metrics_out retrieval_results/hybrid_metrics.csv
 
 Tunable fusion:
     python src/run_retrieval_hybrid.py \
-        --queries data/Gold_0_4.json \
+        --queries data/Benchmark1.json \
         --dense_weight 0.6 \
         --bm25_weight 0.4 \
         --rrf_k 60 \

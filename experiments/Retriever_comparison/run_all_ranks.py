@@ -7,7 +7,7 @@ from retriever_bm25 import BM25Retriever
 from retriever_hybrid import HybridRetriever
 
 BENCH = "data/benchmark2/benchmark2.json"
-DST   = "experiments/step4/benchmark2_all_ranks.json"
+DST   = "experiments/Retriever_comparison/benchmark2_all_ranks.json"
 
 chunks  = load_chunks()
 code_of = [c["inf_code"] for c in chunks]
@@ -34,7 +34,7 @@ for n, r in enumerate(rows, 1):
     r["rank_bm25"],   bm_score = gold_rank(bm25.search(q, k=K),   r["gold"])
     r["rank_hybrid"], _        = gold_rank(hybrid.search(q, k=K), r["gold"])
     # bm25 score 0 means the query has no common word with the gold module text,
-    # then the bm25 rank is just tie order, not a real rank. we mark it for step4 diagnostic
+    # then the bm25 rank is just tie order, not a real rank. we mark it for the token-overlap diagnostic
     r["bm25_score_zero"] = bm_score == 0.0
 
     out.append(r)

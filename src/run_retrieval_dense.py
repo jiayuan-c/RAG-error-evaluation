@@ -7,11 +7,11 @@ Outputs:
   - CSV: Recall and nDCG at 5, 10, and 20
 
 Usage:
-    python src/run_retrieval_dense.py --queries data/Gold_0_4.json
+    python src/run_retrieval_dense.py --queries data/Benchmark1.json
 
 Explicit output paths:
     python src/run_retrieval_dense.py \
-        --queries data/Gold_0_4.json \
+        --queries data/Benchmark1.json \
         --out retrieval_results/dense_results_top5.json \
         --trec_out retrieval_results/dense_results_top10.trec \
         --metrics_out retrieval_results/dense_metrics.csv

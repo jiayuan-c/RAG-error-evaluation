@@ -1,5 +1,5 @@
 """
-llm_judge2.py — use DeepSeek as an LLM judge to compare each method's
+llm_judge.py — use DeepSeek as an LLM judge to compare each method's
 generated answer (from generate_answers.py) against gold_answer,
 and compute per-method scores.
 
@@ -14,7 +14,7 @@ Reads the same DEEPSEEK_API_KEY / DEEPSEEK_MODEL env vars as generator.py
 
 Usage:
     python llm_judge.py --in src/generated_answers.json --out src/judged_answers.json
-    python src/llm_judge2.py --in eval_results/rerank_top3_generated_answers.json --out eval_results/rerank_top3_judged_answers.json
+    python src/llm_judge.py --in eval_results/rerank_top3_generated_answers.json --out eval_results/rerank_top3_judged_answers.json
 
 Judge output per (query, method) is a small structured verdict:
     {

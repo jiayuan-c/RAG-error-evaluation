@@ -1,6 +1,6 @@
 import json, statistics, csv
 
-rows = json.load(open("experiments/step5/benchmark2_alias_ranks.json", encoding="utf-8"))
+rows = json.load(open("experiments/Alias_lookup/benchmark2_alias_ranks.json", encoding="utf-8"))
 
 FORMS = [("full_name", "bare"), ("full_name", "sentence"),
          ("acronym", "bare"), ("acronym", "sentence"),
@@ -21,13 +21,13 @@ for ident, ctx in FORMS:
                   "before_r5": round(before5, 3), "after_r5": round(after5, 3),
                   "alias_fired": fired})
 
-with open("experiments/step5/step5_before_after.csv", "w", newline="") as f:
+with open("experiments/Alias_lookup/before_after.csv", "w", newline="") as f:
     writer = csv.DictWriter(f, fieldnames=list(table[0].keys()))
     writer.writeheader()
     writer.writerows(table)
-print("saved -> experiments/step5/step5_before_after.csv")
+print("saved -> experiments/Alias_lookup/before_after.csv")
 
-# position codes are the query class step5 is for, show them once more
+# position codes are the query class this fix targets, show them once more
 position = [r for r in rows if r["identifier"] == "position_code"]
 before_ranks = [r["rank_hybrid"] for r in position]
 after_ranks = [r["rank_alias"] for r in position]

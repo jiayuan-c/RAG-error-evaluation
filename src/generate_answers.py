@@ -11,13 +11,13 @@ before calling the generator, since generate() needs actual context.
 Usage:
     python src/generate_answers.py \
   --bm25 retrieval_results/bm25_results_top5.json --dense retrieval_results/dense_results_top5.json --hybrid retrieval_results/hybrid_results_top5.json \
-  --gold data/Gold_0_4.json \
+  --gold data/Benchmark1.json \
   --out eval_results/generated_answers.json
   
   rerank:
   python src/generate_answers.py \
   --bm25 rerank_results/rerank_bm25_top3_results.json --dense rerank_results/rerank_dense_top3_results.json --hybrid rerank_results/rerank_hybrid_top3_results.json \
-  --gold data/Gold_0_4.json \
+  --gold data/Benchmark1.json \
   --out rerank_results/rerank_top3_generated_answers.json
 
 You can pass any subset of --bm25/--dense/--hybrid (e.g. just --hybrid).
@@ -110,7 +110,7 @@ def load_results(path: Path) -> list[dict[str, Any]]:
 
 
 def load_gold(path: Path | None) -> dict[Any, dict[str, Any]]:
-    """Load the authoritative gold dataset (e.g. Gold_0_4.json) keyed by query_id.
+    """Load the authoritative gold dataset (e.g. Benchmark1.json) keyed by query_id.
 
     This file is the source of truth for gold_answer / gold_module / question /
     type / answerable. The eval_*.py retrieval outputs often don't carry
@@ -229,7 +229,7 @@ def main() -> None:
         "--gold",
         type=Path,
         default=None,
-        help="Path to the authoritative gold dataset (e.g. Gold_0_4.json). "
+        help="Path to the authoritative gold dataset (e.g. Benchmark1.json). "
              "If given, gold_answer/gold_module/question/type/answerable are taken from here.",
     )
     parser.add_argument("--out", type=Path, default=Path("generated_answers.json"))

@@ -1,9 +1,9 @@
 import json, statistics, csv
 
-rows = json.load(open("experiments/step4/benchmark2_all_ranks.json", encoding="utf-8"))
+rows = json.load(open("experiments/Retriever_comparison/benchmark2_all_ranks.json", encoding="utf-8"))
 
-# bare queries only: step4 asks "who can find the identifier itself".
-# the sentence versions belong to step3 (dilution), raw ranks for them
+# bare queries only: this experiment asks "who can find the identifier itself".
+# the sentence versions belong to the surface-form experiment (dilution), raw ranks for them
 # are still inside benchmark2_all_ranks.json if anyone wants to look
 FORMS = [("full_name", "bare"), ("acronym", "bare"),
          ("official_code", "bare"), ("position_code", "bare")]
@@ -27,11 +27,11 @@ for ident, ctx in FORMS:
     print(f"   -> {zero}/{n} queries share no word with the gold module text")
     print()
 
-with open("experiments/step4/step4_matrix.csv", "w", newline="") as f:
+with open("experiments/Retriever_comparison/matrix.csv", "w", newline="") as f:
     writer = csv.DictWriter(f, fieldnames=list(table[0].keys()))
     writer.writeheader()
     writer.writerows(table)
-print("saved -> experiments/step4/step4_matrix.csv")
+print("saved -> experiments/Retriever_comparison/matrix.csv")
 
 # ---- check 1: split the bare acronyms into real ones (the acronym appears
 # somewhere in the module text) and invented ones (it does not, bm25_score_zero) ----

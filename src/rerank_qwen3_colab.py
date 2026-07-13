@@ -2,7 +2,7 @@
 Colab-friendly Qwen3 reranker for top10 TREC runs.
 
 What this script does:
-  - reads queries from data/Gold_0_4.json
+  - reads queries from data/Benchmark1.json
   - reads module chunks from data/index/chunks.json
   - reads a top10 TREC run, e.g. retrieval_results/bm25_results_top10.trec
   - reranks the top10 candidates per query with Qwen/Qwen3-Reranker-0.6B
@@ -14,7 +14,7 @@ Recommended Colab setup:
       RAG_Studium_Assistant/
         rerank_qwen3_colab.py
         data/
-          Gold_0_4.json
+          Benchmark1.json
           index/
             chunks.json
         retrieval_results/
@@ -62,7 +62,7 @@ from typing import Any
 MODEL_NAME = "Qwen/Qwen3-Reranker-0.6B"
 CANDIDATE_DEPTH = 10
 OUTPUT_DEPTH = 3
-DEFAULT_QUERIES = Path("data/Gold_0_4.json")
+DEFAULT_QUERIES = Path("data/Benchmark1.json")
 DEFAULT_CHUNKS = Path("data/index/chunks.json")
 DEFAULT_OUTPUT_DIR = Path("rerank_results")
 DEFAULT_TREC_INPUTS = {
