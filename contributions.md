@@ -2,7 +2,7 @@
 - Dataset preparation: build Benchmark1
 - Literature review
 - Report writing
-  - wrote introduction, datasets, conclution and related work 
+  - wrote introduction, datasets, conclusion and related work 
   - coordinated integration of the members' parts
 - Presentation
 
