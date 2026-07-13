@@ -142,7 +142,7 @@ build_index.py ──────────► data/index/chunks.json
           generate_answers.py ──► generated_answers.json   (DeepSeek answer per method)
                     │
                     ▼
-             llm_judge.py ──► judged_answers.json      (correctness score per method)
+             llm_judge2.py ──► judged_answers.json      (correctness score per method)
 ```
 
 ## Prerequisites
@@ -230,7 +230,7 @@ feeds each method's top-5 chunks + the question into `generator.generate()`
 ### 5. LLM-judge the generated answers against gold labels
 
 ```bash
-python src/llm_judge.py --in eval_results/generated_answers.json --out eval_results/judged_answers.json
+python src/llm_judge2.py --in eval_results/generated_answers.json --out eval_results/judged_answers.json
 ```
 For each (query, method), asks DeepSeek to grade the generated answer against
 `gold_answer` / `gold_module` at `temperature=0`, returning:
@@ -263,7 +263,7 @@ hybrid        20     80.00%     0.7500         80%
 | `compare_results.py` | Aggregate Recall@5 / MRR across all three result files |
 | `generator.py` | DeepSeek answer generation from question + context chunks |
 | `generate_answers.py` | Run all three methods' top-5 chunks through `generator.generate()` |
-| `llm_judge.py` | LLM-judge generated answers against `gold_answer` / `gold_module` |
+| `llm_judge2.py` | LLM-judge generated answers against `gold_answer` / `gold_module` |
 
 ## Known limitations / things to watch
 
