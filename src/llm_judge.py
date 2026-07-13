@@ -13,8 +13,8 @@ Reads the same DEEPSEEK_API_KEY / DEEPSEEK_MODEL env vars as generator.py
 (loaded via .env). Uses temperature=0 for consistent judgments.
 
 Usage:
-    python llm_judge.py --in src/generated_answers.json --out src/judged_answers.json
-    python src/llm_judge.py --in eval_results/rerank_top3_generated_answers.json --out eval_results/rerank_top3_judged_answers.json
+    python llm_judge.py --in src/generated_answers.json --out eval_results/judged_answers.json
+    python src/llm_judge.py --in rerank_results/rerank_top3_generated_answers.json --out rerank_results/rerank_top3_judged_answers.json
 
 Judge output per (query, method) is a small structured verdict:
     {
@@ -134,20 +134,26 @@ def compute_cites_gold_module(
     """
     Pure set-comparison logic — no LLM involved.
 
-    Normal case (len(gold_module) <= 5): True only if ALL gold_module codes
+    The retrieval depth k is NOT fixed at 5 — it's derived from
+    len(retrieved_codes), since different methods retrieve different top-k
+    (e.g. bm25/dense use top-5, hybrid uses top-3). Using a hardcoded 5 would
+    unfairly judge methods with a smaller k.
+
+    Normal case (len(gold_module) <= k): True only if ALL gold_module codes
     appear in the retrieved list — i.e. gold_set is a subset of retrieved_set.
     Every required module must have been recalled.
 
-    Edge case (len(gold_module) > 5): a top-5 retrieval can never contain more
-    than 5 codes, so recalling every gold module is mathematically impossible.
+    Edge case (len(gold_module) > k): a top-k retrieval can never contain more
+    than k codes, so recalling every gold module is mathematically impossible.
     In this case the check flips: True if every retrieved code is itself a
     valid gold module — i.e. retrieved_set is a subset of gold_set. This
-    rewards retrieval for using all 5 slots on relevant modules, the best
-    achievable outcome when gold_module has >5 entries.
+    rewards retrieval for using all k slots on relevant modules, the best
+    achievable outcome when gold_module has more entries than k.
 
-    Returns None if gold_module is missing/empty (nothing to check against).
+    Returns None if gold_module is missing/empty, or retrieved_codes is
+    missing/empty (nothing to check against).
     """
-    if not gold_module or retrieved_codes is None:
+    if not gold_module or not retrieved_codes:
         return None
 
     gold_set = {gold_module} if isinstance(gold_module, str) else set(gold_module)
@@ -156,8 +162,9 @@ def compute_cites_gold_module(
         return None
 
     retrieved_set = set(retrieved_codes)
+    k = len(retrieved_codes)
 
-    if len(gold_set) > 5:
+    if len(gold_set) > k:
         return retrieved_set.issubset(gold_set)
 
     return gold_set.issubset(retrieved_set)
@@ -175,7 +182,7 @@ def run(in_path: Path, out_path: Path) -> list[dict[str, Any]]:
         question = entry.get("question")
         gold_answer = entry.get("gold_answer")
         gold_module = entry.get("gold_module")
-        retrieved = entry.get("retrieved", {})
+        retrieved = entry.get("retrieved") or {}
 
         out_entry: dict[str, Any] = {
             "query_id": query_id,
