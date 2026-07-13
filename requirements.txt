@@ -1,11 +1,20 @@
-# Requires Python >= 3.10 
+# Requires Python >= 3.10 (we use 3.12)
+
+# core: parsing, embedding, retrieval
 numpy
 torch
 sentence-transformers
 transformers>=4.51.0
 docling==2.14.0
+rank-bm25
+
+# generation and LLM-judge (DeepSeek via the OpenAI-compatible client)
+openai
+python-dotenv
+
+# experiment analysis (step3 figure)
+matplotlib
+
+# demo UI only (not needed to reproduce the reported results)
 streamlit
 google-genai
-python-dotenv
-streamlit
-rank-bm25
