@@ -4,9 +4,9 @@ Colab-friendly Qwen3 reranker for top10 TREC runs.
 What this script does:
   - reads queries from data/Gold_0_4.json
   - reads module chunks from data/index/chunks.json
-  - reads a top10 TREC run, e.g. eval_results/bm25_results_top10.trec
+  - reads a top10 TREC run, e.g. retrieval_results/bm25_results_top10.trec
   - reranks the top10 candidates per query with Qwen/Qwen3-Reranker-0.6B
-  - writes reranked top3/top5 TREC files and matching JSON result files
+  - writes a reranked top3 TREC file and matching JSON result file
 
 Recommended Colab setup:
 1) Upload needed files to your Google Drive
@@ -17,7 +17,7 @@ Recommended Colab setup:
           Gold_0_4.json
           index/
             chunks.json
-        eval_results/
+        retrieval_results/
           bm25_results_top10.trec
           dense_results_top10.trec
           hybrid_results_top10.trec
@@ -45,11 +45,9 @@ Recommended Colab setup:
 Outputs will be at:
 MyDrive/
       RAG_Studium_Assistant/
-        eval_results/
+        rerank_results/
             rerank_bm25_top3_results.json
             rerank_bm25_top3.trec
-            rerank_bm25_top5_results.json
-            rerank_bm25_top5.trec
 """
 
 from __future__ import annotations
@@ -63,14 +61,14 @@ from typing import Any
 
 MODEL_NAME = "Qwen/Qwen3-Reranker-0.6B"
 CANDIDATE_DEPTH = 10
-OUTPUT_DEPTHS = (3, 5)
+OUTPUT_DEPTH = 3
 DEFAULT_QUERIES = Path("data/Gold_0_4.json")
 DEFAULT_CHUNKS = Path("data/index/chunks.json")
-DEFAULT_OUTPUT_DIR = Path("eval_results")
+DEFAULT_OUTPUT_DIR = Path("rerank_results")
 DEFAULT_TREC_INPUTS = {
-    "bm25": Path("eval_results/bm25_results_top10.trec"),
-    "dense": Path("eval_results/dense_results_top10.trec"),
-    "hybrid": Path("eval_results/hybrid_results_top10.trec"),
+    "bm25": Path("retrieval_results/bm25_results_top10.trec"),
+    "dense": Path("retrieval_results/dense_results_top10.trec"),
+    "hybrid": Path("retrieval_results/hybrid_results_top10.trec"),
 }
 DEFAULT_INSTRUCTION = (
     "Given a question about a university computer science module handbook, "
@@ -409,7 +407,6 @@ def rerank_one(
     chunks_path: Path,
     output_dir: Path,
     *,
-    output_depths: tuple[int, ...] = OUTPUT_DEPTHS,
     candidate_depth: int = CANDIDATE_DEPTH,
     model_name: str = MODEL_NAME,
     batch_size: int = 2,
@@ -417,7 +414,7 @@ def rerank_one(
     device: str | None = None,
     instruction: str = DEFAULT_INSTRUCTION,
     sigmoid: bool = False,
-) -> dict[int, list[dict[str, Any]]]:
+) -> list[dict[str, Any]]:
     print(f"[Qwen3 rerank] Method: {method}")
     print(f"[Qwen3 rerank] Queries: {queries_path}")
     print(f"[Qwen3 rerank] Chunks: {chunks_path}")
@@ -443,20 +440,23 @@ def rerank_one(
     )
     reranked_by_qid = build_reranked(scores, pair_meta)
 
-    outputs: dict[int, list[dict[str, Any]]] = {}
     qids = list(candidates_by_qid)
-    for depth in output_depths:
-        results, trec_rows = make_depth_outputs(method, depth, qids, queries, reranked_by_qid)
-        json_path = output_dir / f"rerank_{method}_top{depth}_results.json"
-        trec_out_path = output_dir / f"rerank_{method}_top{depth}.trec"
-        write_json(json_path, results)
-        write_trec(trec_out_path, trec_rows)
-        outputs[depth] = results
+    results, trec_rows = make_depth_outputs(
+        method,
+        OUTPUT_DEPTH,
+        qids,
+        queries,
+        reranked_by_qid,
+    )
+    json_path = output_dir / f"rerank_{method}_top{OUTPUT_DEPTH}_results.json"
+    trec_out_path = output_dir / f"rerank_{method}_top{OUTPUT_DEPTH}.trec"
+    write_json(json_path, results)
+    write_trec(trec_out_path, trec_rows)
 
-        print(f"[Qwen3 rerank] {method} top{depth} JSON -> {json_path}")
-        print(f"[Qwen3 rerank] {method} top{depth} TREC -> {trec_out_path}")
+    print(f"[Qwen3 rerank] {method} top{OUTPUT_DEPTH} JSON -> {json_path}")
+    print(f"[Qwen3 rerank] {method} top{OUTPUT_DEPTH} TREC -> {trec_out_path}")
 
-    return outputs
+    return results
 
 
 def parse_args() -> argparse.Namespace:
@@ -477,13 +477,6 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--queries", type=Path, default=DEFAULT_QUERIES)
     parser.add_argument("--chunks", type=Path, default=DEFAULT_CHUNKS)
     parser.add_argument("--output_dir", type=Path, default=DEFAULT_OUTPUT_DIR)
-    parser.add_argument(
-        "--depth",
-        dest="depths",
-        action="append",
-        type=int,
-        help="Output depth. Can be passed multiple times. Defaults to 3 and 5.",
-    )
     parser.add_argument("--candidate_depth", type=int, default=CANDIDATE_DEPTH)
     parser.add_argument("--model", default=MODEL_NAME)
     parser.add_argument(
@@ -511,7 +504,6 @@ def main() -> None:
     queries_path = resolve_path(project_root, args.queries)
     chunks_path = resolve_path(project_root, args.chunks)
     output_dir = resolve_path(project_root, args.output_dir)
-    output_depths = tuple(args.depths) if args.depths else OUTPUT_DEPTHS
 
     if args.method == "all":
         if args.trec is not None:
@@ -528,7 +520,6 @@ def main() -> None:
             queries_path,
             chunks_path,
             output_dir,
-            output_depths=output_depths,
             candidate_depth=args.candidate_depth,
             model_name=args.model,
             batch_size=args.batch_size,

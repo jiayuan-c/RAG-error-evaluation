@@ -1,29 +1,24 @@
 """
-Run BM25 retrieval over the shared chunk index and evaluate it.
-
-The BM25 corpus is built from data/index/chunks.json, so BM25, dense, and
-hybrid retrieval all use the same document order and document ids.
+Run retriever_bm25 over the data/index/chunks.json.
 
 Outputs:
   - JSON: top5 results per query, for each query calculating recall@5 and nDCG@5
-  - TREC: top10 run file, one row per retrieved document
+  - TREC: top10 run file, one row per retrieved document, for later reranking
   - CSV: Recall and nDCG at 5, 10, and 20
 
 Usage:
-    python src/eval_bm25.py --queries data/Gold_0_4.json
+    python src/run_retrieval_bm25.py --queries data/Gold_0_4.json
 
 Explicit output paths:
-    python src/eval_bm25.py \
+    python src/run_retrieval_bm25.py \
         --queries data/Gold_0_4.json \
-        --out eval_results/bm25_results.json \
-        --trec_out eval_results/bm25_results.trec \
-        --metrics_out eval_results/bm25_metrics.csv
+        --out retrieval_results/bm25_results_top5.json \
+        --trec_out retrieval_results/bm25_results_top10.trec \
+        --metrics_out retrieval_results/bm25_metrics.csv
 
 Prerequisite:
     python src/build_index.py
 """
-
-from __future__ import annotations
 
 import argparse
 import csv
@@ -134,6 +129,7 @@ def run_eval(
     chunks = load_chunks()
     retriever = BM25Retriever(chunks)
     queries = load_queries(queries_path)
+    retrieval_depth = max(top_k, TREC_K, *METRIC_KS)
 
     results: list[dict[str, Any]] = []
     trec_rows: list[tuple[str, str, str, int, float, str]] = []
@@ -145,7 +141,7 @@ def run_eval(
         question = q.get("question", "")
         relevant_doc_ids = gold_modules(q)
 
-        retrieved = retriever.search(Query(text=question), k=top_k)
+        retrieved = retriever.search(Query(text=question), k=retrieval_depth)
         retrieved_doc_ids = [doc_id(chunks[idx]) for idx, _ in retrieved]
 
         top5_entries = [
@@ -191,10 +187,15 @@ def run_eval(
 def main() -> None:
     parser = argparse.ArgumentParser(description="Evaluate BM25 retrieval over the shared chunk index.")
     parser.add_argument("--queries", type=Path, required=True, help="Path to queries JSON.")
-    parser.add_argument("--out", type=Path, default=Path("eval_results/bm25_results.json"))
-    parser.add_argument("--trec_out", type=Path, default=Path("eval_results/bm25_results.trec"))
-    parser.add_argument("--metrics_out", type=Path, default=Path("eval_results/bm25_metrics.csv"))
-    parser.add_argument("--top_k", type=int, default=MAX_K, help="Internal retrieval depth for metrics.")
+    parser.add_argument("--out", type=Path, default=Path("retrieval_results/bm25_results_top5.json"))
+    parser.add_argument("--trec_out", type=Path, default=Path("retrieval_results/bm25_results_top10.trec"))
+    parser.add_argument("--metrics_out", type=Path, default=Path("retrieval_results/bm25_metrics.csv"))
+    parser.add_argument(
+        "--top_k",
+        type=int,
+        default=MAX_K,
+        help=f"Internal retrieval depth; values below {MAX_K} are raised to {MAX_K} for metrics.",
+    )
     parser.add_argument(
         "--modules",
         type=Path,

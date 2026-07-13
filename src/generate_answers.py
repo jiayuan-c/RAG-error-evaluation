@@ -1,16 +1,16 @@
 """
 generate_answers.py — feed the top-5 retrieved chunks from each of
-eval_bm25.py / eval_dense.py / eval_hybrid.py into generator.generate(),
+run_retrieval_bm25.py / run_retrieval_dense.py / run_retrieval_hybrid.py into generator.generate(),
 producing one combined JSON with a generated answer per method per query.
 
-The eval_*.py result files only store chunk *metadata* (code, inf_code,
+The run_retrieval_*.py result files only store chunk *metadata* (code, inf_code,
 name, ects) to keep them small — this script looks up the full chunk
 *text* from data/index/chunks.json (via inf_code, falling back to code)
 before calling the generator, since generate() needs actual context.
 
 Usage:
     python src/generate_answers.py \
-  --bm25 eval_results/bm25_results.json --dense eval_results/dense_results.json --hybrid eval_results/hybrid_results.json \
+  --bm25 retrieval_results/bm25_results_top5.json --dense retrieval_results/dense_results_top5.json --hybrid retrieval_results/hybrid_results_top5.json \
   --gold data/Gold_0_4.json \
   --out eval_results/generated_answers.json
   
@@ -133,6 +133,7 @@ def run(
     out_path: Path,
     gold_path: Path | None = None,
 ) -> list[dict[str, Any]]:
+    out_path.parent.mkdir(parents=True, exist_ok=True)
     chunks = load_chunks()
     by_inf_code, by_code = build_chunk_lookup(chunks)
 

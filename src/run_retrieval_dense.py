@@ -1,8 +1,5 @@
 """
-Run dense (bge-m3) retrieval over the shared chunk index and evaluate it.
-
-Dense retrieval reads data/index/chunks.json + data/index/doc_embeddings.npy,
-so dense, BM25, and hybrid retrieval all use the same document order and ids.
+Run retriever_dense over the data/index/chunks.json. and data/index/doc_embeddings.npy
 
 Outputs:
   - JSON: top5 results per query, for each query calculating recall@5 and nDCG@5
@@ -10,17 +7,15 @@ Outputs:
   - CSV: Recall and nDCG at 5, 10, and 20
 
 Usage:
-    python src/eval_dense.py --queries data/Gold_0_4.json
+    python src/run_retrieval_dense.py --queries data/Gold_0_4.json
 
 Explicit output paths:
-    python src/eval_dense.py \
+    python src/run_retrieval_dense.py \
         --queries data/Gold_0_4.json \
-        --out eval_results/dense_results.json \
-        --trec_out eval_results/dense_results.trec \
-        --metrics_out eval_results/dense_metrics.csv
+        --out retrieval_results/dense_results_top5.json \
+        --trec_out retrieval_results/dense_results_top10.trec \
+        --metrics_out retrieval_results/dense_metrics.csv
 
-Prerequisite:
-    python src/build_index.py
 """
 
 from __future__ import annotations
@@ -135,6 +130,7 @@ def run_eval(
     chunks = load_chunks()
     retriever = DenseRetriever(load_doc_embeddings())
     queries = load_queries(queries_path)
+    retrieval_depth = max(top_k, TREC_K, *METRIC_KS)
 
     question_texts = [q.get("question", "") for q in queries]
     query_vecs = encode(question_texts)
@@ -149,7 +145,7 @@ def run_eval(
         question = q.get("question", "")
         relevant_doc_ids = gold_modules(q)
 
-        retrieved = retriever.search(Query(text=question, vec=vec), k=top_k)
+        retrieved = retriever.search(Query(text=question, vec=vec), k=retrieval_depth)
         retrieved_doc_ids = [doc_id(chunks[idx]) for idx, _ in retrieved]
 
         top5_entries = [
@@ -193,12 +189,17 @@ def run_eval(
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Evaluate dense retrieval over the shared chunk index.")
+    parser = argparse.ArgumentParser(description="Run and evaluate dense retrieval over the shared chunk index.")
     parser.add_argument("--queries", type=Path, required=True, help="Path to queries JSON.")
-    parser.add_argument("--out", type=Path, default=Path("eval_results/dense_results.json"))
-    parser.add_argument("--trec_out", type=Path, default=Path("eval_results/dense_results.trec"))
-    parser.add_argument("--metrics_out", type=Path, default=Path("eval_results/dense_metrics.csv"))
-    parser.add_argument("--top_k", type=int, default=MAX_K, help="Internal retrieval depth for metrics.")
+    parser.add_argument("--out", type=Path, default=Path("retrieval_results/dense_results_top5.json"))
+    parser.add_argument("--trec_out", type=Path, default=Path("retrieval_results/dense_results_top10.trec"))
+    parser.add_argument("--metrics_out", type=Path, default=Path("retrieval_results/dense_metrics.csv"))
+    parser.add_argument(
+        "--top_k",
+        type=int,
+        default=MAX_K,
+        help=f"Internal retrieval depth; values below {MAX_K} are raised to {MAX_K} for metrics.",
+    )
     parser.add_argument(
         "--modules",
         type=Path,

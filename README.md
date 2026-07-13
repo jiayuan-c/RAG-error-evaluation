@@ -1,7 +1,7 @@
 # IR-SoSe2026 — Modulhandbuch Q&A
 
 Retrieval system over the CS Master's module handbook (INF-M-120)
-with `bge-m3` + answer generation with Google Gemini.
+with `bge-m3` + answer generation with DeepSeek-V4-Flash.
 
 ## Pipeline
 
@@ -131,9 +131,9 @@ modules.json
 build_index.py ──────────► data/index/chunks.json
                             data/index/doc_embeddings.npy
      │
-     ├──► eval_bm25.py   ──► bm25_results.json
-     ├──► eval_dense.py  ──► dense_results.json
-     └──► eval_hybrid.py ──► hybrid_results.json
+     ├──► run_retrieval_bm25.py ──► retrieval_results/bm25_results_top5.json
+     ├──► run_retrieval_dense.py  ──► retrieval_results/dense_results_top5.json
+     └──► run_retrieval_hybrid.py ──► retrieval_results/hybrid_results_top5.json
                     │
                     ▼
           compare_results.py ──► comparison.json      (Recall@5 / MRR per method)
@@ -172,16 +172,16 @@ Reads `data/chunks/modules.json`, encodes every chunk with `bge-m3`
 ### 2. Run each retriever against the test set
 
 ```bash
-python src/eval_bm25.py   --modules data/chunks/modules.json --queries data/gold_example.json --out src/bm25_results.json   --top_k 5
-python src/eval_dense.py  --queries data/gold_example.json --out src/dense_results.json  --top_k 5
-python src/eval_hybrid.py --queries data/gold_example.json --out src/hybrid_results.json --top_k 5
+python src/run_retrieval_bm25.py --queries data/Gold_0_4.json
+python src/run_retrieval_dense.py --queries data/Gold_0_4.json
+python src/run_retrieval_hybrid.py --queries data/Gold_0_4.json
 ```
 
-- `eval_bm25.py` rebuilds its BM25 index from `data/index/chunks.json`.
-- `eval_dense.py` and `eval_hybrid.py` read the prebuilt `data/index/chunks.json` + `data/index/doc_embeddings.npy` from step 1 — run `build_index.py` first.
-- `eval_hybrid.py` fuses BM25 + dense via weighted reciprocal-rank fusion (RRF). Tunable:
+- `run_retrieval_bm25.py` rebuilds its BM25 index from `data/index/chunks.json`.
+- `run_retrieval_dense.py` and `run_retrieval_hybrid.py` read the prebuilt `data/index/chunks.json` + `data/index/doc_embeddings.npy` from step 1 — run `build_index.py` first.
+- `run_retrieval_hybrid.py` fuses BM25 + dense via weighted reciprocal-rank fusion (RRF). Tunable:
   ```bash
-  python src/eval_hybrid.py --queries ... --dense_weight 0.6 --bm25_weight 0.4 --rrf_k 60 --pool_size 50
+  python src/run_retrieval_hybrid.py --queries ... --dense_weight 0.6 --bm25_weight 0.4 --rrf_k 60 --pool_size 50
   ```
 
 All three write the same result schema per query:
@@ -204,10 +204,10 @@ All three write the same result schema per query:
 
 ```bash
 python src/compare_results.py \
-    --bm25   src/bm25_results.json \
-    --dense  src/dense_results.json \
-    --hybrid src/hybrid_results.json \
-    --out    src/comparison.json
+    --bm25   retrieval_results/bm25_results_top5.json \
+    --dense  retrieval_results/dense_results_top5.json \
+    --hybrid retrieval_results/hybrid_results_top5.json \
+    --out    eval_results/comparison.json
 ```
 Prints a Recall@5 / MRR table overall and broken down by query `type`.
 
@@ -215,8 +215,11 @@ Prints a Recall@5 / MRR table overall and broken down by query `type`.
 
 ```bash
 python src/generate_answers.py \
-    --bm25 src/bm25_results.json --dense src/dense_results.json --hybrid src/hybrid_results.json \
-    --out src/generated_answers.json
+    --bm25 retrieval_results/bm25_results_top5.json \
+    --dense retrieval_results/dense_results_top5.json \
+    --hybrid retrieval_results/hybrid_results_top5.json \
+    --gold data/Gold_0_4.json \
+    --out eval_results/generated_answers.json
 ```
 Looks up full chunk text from `data/index/chunks.json` (via `inf_code`/`code`),
 feeds each method's top-5 chunks + the question into `generator.generate()`
@@ -227,7 +230,7 @@ feeds each method's top-5 chunks + the question into `generator.generate()`
 ### 5. LLM-judge the generated answers against gold labels
 
 ```bash
-python src/llm_judge.py --in src/generated_answers.json --out src/judged_answers.json
+python src/llm_judge.py --in eval_results/generated_answers.json --out eval_results/judged_answers.json
 ```
 For each (query, method), asks DeepSeek to grade the generated answer against
 `gold_answer` / `gold_module` at `temperature=0`, returning:
@@ -253,10 +256,10 @@ hybrid        20     80.00%     0.7500         80%
 | `index_io.py` | `Query` dataclass, `load_chunks()`, `load_doc_embeddings()` — shared I/O contract |
 | `encoder.py` | bge-m3 embedding wrapper (`sentence-transformers`) |
 | `build_index.py` | Builds `chunks.json` + `doc_embeddings.npy` from `modules.json` |
-| `retriever_bm25.py` | `BM25Index` (used by `eval_bm25.py`) + `BM25Retriever` adapter (used by hybrid/dense-style eval) |
+| `retriever_bm25.py` | `BM25Index` + `BM25Retriever` adapter (used by `run_retrieval_bm25.py` and hybrid retrieval) |
 | `retriever_dense.py` | `DenseRetriever` — cosine similarity over normalized bge-m3 vectors |
 | `retriever_hybrid.py` | `HybridRetriever` — weighted RRF fusion of dense + BM25 |
-| `eval_bm25.py` / `eval_dense.py` / `eval_hybrid.py` | Run a queries JSON through one retriever, save top-5 + `hit_at_5` |
+| `run_retrieval_bm25.py` / `run_retrieval_dense.py` / `run_retrieval_hybrid.py` | Run a queries JSON through one retriever, save top-5 + `hit_at_5` |
 | `compare_results.py` | Aggregate Recall@5 / MRR across all three result files |
 | `generator.py` | DeepSeek answer generation from question + context chunks |
 | `generate_answers.py` | Run all three methods' top-5 chunks through `generator.generate()` |
